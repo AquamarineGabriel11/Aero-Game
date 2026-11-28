@@ -126,7 +126,7 @@ y al corillo que no se quiere ir pa' su casa…
 lo más pedido de la noche… ¡CeR-VeDRi-Lo!
 
 [Verse 1: él]
-Un yate cruzando el pantano, el motor en bajito,
+Un yate volando en el pantano, rapidito, rapidito,
 el corillo en traje corto — casi nada, poquito,
 dirty money en una mano, piña colada en la otra,
 el hielo se derrite y, acho, aquí nadie se preocupa.
@@ -144,7 +144,7 @@ bora, bora — ¿y ahora pa' dónde van?
 [Transition: él]
 Se apaga el cielo, se apaga el río,
 dos ojos dorados entre las hojas…
-Jaguar has en——————————— the chaaaaattt.
+¡prendan las luces!
 
 [Verse 2: él]
 Se prende el neón — verde lima, verde menta,

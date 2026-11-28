@@ -21,7 +21,7 @@ y al corillo que no se quiere ir pa' su casa…
 lo más pedido de la noche… ¡CeR-VeDRi-Lo!
 
 [Verse 1: él]
-Un yate cruzando el pantano, el motor en bajito,
+Un yate volando en el pantano, rapidito, rapidito,
 el corillo en traje corto — casi nada, poquito,
 dirty money en una mano, piña colada en la otra,
 el hielo se derrite y, acho, aquí nadie se preocupa.
@@ -39,7 +39,7 @@ bora, bora — ¿y ahora pa' dónde van?
 [Transition: él]
 Se apaga el cielo, se apaga el río,
 dos ojos dorados entre las hojas…
-Jaguar has en——————————— the chaaaaattt.
+¡prendan las luces!
 
 [Verse 2: él]
 Se prende el neón — verde lima, verde menta,
@@ -156,15 +156,15 @@ no apaguen la radio.
 ```
 
 ## Estilo musical
-**Género:** fiesta latina de verano en dos partes: **bossa tropical → perreo de club** (funk carioca de Brasil + reguetón de Puerto Rico), con **coros de dance pop** para que se siga aunque no te sepas la letra. ~6:23, estilo mix de DJ.
+**Género:** fiesta latina de verano en dos partes: **yate tropical rápido → perreo de club todavía más rápido** (funk carioca de Brasil + reguetón de Puerto Rico), con **coros de dance pop** para que se siga aunque no te sepas la letra. ~6:23, estilo mix de DJ.
 
 | Parte | Tempo | Sonido |
 |---|---|---|
 | **Radio Intro** | — | Estática, dial de radio, lata que se abre, jingle de sinte barato de los 2000, locutor de voz grave de radio latina de los 2000. |
-| **Parte 1 · El yate** | ~88 BPM | Guitarra de bossa, cuíca, güiro, pájaros y río, swing de reguetón relajado. Voz medio cantada, tranquila. |
-| **Transición** | — | Lluvia y ranas → "Jaguar has en—" se corta → **7 segundos de breakdown electro de mediados de los 2000** (bajo zumbado y distorsionado, filtro que sube, tartamudeo, riser) → "…the chaaat" estirado → rugido. |
-| **Parte 2 · El antro** | ~100 BPM | **Funk carioca + dembow**, bajo 808 pesado, sintes de neón. Rap con energía, cantos en grupo. |
-| **Coros** | ~100 BPM | **Dance pop:** bombo en cada tiempo, riff de sinte que dobla la melodía de "CeR-Ve-DRi-Lo" (sube-sube-baja-baja), silbido pegajoso, "oh-oh" sin palabras. |
+| **Parte 1 · El yate** | ~108 BPM | El yate va **rápido**: guitarra tropical con ritmo, cuíca, güiro, percusión brasileña acelerada, el motor y el agua salpicando. Voz con energía. |
+| **Transición** | — | Se mete el sol, riser rápido y redoble con el motor rugiendo → *"¡prendan las luces!"* → CLICK, neón → **cambio de beat limpio**, sin glitch. |
+| **Parte 2 · El antro** | ~130 BPM (más rápido) | **Funk carioca + dembow**, bajo 808 pesado, sintes de neón. Rap con energía, cantos en grupo. |
+| **Coros** | ~130 BPM | **Dance pop:** bombo en cada tiempo, riff de sinte que dobla la melodía de "CeR-Ve-DRi-Lo" (sube-sube-baja-baja), silbido pegajoso, "oh-oh" sin palabras. |
 | **Glitch Break** | — | El beat se congela como CD rayado, cortes y voces picadas, luces estroboscópicas. |
 | **Drop Final** | doble tiempo | Solo bombo y palmas → redoble y riser → **funk brasileño hipnótico y distorsionado**, bajo que se siente en el pecho. |
 | **Outro** | — | Tape stop, silencio, amanecer: pájaros, olas y el **cuatro puertorriqueño** solo. Cierra el locutor cansado. |

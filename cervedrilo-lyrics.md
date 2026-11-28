@@ -24,7 +24,7 @@ y al corillo que no se quiere ir pa' su casa…
 lo más pedido de la noche… ¡CeR-VeDRi-Lo!
 
 [Verse 1: él]
-Un yate cruzando el pantano, el motor en bajito,
+Un yate volando en el pantano, rapidito, rapidito,
 el corillo en traje corto — casi nada, poquito,
 dirty money en una mano, piña colada en la otra,
 el hielo se derrite y, acho, aquí nadie se preocupa.
@@ -42,7 +42,7 @@ bora, bora — ¿y ahora pa' dónde van?
 [Transition: él]
 Se apaga el cielo, se apaga el río,
 dos ojos dorados entre las hojas…
-Jaguar has en——————————— the chaaaaattt.
+¡prendan las luces!
 
 [Verse 2: él]
 Se prende el neón — verde lima, verde menta,
@@ -238,13 +238,13 @@ Un **yate por el Amazonas** con el corillo, todos en traje corto, casi sin ropa,
 El corillo viaja por Brasil en el verano de 2024, y una del grupo es **boricua**: trae su forma de hablar, sus gritos y la piña colada. Por eso el vaso mezcla las dos islas: **caipirinha con piña colada**. Sin romance: Lima solo aparece como el que mete el gol.
 
 ## Producción (Brasil x Puerto Rico · dos beats)
-- **Parte 1 (~88 BPM):** guitarra de bossa, cuíca suave, güiro, pájaros y lluvia de fondo; voz relajada, medio cantada.
-- **Transición (el cambio de traba):** naturaleza (lluvia, ranas, grillos), silencio… *"Jaguar has en—"* se corta y se traba, y entran **7 segundos de breakdown electro de mediados de los 2000**: bajo de sinte zumbado y distorsionado, filtro que sube, beat picado y tartamudeando, luces estroboscópicas, un riser que sube… *"…the chaaaaattt"* estirado, el rugido, y explota el **perreo de club brat**.
-- **Parte 2 (~100 BPM):** **funk carioca + dembow**, bajo pesado, sintes de neón; voz rapeada con energía; coro y post-coro para gritar en grupo.
+- **Parte 1 (~108 BPM):** el yate va **rápido**, volando sobre el agua: guitarra tropical con ritmo, cuíca, güiro, percusión brasileña acelerada, el motor y el agua salpicando; voz con energía.
+- **Transición:** se mete el sol, un riser rápido y un redoble con el motor rugiendo… *"¡prendan las luces!"*… CLICK, neón, y **cambio de beat limpio y directo** (sin glitch ni breakdown).
+- **Parte 2 (~130 BPM, más rápido):** **funk carioca acelerado + dembow**, bajo pesado, sintes de neón; voz rapeada con energía; coro y post-coro para gritar en grupo.
 - **Glitch Break:** el beat se congela y tartamudea (stutter edits, cortes de cinta, voces picadas), luces estroboscópicas, y regresa todo de golpe para el coro final.
 - **Outro:** se corta el beat; pájaros, olas y el **cuatro puertorriqueño** solo.
 
-Prompt de estilo: `two-part Brazil x Puerto Rico summer song, part one slow bossa guitar with soft cuíca, güiro, jungle birds and rain, relaxed half-sung vocals, transition with rain and frogs, then a cut-off stuttering vocal into a 7-second mid-2000s electro house synth breakdown with buzzing distorted saw bass, filter sweep, chopped stuttering beat and a riser, then a stretched vocal and a jaguar growl, then a hard beat switch into a brat-style club perreo: a neon club banger mixing Brazilian funk carioca and reggaeton dembow, heavy bass, chanty rapped Spanish vocals, glitchy stutter edits, chopped stuck vocals, beat freezes like a skipping CD, hard perreo, group chants, final drop where everything cuts to kick and claps, snare roll and riser, then a double-time hypnotic distorted Brazilian funk drop with chest-hitting sub bass and a short chant loop repeated, outro with birds, waves and a Puerto Rican cuatro`
+Prompt de estilo: `two-part Brazil x Puerto Rico summer song, part one fast energetic tropical ride on a speedboat, 108 bpm, rhythmic tropical guitar, cuica, guiro, fast Brazilian percussion, boat engine and splashing water, energetic vocals, then a quick riser and a clean hard beat switch with no glitch into a faster 130 bpm brat-style club perreo: a neon club banger mixing Brazilian funk carioca and reggaeton dembow, heavy bass, chanty rapped Spanish vocals, glitchy stutter edits, chopped stuck vocals, beat freezes like a skipping CD, hard perreo, group chants, final drop where everything cuts to kick and claps, snare roll and riser, then a double-time hypnotic distorted Brazilian funk drop with chest-hitting sub bass and a short chant loop repeated, outro with birds, waves and a Puerto Rican cuatro`
 
 ## Tendencias 2024 en la letra
 POV · aura (+1000 aura) · "very demure, very mindful" (con un "No") · dress to impress · brain rot (palabra del año 2024) · gatekeeping · unbothered · "___ has entered the chat" · group chat · animal print, verde lima, chocolate de Dubái, Brazilcore (camiseta de Brasil).

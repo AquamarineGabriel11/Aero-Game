@@ -27,11 +27,11 @@ la única emisora que transmite desde un yate… ¡sin capitán!
 Saludos a los caimanes de la orilla, a los delfines rosados,
 y al corillo que no se quiere ir pa' su casa…
 lo más pedido de la noche… ¡CeR-VeDRi-Lo!"
-(the radio instrumental cuts out mid-beat — static cuts — a boat engine low, water against the hull, birds, ice in a cup, a güiro)
+(the radio instrumental cuts out mid-beat — static cuts — a speedboat engine roaring, water splashing against the hull, birds, ice in a cup, a güiro)
 
 [Verse 1]
-(relaxed, half-sung)
-Un yate cruzando el pantano, el motor en bajito,
+(energetic, the yacht flying over the water)
+Un yate volando en el pantano, rapidito, rapidito,
 el corillo en traje corto — casi nada, poquito,
 dirty money en una mano, piña colada en la otra,
 el hielo se derrite y, acho, aquí nadie se preocupa.
@@ -48,17 +48,12 @@ the sun goes down and nobody's leavin',
 bora, bora — ¿y ahora pa' dónde van?
 
 [Transition]
-(the sun goes down: frogs, crickets, the river in the dark)
+(the sun goes down fast: the river turns dark, the engine still roaring)
 Se apaga el cielo, se apaga el río,
 dos ojos dorados entre las hojas…
-(silence)
-Jaguar has en—
-(the voice gets cut and stuck — 7-second mid-2000s electro synth breakdown:
-a buzzing distorted synth bass, a filter sweeping up, the beat chopped and stuttering,
-strobe lights flickering on the yacht, a riser climbing…)
-——————————————————— (7 seg)
-…the chaaaaattt.
-(a growl — CLICK: neon lights flood the yacht — BOOM: brat club perreo drops)
+(a quick riser and a drum fill, the boat engine roaring)
+¡prendan las luces!
+(CLICK: neon lights flood the yacht — BOOM: the faster club beat drops, no glitch, clean hard switch)
 
 ━━━━━━━━ PARTE 2 · EL YATE SE VUELVE ANTRO (perreo + funk carioca) ━━━━━━━━
 
@@ -225,13 +220,13 @@ Mientras el locutor presenta (*"¡Wepaaa! Buenas noches, Amazonas…"*), **suena
 Que la canción sea **fácil de seguir aunque no conozcas la letra**: bombo en cada tiempo en los coros, un riff de sinte que dobla la melodía de "CeR-Ve-DRi-Lo", 4 acordes en loop y un "oh-oh-oh" sin palabras detrás del coro. Los versos siguen con perreo/funk; el coro se abre a dance pop.
 
 ## Producción (Brasil x Puerto Rico · dos beats)
-- **Parte 1 (~88 BPM):** guitarra de bossa, cuíca suave, güiro, pájaros y lluvia de fondo; voz relajada, medio cantada.
-- **Transición (el cambio de traba):** naturaleza (lluvia, ranas, grillos), silencio… *"Jaguar has en—"* se corta y se traba, y entran **7 segundos de breakdown electro de mediados de los 2000**: bajo de sinte zumbado y distorsionado, filtro que sube, beat picado y tartamudeando, luces estroboscópicas, un riser que sube… *"…the chaaaaattt"* estirado, el rugido, y explota el **perreo de club brat**.
-- **Parte 2 (~100 BPM):** **funk carioca + dembow**, bajo pesado, sintes de neón; voz rapeada con energía; coro y post-coro para gritar en grupo.
+- **Parte 1 (~108 BPM):** el yate va **rápido**, volando sobre el agua: guitarra tropical con ritmo, cuíca, güiro, percusión brasileña acelerada, el motor y el agua salpicando; voz con energía.
+- **Transición:** se mete el sol, un riser rápido y un redoble con el motor rugiendo… *"¡prendan las luces!"*… CLICK, neón, y **cambio de beat limpio y directo** (sin glitch ni breakdown).
+- **Parte 2 (~130 BPM, más rápido):** **funk carioca acelerado + dembow**, bajo pesado, sintes de neón; voz rapeada con energía; coro y post-coro para gritar en grupo.
 - **Glitch Break:** el beat se congela y tartamudea (stutter edits, cortes de cinta, voces picadas), luces estroboscópicas, y regresa todo de golpe para el coro final.
 - **Outro:** se corta el beat; pájaros, olas y el **cuatro puertorriqueño** solo.
 
-Prompt de estilo: `two-part Brazil x Puerto Rico summer song, part one slow bossa guitar with soft cuíca, güiro, jungle birds and rain, relaxed half-sung vocals, transition with rain and frogs, then a cut-off stuttering vocal into a 7-second mid-2000s electro house synth breakdown with buzzing distorted saw bass, filter sweep, chopped stuttering beat and a riser, then a stretched vocal and a jaguar growl, then a hard beat switch into a brat-style club perreo: a neon club banger mixing Brazilian funk carioca and reggaeton dembow, heavy bass, chanty rapped Spanish vocals, glitchy stutter edits, chopped stuck vocals, beat freezes like a skipping CD, hard perreo, group chants, final drop where everything cuts to kick and claps, snare roll and riser, then a double-time hypnotic distorted Brazilian funk drop with chest-hitting sub bass and a short chant loop repeated, outro with birds, waves and a Puerto Rican cuatro`
+Prompt de estilo: `two-part Brazil x Puerto Rico summer song, part one fast energetic tropical ride on a speedboat, 108 bpm, rhythmic tropical guitar, cuica, guiro, fast Brazilian percussion, boat engine and splashing water, energetic vocals, then a quick riser and a clean hard beat switch with no glitch into a faster 130 bpm brat-style club perreo: a neon club banger mixing Brazilian funk carioca and reggaeton dembow, heavy bass, chanty rapped Spanish vocals, glitchy stutter edits, chopped stuck vocals, beat freezes like a skipping CD, hard perreo, group chants, final drop where everything cuts to kick and claps, snare roll and riser, then a double-time hypnotic distorted Brazilian funk drop with chest-hitting sub bass and a short chant loop repeated, outro with birds, waves and a Puerto Rican cuatro`
 
 ## Para el video (importante)
 - **Nada de animales reales con alcohol ni gente nadando con cocodrilos reales**: todo con animación o efectos (como el arte del cocodrilo morado de tu moodboard). Así se ve de caricatura y no hay riesgo.
