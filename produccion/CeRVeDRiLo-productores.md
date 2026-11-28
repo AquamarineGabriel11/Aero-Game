@@ -14,19 +14,19 @@ TRIP · Track 02 · BRaSiL x PuERTo RiCo
 (the corillo, close to the mic, laughing)
 "Pásame una cervezita bien friita y ready…"
 (a can cracking open — pssst)
-🎵 JINGLE (cheap 2000s synth, cuíca, the corillo shouting):
+🎵 JINGLE (cheap 2000s synth, cuíca, the corillo singing softly):
 "Una fría pa' mí y otra pa'l caimán…
-¡Fría y Caimán, de Río a San Juan!
+Fría y Caimán, de Río a San Juan
 Cerveza en la cabeza, cocodrilo con estilo…
-¡CER-VE-DRI-LO… F-M!" (FM… FM… FM…)
+CER-VE-DRI-LO… F-M" (FM… FM… FM…)
 (the CeRVeDRiLo club instrumental starts underneath, low and filtered like it is coming out of an old radio: the four-on-the-floor kick and the whistle melody of the hook "CeR-Ve-DRi-Lo")
 LOCUTOR (deep, fast, 2000s Latin radio energy, talking over the instrumental):
-"¡Wepaaa! Buenas noches, Amazonas…
+"Wepa… buenas noches, Amazonas…
 estás sintonizando CERVEDRILO FM,
-la única emisora que transmite desde un yate… ¡sin capitán!
+la única emisora que transmite desde un yate… sin capitán
 Saludos a los caimanes de la orilla, a los delfines rosados,
 y al corillo que no se quiere ir pa' su casa…
-lo más pedido de la noche… ¡CeR-VeDRi-Lo!"
+lo más pedido de la noche… CeR-VeDRi-Lo"
 (the radio instrumental cuts out mid-beat — static cuts — a speedboat engine roaring, water splashing against the hull, birds, ice in a cup, a güiro)
 
 [Verse 1]
@@ -52,7 +52,7 @@ bora, bora — ¿y ahora pa' dónde van?
 Se apaga el cielo, se apaga el río,
 dos ojos dorados entre las hojas…
 (a quick riser and a drum fill, the boat engine roaring)
-¡prendan las luces!
+prendan las luces
 (CLICK: neon lights flood the yacht — BOOM: the faster club beat drops, no glitch, clean hard switch)
 
 ━━━━━━━━ PARTE 2 · EL YATE SE VUELVE ANTRO (perreo + funk carioca) ━━━━━━━━
@@ -70,21 +70,21 @@ leopardo de pies a cabeza, chocolate de Dubái,
 very demure, very mindful… ¿pa' qué? Bye.
 
 [Pre-Chorus]
-Pull an all-nighter with Charli (¡XCX!),
-el yate prendío', esto es un party (¡party!),
+Pull an all-nighter with Charli,
+el yate prendío', esto es un party,
 embriagarme with that, with that — ¿y qué?
 si el río da vueltas y yo también,
-caimanes en la proa del manglar (¡manglar!),
-mirándome bajar, subir, perrear (¡perrear!),
+caimanes en la proa del manglar,
+mirándome bajar, subir, perrear,
 dirty money volando, nadie va a contar,
 que espere el sol — hoy no lo dejamos entrar.
 
 [Chorus]
-CeR-VeDRi-Lo, CeR-VeDRi-Lo (¡wepa!),
+CeR-VeDRi-Lo, CeR-VeDRi-Lo,
 una fría en la mano, perreando tranquilo,
-CeR-VeDRi-Lo, CeR-VeDRi-Lo (¡vai, vai!),
+CeR-VeDRi-Lo, CeR-VeDRi-Lo,
 el yate se mece y yo no pierdo el estilo,
-modo CeRVeDRiLo — no me saques del río (¡del río!),
+modo CeRVeDRiLo — no me saques del río,
 modo CeRVeDRiLo — que aquí nadie tiene frío.
 
 [Post-Chorus]
@@ -92,16 +92,16 @@ modo CeRVeDRiLo — que aquí nadie tiene frío.
 Ei, ei, ei — el yate no se para,
 ei, ei, ei — the party never stops,
 ei, ei, ei — mais uma, mais uma,
-ei, ei, ei — ¡CeRVeDRiLo!
+ei, ei, ei — CeRVeDRiLo
 
 [La Cubeta]
 (ice clinking in a metal bucket, cans sweating, the corillo counting)
-La cubeta se derrite con las frías (¡frías!),
-los hielos sudando igual que mi camisa (¡camisa!),
-uno, dos, tres… ¡nos la echamos encima! (¡ahhh!)
+La cubeta se derrite con las frías,
+los hielos sudando igual que mi camisa,
+uno, dos, tres… nos la echamos encima
 (SPLASH — ice and water everywhere, everyone screaming and laughing)
-empapaos, gritando… y la noche todavía (¡todavía!).
-¡Checa si hay más alcohol en la neverita! (¡neverita!)
+empapaos, gritando… y la noche todavía.
+Checa si hay más alcohol en la neverita
 
 [Verse 3]
 El corillo se tira al agua con los cocodrilos,
@@ -125,41 +125,41 @@ billetes en el río, cocodrilos con shades,
 in-in-intoxicated… (glitch) …no me busques mañana.
 
 [Glitch Break]
-LOCUTOR (with echo): "¡CERVEDRILO FM! ¡No le bajes!"
+LOCUTOR (with echo): "CERVEDRILO FM No le bajes"
 (the beat freezes like a skipping CD — strobe lights — then stutters back in, chopped and stuck)
 Lu-lu-luces, lu-lu-luces,
 los nenes bajo ti, bajo ti, bajo ti,
 CeR- CeR- Ve- DRi- Lo, CeR- CeR- Ve- DRi- Lo,
 más pegao', más pegao' — que el yate está mojao',
 lu-lu-luces… (stop)
-…¡CeRVeDRiLo!
+…CeRVeDRiLo
 (BOOM — everything back at full power)
 
 [Final Chorus]
-CeR-VeDRi-Lo, CeR-VeDRi-Lo (¡wepa!),
+CeR-VeDRi-Lo, CeR-VeDRi-Lo,
 una fría en la mano, perreando tranquilo,
-CeR-VeDRi-Lo, CeR-VeDRi-Lo (¡vai, vai!),
+CeR-VeDRi-Lo, CeR-VeDRi-Lo,
 el yate se mece y yo no pierdo el estilo,
-modo CeRVeDRiLo — no me saques del río (¡del río!),
+modo CeRVeDRiLo — no me saques del río,
 modo CeRVeDRiLo — que aquí nadie tiene frío.
 
 [Post-Chorus]
 Ei, ei, ei — el yate no se para,
 ei, ei, ei — the party never stops,
 ei, ei, ei — mais uma, mais uma,
-ei, ei, ei — ¡CeRVeDRiLo!
+ei, ei, ei — CeRVeDRiLo
 
 [Drop Final]
 (everything cuts except the kick and the corillo clapping… a snare roll, a riser climbing…)
-¿Están listos? — ¡más volumen!
+¿Están listos? — más volumen
 (BOOM — the beat doubles: hypnotic, distorted Brazilian funk, the bass hits your chest)
-CeR-VeDRi-Lo, CeR-VeDRi-Lo — ¡modo CeRVeDRiLo!
-CeR-VeDRi-Lo, CeR-VeDRi-Lo — ¡modo CeRVeDRiLo!
+CeR-VeDRi-Lo, CeR-VeDRi-Lo — modo CeRVeDRiLo
+CeR-VeDRi-Lo, CeR-VeDRi-Lo — modo CeRVeDRiLo
 la cintura se me va, la cintura se me va,
-la cintura se me va… (¡wepa!)
-mais uma, mais uma, mais uma — ¡dale, dale!
-(corillo) ¡Más volumen! ¡Más volumen!
-CeR-VeDRi-Lo, CeR-VeDRi-Lo — ¡modo CeRVeDRiLo!
+la cintura se me va…
+mais uma, mais uma, mais uma — dale, dale
+(corillo) más volumen… más volumen…
+CeR-VeDRi-Lo, CeR-VeDRi-Lo — modo CeRVeDRiLo
 la cintura se me va… se me va… se me va…
 
 [Glitch Ending]
@@ -222,11 +222,11 @@ Que la canción sea **fácil de seguir aunque no conozcas la letra**: bombo en c
 ## Producción (Brasil x Puerto Rico · dos beats)
 - **Parte 1 (~108 BPM):** el yate va **rápido**, volando sobre el agua: guitarra tropical con ritmo, cuíca, güiro, percusión brasileña acelerada, el motor y el agua salpicando; voz con energía.
 - **Transición:** se mete el sol, un riser rápido y un redoble con el motor rugiendo… *"¡prendan las luces!"*… CLICK, neón, y **cambio de beat limpio y directo** (sin glitch ni breakdown).
-- **Parte 2 (~130 BPM, más rápido):** **funk carioca acelerado + dembow**, bajo pesado, sintes de neón; voz rapeada con energía; coro y post-coro para gritar en grupo.
+- **Parte 2 (~130 BPM, más rápido):** **funk carioca acelerado + dembow**, bajo pesado, sintes de neón; voz rapeada con energía; coros cantados en grupo, suaves, **sin gritos**.
 - **Glitch Break:** el beat se congela y tartamudea (stutter edits, cortes de cinta, voces picadas), luces estroboscópicas, y regresa todo de golpe para el coro final.
 - **Outro:** se corta el beat; pájaros, olas y el **cuatro puertorriqueño** solo.
 
-Prompt de estilo: `two-part Brazil x Puerto Rico summer song, part one fast energetic tropical ride on a speedboat, 108 bpm, rhythmic tropical guitar, cuica, guiro, fast Brazilian percussion, boat engine and splashing water, energetic vocals, then a quick riser and a clean hard beat switch with no glitch into a faster 130 bpm brat-style club perreo: a neon club banger mixing Brazilian funk carioca and reggaeton dembow, heavy bass, chanty rapped Spanish vocals, glitchy stutter edits, chopped stuck vocals, beat freezes like a skipping CD, hard perreo, group chants, final drop where everything cuts to kick and claps, snare roll and riser, then a double-time hypnotic distorted Brazilian funk drop with chest-hitting sub bass and a short chant loop repeated, outro with birds, waves and a Puerto Rican cuatro`
+Prompt de estilo: `two-part Brazil x Puerto Rico summer song, part one fast energetic tropical ride on a speedboat, 108 bpm, rhythmic tropical guitar, cuica, guiro, fast Brazilian percussion, boat engine and splashing water, energetic vocals, then a quick riser and a clean hard beat switch with no glitch into a faster 130 bpm brat-style club perreo: a neon club banger mixing Brazilian funk carioca and reggaeton dembow, heavy bass, chanty rapped Spanish vocals, glitchy stutter edits, chopped stuck vocals, beat freezes like a skipping CD, hard perreo, smooth sung group vocals, no shouting, final drop where everything cuts to kick and claps, snare roll and riser, then a double-time hypnotic distorted Brazilian funk drop with chest-hitting sub bass and a short chant loop repeated, outro with birds, waves and a Puerto Rican cuatro`
 
 ## Para el video (importante)
 - **Nada de animales reales con alcohol ni gente nadando con cocodrilos reales**: todo con animación o efectos (como el arte del cocodrilo morado de tu moodboard). Así se ve de caricatura y no hay riesgo.

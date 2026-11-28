@@ -13,15 +13,15 @@ TRIP · Track 02 · BRaSiL x PuERTo RiCo
 [Radio Intro: corillo y locutor]
 Pásame una cervezita bien friita y ready…
 Una fría pa' mí y otra pa'l caimán…
-¡Fría y Caimán, de Río a San Juan!
+Fría y Caimán, de Río a San Juan
 Cerveza en la cabeza, cocodrilo con estilo…
-¡CER-VE-DRI-LO… F-M!
-¡Wepaaa! Buenas noches, Amazonas…
+CER-VE-DRI-LO… F-M
+Wepa… buenas noches, Amazonas…
 estás sintonizando CERVEDRILO FM,
-la única emisora que transmite desde un yate… ¡sin capitán!
+la única emisora que transmite desde un yate… sin capitán
 Saludos a los caimanes de la orilla, a los delfines rosados,
 y al corillo que no se quiere ir pa' su casa…
-lo más pedido de la noche… ¡CeR-VeDRi-Lo!
+lo más pedido de la noche… CeR-VeDRi-Lo
 
 [Verse 1: él]
 Un yate volando en el pantano, rapidito, rapidito,
@@ -42,7 +42,7 @@ bora, bora — ¿y ahora pa' dónde van?
 [Transition: él]
 Se apaga el cielo, se apaga el río,
 dos ojos dorados entre las hojas…
-¡prendan las luces!
+prendan las luces
 
 [Verse 2: él]
 Se prende el neón — verde lima, verde menta,
@@ -56,35 +56,35 @@ leopardo de pies a cabeza, chocolate de Dubái,
 very demure, very mindful… ¿pa' qué? Bye.
 
 [Pre-Chorus: ella]
-Pull an all-nighter with Charli (¡XCX!),
-el yate prendío', esto es un party (¡party!),
+Pull an all-nighter with Charli,
+el yate prendío', esto es un party,
 embriagarme with that, with that — ¿y qué?
 si el río da vueltas y yo también,
-caimanes en la proa del manglar (¡manglar!),
-mirándome bajar, subir, perrear (¡perrear!),
+caimanes en la proa del manglar,
+mirándome bajar, subir, perrear,
 dirty money volando, nadie va a contar,
 que espere el sol — hoy no lo dejamos entrar.
 
 [Chorus: los dos + corillo]
-CeR-VeDRi-Lo, CeR-VeDRi-Lo (¡wepa!),
+CeR-VeDRi-Lo, CeR-VeDRi-Lo,
 una fría en la mano, perreando tranquilo,
-CeR-VeDRi-Lo, CeR-VeDRi-Lo (¡vai, vai!),
+CeR-VeDRi-Lo, CeR-VeDRi-Lo,
 el yate se mece y yo no pierdo el estilo,
-modo CeRVeDRiLo — no me saques del río (¡del río!),
+modo CeRVeDRiLo — no me saques del río,
 modo CeRVeDRiLo — que aquí nadie tiene frío.
 
 [Post-Chorus: los dos + corillo]
 Ei, ei, ei — el yate no se para,
 ei, ei, ei — the party never stops,
 ei, ei, ei — mais uma, mais uma,
-ei, ei, ei — ¡CeRVeDRiLo!
+ei, ei, ei — CeRVeDRiLo
 
 [La Cubeta: corillo]
-La cubeta se derrite con las frías (¡frías!),
-los hielos sudando igual que mi camisa (¡camisa!),
-uno, dos, tres… ¡nos la echamos encima! (¡ahhh!)
-empapaos, gritando… y la noche todavía (¡todavía!).
-¡Checa si hay más alcohol en la neverita! (¡neverita!)
+La cubeta se derrite con las frías,
+los hielos sudando igual que mi camisa,
+uno, dos, tres… nos la echamos encima
+empapaos, gritando… y la noche todavía.
+Checa si hay más alcohol en la neverita
 
 [Verse 3: él]
 El corillo se tira al agua con los cocodrilos,
@@ -107,37 +107,37 @@ billetes en el río, cocodrilos con shades,
 in-in-intoxicated… no me busques mañana.
 
 [Glitch Break: locutor + los dos]
-¡CERVEDRILO FM! ¡No le bajes!
+CERVEDRILO FM No le bajes
 Lu-lu-luces, lu-lu-luces,
 los nenes bajo ti, bajo ti, bajo ti,
 CeR- CeR- Ve- DRi- Lo, CeR- CeR- Ve- DRi- Lo,
 más pegao', más pegao' — que el yate está mojao',
 lu-lu-luces…
-¡CeRVeDRiLo!
+CeRVeDRiLo
 
 [Final Chorus: los dos + corillo]
-CeR-VeDRi-Lo, CeR-VeDRi-Lo (¡wepa!),
+CeR-VeDRi-Lo, CeR-VeDRi-Lo,
 una fría en la mano, perreando tranquilo,
-CeR-VeDRi-Lo, CeR-VeDRi-Lo (¡vai, vai!),
+CeR-VeDRi-Lo, CeR-VeDRi-Lo,
 el yate se mece y yo no pierdo el estilo,
-modo CeRVeDRiLo — no me saques del río (¡del río!),
+modo CeRVeDRiLo — no me saques del río,
 modo CeRVeDRiLo — que aquí nadie tiene frío.
 
 [Post-Chorus: los dos + corillo]
 Ei, ei, ei — el yate no se para,
 ei, ei, ei — the party never stops,
 ei, ei, ei — mais uma, mais uma,
-ei, ei, ei — ¡CeRVeDRiLo!
+ei, ei, ei — CeRVeDRiLo
 
 [Drop Final: los dos + corillo]
-¿Están listos? — ¡Más volumen!
-CeR-VeDRi-Lo, CeR-VeDRi-Lo — ¡modo CeRVeDRiLo!
-CeR-VeDRi-Lo, CeR-VeDRi-Lo — ¡modo CeRVeDRiLo!
+Sube el volumen… despacito…
+CeR-VeDRi-Lo, CeR-VeDRi-Lo — modo CeRVeDRiLo
+CeR-VeDRi-Lo, CeR-VeDRi-Lo — modo CeRVeDRiLo
 la cintura se me va, la cintura se me va,
-la cintura se me va… (¡wepa!)
-mais uma, mais uma, mais uma — ¡dale, dale!
-¡Más volumen! ¡Más volumen!
-CeR-VeDRi-Lo, CeR-VeDRi-Lo — ¡modo CeRVeDRiLo!
+la cintura se me va…
+mais uma, mais uma, mais uma — dale, dale
+más volumen… más volumen…
+CeR-VeDRi-Lo, CeR-VeDRi-Lo — modo CeRVeDRiLo
 la cintura se me va… se me va… se me va…
 
 [Glitch Ending: ella]
@@ -240,11 +240,11 @@ El corillo viaja por Brasil en el verano de 2024, y una del grupo es **boricua**
 ## Producción (Brasil x Puerto Rico · dos beats)
 - **Parte 1 (~108 BPM):** el yate va **rápido**, volando sobre el agua: guitarra tropical con ritmo, cuíca, güiro, percusión brasileña acelerada, el motor y el agua salpicando; voz con energía.
 - **Transición:** se mete el sol, un riser rápido y un redoble con el motor rugiendo… *"¡prendan las luces!"*… CLICK, neón, y **cambio de beat limpio y directo** (sin glitch ni breakdown).
-- **Parte 2 (~130 BPM, más rápido):** **funk carioca acelerado + dembow**, bajo pesado, sintes de neón; voz rapeada con energía; coro y post-coro para gritar en grupo.
+- **Parte 2 (~130 BPM, más rápido):** **funk carioca acelerado + dembow**, bajo pesado, sintes de neón; voz rapeada con energía; coros cantados en grupo, suaves, **sin gritos**.
 - **Glitch Break:** el beat se congela y tartamudea (stutter edits, cortes de cinta, voces picadas), luces estroboscópicas, y regresa todo de golpe para el coro final.
 - **Outro:** se corta el beat; pájaros, olas y el **cuatro puertorriqueño** solo.
 
-Prompt de estilo: `two-part Brazil x Puerto Rico summer song, part one fast energetic tropical ride on a speedboat, 108 bpm, rhythmic tropical guitar, cuica, guiro, fast Brazilian percussion, boat engine and splashing water, energetic vocals, then a quick riser and a clean hard beat switch with no glitch into a faster 130 bpm brat-style club perreo: a neon club banger mixing Brazilian funk carioca and reggaeton dembow, heavy bass, chanty rapped Spanish vocals, glitchy stutter edits, chopped stuck vocals, beat freezes like a skipping CD, hard perreo, group chants, final drop where everything cuts to kick and claps, snare roll and riser, then a double-time hypnotic distorted Brazilian funk drop with chest-hitting sub bass and a short chant loop repeated, outro with birds, waves and a Puerto Rican cuatro`
+Prompt de estilo: `two-part Brazil x Puerto Rico summer song, part one fast energetic tropical ride on a speedboat, 108 bpm, rhythmic tropical guitar, cuica, guiro, fast Brazilian percussion, boat engine and splashing water, energetic vocals, then a quick riser and a clean hard beat switch with no glitch into a faster 130 bpm brat-style club perreo: a neon club banger mixing Brazilian funk carioca and reggaeton dembow, heavy bass, chanty rapped Spanish vocals, glitchy stutter edits, chopped stuck vocals, beat freezes like a skipping CD, hard perreo, smooth sung group vocals, no shouting, final drop where everything cuts to kick and claps, snare roll and riser, then a double-time hypnotic distorted Brazilian funk drop with chest-hitting sub bass and a short chant loop repeated, outro with birds, waves and a Puerto Rican cuatro`
 
 ## Tendencias 2024 en la letra
 POV · aura (+1000 aura) · "very demure, very mindful" (con un "No") · dress to impress · brain rot (palabra del año 2024) · gatekeeping · unbothered · "___ has entered the chat" · group chat · animal print, verde lima, chocolate de Dubái, Brazilcore (camiseta de Brasil).

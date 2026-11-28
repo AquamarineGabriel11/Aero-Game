@@ -115,15 +115,15 @@ TRIP · Track 02 · BRaSiL x PuERTo RiCo
 [Radio Intro: corillo y locutor]
 Pásame una cervezita bien friita y ready…
 Una fría pa' mí y otra pa'l caimán…
-¡Fría y Caimán, de Río a San Juan!
+Fría y Caimán, de Río a San Juan
 Cerveza en la cabeza, cocodrilo con estilo…
-¡CER-VE-DRI-LO… F-M!
-¡Wepaaa! Buenas noches, Amazonas…
+CER-VE-DRI-LO… F-M
+Wepa… buenas noches, Amazonas…
 estás sintonizando CERVEDRILO FM,
-la única emisora que transmite desde un yate… ¡sin capitán!
+la única emisora que transmite desde un yate… sin capitán
 Saludos a los caimanes de la orilla, a los delfines rosados,
 y al corillo que no se quiere ir pa' su casa…
-lo más pedido de la noche… ¡CeR-VeDRi-Lo!
+lo más pedido de la noche… CeR-VeDRi-Lo
 
 [Verse 1: él]
 Un yate volando en el pantano, rapidito, rapidito,
@@ -144,7 +144,7 @@ bora, bora — ¿y ahora pa' dónde van?
 [Transition: él]
 Se apaga el cielo, se apaga el río,
 dos ojos dorados entre las hojas…
-¡prendan las luces!
+prendan las luces
 
 [Verse 2: él]
 Se prende el neón — verde lima, verde menta,
@@ -158,35 +158,35 @@ leopardo de pies a cabeza, chocolate de Dubái,
 very demure, very mindful… ¿pa' qué? Bye.
 
 [Pre-Chorus: ella]
-Pull an all-nighter with Charli (¡XCX!),
-el yate prendío', esto es un party (¡party!),
+Pull an all-nighter with Charli,
+el yate prendío', esto es un party,
 embriagarme with that, with that — ¿y qué?
 si el río da vueltas y yo también,
-caimanes en la proa del manglar (¡manglar!),
-mirándome bajar, subir, perrear (¡perrear!),
+caimanes en la proa del manglar,
+mirándome bajar, subir, perrear,
 dirty money volando, nadie va a contar,
 que espere el sol — hoy no lo dejamos entrar.
 
 [Chorus: los dos + corillo]
-CeR-VeDRi-Lo, CeR-VeDRi-Lo (¡wepa!),
+CeR-VeDRi-Lo, CeR-VeDRi-Lo,
 una fría en la mano, perreando tranquilo,
-CeR-VeDRi-Lo, CeR-VeDRi-Lo (¡vai, vai!),
+CeR-VeDRi-Lo, CeR-VeDRi-Lo,
 el yate se mece y yo no pierdo el estilo,
-modo CeRVeDRiLo — no me saques del río (¡del río!),
+modo CeRVeDRiLo — no me saques del río,
 modo CeRVeDRiLo — que aquí nadie tiene frío.
 
 [Post-Chorus: los dos + corillo]
 Ei, ei, ei — el yate no se para,
 ei, ei, ei — the party never stops,
 ei, ei, ei — mais uma, mais uma,
-ei, ei, ei — ¡CeRVeDRiLo!
+ei, ei, ei — CeRVeDRiLo
 
 [La Cubeta: corillo]
-La cubeta se derrite con las frías (¡frías!),
-los hielos sudando igual que mi camisa (¡camisa!),
-uno, dos, tres… ¡nos la echamos encima! (¡ahhh!)
-empapaos, gritando… y la noche todavía (¡todavía!).
-¡Checa si hay más alcohol en la neverita! (¡neverita!)
+La cubeta se derrite con las frías,
+los hielos sudando igual que mi camisa,
+uno, dos, tres… nos la echamos encima
+empapaos, gritando… y la noche todavía.
+Checa si hay más alcohol en la neverita
 
 [Verse 3: él]
 El corillo se tira al agua con los cocodrilos,
@@ -209,37 +209,37 @@ billetes en el río, cocodrilos con shades,
 in-in-intoxicated… no me busques mañana.
 
 [Glitch Break: locutor + los dos]
-¡CERVEDRILO FM! ¡No le bajes!
+CERVEDRILO FM No le bajes
 Lu-lu-luces, lu-lu-luces,
 los nenes bajo ti, bajo ti, bajo ti,
 CeR- CeR- Ve- DRi- Lo, CeR- CeR- Ve- DRi- Lo,
 más pegao', más pegao' — que el yate está mojao',
 lu-lu-luces…
-¡CeRVeDRiLo!
+CeRVeDRiLo
 
 [Final Chorus: los dos + corillo]
-CeR-VeDRi-Lo, CeR-VeDRi-Lo (¡wepa!),
+CeR-VeDRi-Lo, CeR-VeDRi-Lo,
 una fría en la mano, perreando tranquilo,
-CeR-VeDRi-Lo, CeR-VeDRi-Lo (¡vai, vai!),
+CeR-VeDRi-Lo, CeR-VeDRi-Lo,
 el yate se mece y yo no pierdo el estilo,
-modo CeRVeDRiLo — no me saques del río (¡del río!),
+modo CeRVeDRiLo — no me saques del río,
 modo CeRVeDRiLo — que aquí nadie tiene frío.
 
 [Post-Chorus: los dos + corillo]
 Ei, ei, ei — el yate no se para,
 ei, ei, ei — the party never stops,
 ei, ei, ei — mais uma, mais uma,
-ei, ei, ei — ¡CeRVeDRiLo!
+ei, ei, ei — CeRVeDRiLo
 
 [Drop Final: los dos + corillo]
-¿Están listos? — ¡Más volumen!
-CeR-VeDRi-Lo, CeR-VeDRi-Lo — ¡modo CeRVeDRiLo!
-CeR-VeDRi-Lo, CeR-VeDRi-Lo — ¡modo CeRVeDRiLo!
+Sube el volumen… despacito…
+CeR-VeDRi-Lo, CeR-VeDRi-Lo — modo CeRVeDRiLo
+CeR-VeDRi-Lo, CeR-VeDRi-Lo — modo CeRVeDRiLo
 la cintura se me va, la cintura se me va,
-la cintura se me va… (¡wepa!)
-mais uma, mais uma, mais uma — ¡dale, dale!
-¡Más volumen! ¡Más volumen!
-CeR-VeDRi-Lo, CeR-VeDRi-Lo — ¡modo CeRVeDRiLo!
+la cintura se me va…
+mais uma, mais uma, mais uma — dale, dale
+más volumen… más volumen…
+CeR-VeDRi-Lo, CeR-VeDRi-Lo — modo CeRVeDRiLo
 la cintura se me va… se me va… se me va…
 
 [Glitch Ending: ella]
