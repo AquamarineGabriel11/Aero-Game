@@ -74,8 +74,8 @@ Winter in Tokyo, fog on the street,
 your side of the bed still cold on the sheets,
 "Extra work, baby, I'm still in town" —
 then why does your phone keep turning me down?
-I asked for a picture of Fuji at dawn,
-one little photo to prove you're not gone,
+Fuji in our window, every single dawn —
+I asked for one picture to prove you're not gone,
 you read it, you left it, you let it ring,
 and I learned that silence can say everything.
 
@@ -142,6 +142,7 @@ so tell me, baby… what does that mean?
 
 [Final Chorus]
 (just voice and piano)
+The wind comes down from Fuji… and hits me like you used to,
 Seen, seen, I'm still on seen,
 seen, seen, I'm still on seen,
 (everything comes back)
@@ -170,8 +171,8 @@ Invierno en Tokio, niebla en la calle,
 tu lado de la cama sigue frío en las sábanas,
 "Trabajo extra, amor, sigo en la ciudad",
 ¿entonces por qué tu celular me sigue rechazando?
-Te pedí una foto del Fuji al amanecer,
-una fotito para probar que no te has ido,
+El Fuji en nuestra ventana, cada amanecer,
+te pedí una foto para probar que no te has ido,
 la leíste, la dejaste, la dejaste sonar,
 y aprendí que el silencio lo dice todo.
 
@@ -223,6 +224,7 @@ la tienes a ella en Londres y a mí en tu pantalla,
 así que dime, amor… ¿qué significa eso?
 
 [Coro Final]
+El viento baja del Fuji… y me pega como tú lo hacías,
 Visto, visto, sigo en visto (x2),
 lo vas a ver todo, nunca vas a contestar,
 y el Fuji esconde su cara del cielo…

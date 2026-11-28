@@ -18,8 +18,8 @@ Winter in Tokyo, fog on the street,
 your side of the bed still cold on the sheets,
 "Extra work, baby, I'm still in town" —
 then why does your phone keep turning me down?
-I asked for a picture of Fuji at dawn,
-one little photo to prove you're not gone,
+Fuji in our window, every single dawn —
+I asked for one picture to prove you're not gone,
 you read it, you left it, you let it ring,
 and I learned that silence can say everything.
 
@@ -86,6 +86,7 @@ so tell me, baby… what does that mean?
 
 [Final Chorus]
 (just voice and piano)
+The wind comes down from Fuji… and hits me like you used to,
 Seen, seen, I'm still on seen,
 seen, seen, I'm still on seen,
 (everything comes back)
