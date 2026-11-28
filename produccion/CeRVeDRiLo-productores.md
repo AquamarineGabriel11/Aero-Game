@@ -216,6 +216,11 @@ Lo que hace que no puedas dejar de moverte:
 Mientras el locutor presenta (*"¡Wepaaa! Buenas noches, Amazonas…"*), **suena de fondo el instrumental del coro de CeRVeDRiLo**: bajito, filtrado como si saliera de una radio vieja (sin graves, con un poco de estática), con el bombo y el silbido de la melodía "CeR-Ve-DRi-Lo". Cuando el locutor dice *"¡CeR-VeDRi-Lo!"*, el instrumental se corta de golpe y entra el yate (Parte 1).
 - Es un **adelanto**: el oyente escucha el gancho desde el segundo 10, y cuando llega el coro de verdad en la Parte 2, ya lo reconoce y explota.
 
+## Para que NO suene a rock
+- **Evitar en el estilo:** "distorted", "heavy", "electro breakdown", "riser" largo, "glitch", "electric guitar". La IA (y algunos productores) los leen como rock.
+- **Usar:** "reggaeton", "dembow", "tamborzão", "funk carioca", "808 limpio", "guitarra acústica de nylon", "dance-pop", "voz relajada, cantada, sin gritos".
+- **Excluir:** rock, metal, punk, electric guitar, distorted guitar, power chords, rock drums, screaming.
+
 ## Dance pop en los coros (decisión de Gabriel)
 Que la canción sea **fácil de seguir aunque no conozcas la letra**: bombo en cada tiempo en los coros, un riff de sinte que dobla la melodía de "CeR-Ve-DRi-Lo", 4 acordes en loop y un "oh-oh-oh" sin palabras detrás del coro. Los versos siguen con perreo/funk; el coro se abre a dance pop.
 
@@ -226,7 +231,7 @@ Que la canción sea **fácil de seguir aunque no conozcas la letra**: bombo en c
 - **Glitch Break:** el beat se congela y tartamudea (stutter edits, cortes de cinta, voces picadas), luces estroboscópicas, y regresa todo de golpe para el coro final.
 - **Outro:** se corta el beat; pájaros, olas y el **cuatro puertorriqueño** solo.
 
-Prompt de estilo: `two-part Brazil x Puerto Rico summer song, part one fast energetic tropical ride on a speedboat, 108 bpm, rhythmic tropical guitar, cuica, guiro, fast Brazilian percussion, boat engine and splashing water, energetic vocals, then a quick riser and a clean hard beat switch with no glitch into a faster 130 bpm brat-style club perreo: a neon club banger mixing Brazilian funk carioca and reggaeton dembow, heavy bass, chanty rapped Spanish vocals, glitchy stutter edits, chopped stuck vocals, beat freezes like a skipping CD, hard perreo, smooth sung group vocals, no shouting, final drop where everything cuts to kick and claps, snare roll and riser, then a double-time hypnotic distorted Brazilian funk drop with chest-hitting sub bass and a short chant loop repeated, outro with birds, waves and a Puerto Rican cuatro`
+Prompt de estilo: `Latin reggaeton and Brazilian funk carioca club song, no rock, two parts: part one fast tropical speedboat ride, 108 bpm, nylon acoustic guitar, cuica, guiro, Brazilian percussion, water splashing; then a quick riser and a clean beat switch into a faster 130 bpm club perreo: dembow rhythm, tamborzao funk drums, deep clean 808 bass, bright synth riff, dance-pop chorus with four-on-the-floor kick, catchy whistle melody, smooth cool laid-back Spanish vocals, sung not shouted, smooth group vocals, warm polished mix, outro with birds, waves and a Puerto Rican cuatro`
 
 ## Para el video (importante)
 - **Nada de animales reales con alcohol ni gente nadando con cocodrilos reales**: todo con animación o efectos (como el arte del cocodrilo morado de tu moodboard). Así se ve de caricatura y no hay riesgo.
