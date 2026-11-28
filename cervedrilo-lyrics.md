@@ -106,13 +106,10 @@ el jaguar en mi piel — esto ya no es normal,
 billetes en el río, cocodrilos con shades,
 in-in-intoxicated… no me busques mañana.
 
-[Glitch Break: locutor + los dos]
+[Transition 2: locutor + los dos]
 CERVEDRILO FM… no le bajes…
-Lu-lu-luces, lu-lu-luces,
-los nenes bajo ti, bajo ti, bajo ti,
-CeR- CeR- Ve- DRi- Lo, CeR- CeR- Ve- DRi- Lo,
-más pegao', más pegao' — que el yate está mojao',
-lu-lu-luces…
+luces, luces, los nenes bajo ti,
+más pegao', más pegao', que el yate está mojao',
 CeRVeDRiLo…
 
 [Final Chorus: los dos + corillo]
@@ -140,9 +137,6 @@ más volumen… más volumen…
 CeR-VeDRi-Lo, CeR-VeDRi-Lo — modo CeRVeDRiLo
 la cintura se me va… se me va… se me va…
 
-[Glitch Ending: ella]
-In-in-in-intoxi— in-in— in—
-
 [Outro: ella]
 Se prenden las luces del cielo…
 los cocodrilos dormidos en la orilla…
@@ -167,10 +161,10 @@ no apaguen la radio.
 (Nota del título anterior, PRoPiNa:) Los billetes que llueven en el antro del yate, y la actitud de ella: *"este verano lo pago yo"*. Ella paga, ella deja la propina, ella manda. Se escribía **PRoPiNa**. Sin tildes ni "ñ".
 
 ## Referencias del club (Parte 2)
-SaWaDiKa (LISA, 2026) · Tarde (Kenia Os, 2026), su final glitcheado · Power Trip (JENNIE), la parte del rap y el final · Guess (Charli XCX con Billie Eilish) · Club classics (Charli XCX) · EoO (Bad Bunny). Solo inspiración: no se copia letra, melodía ni sample.
+SaWaDiKa (LISA, 2026) · Tarde (Kenia Os, 2026) · Power Trip (JENNIE): la parte del rap y **la transición** (el beat baja y vuelve a subir, sin glitch) · Guess (Charli XCX con Billie Eilish) · Club classics (Charli XCX) · EoO (Bad Bunny). Solo inspiración: no se copia letra, melodía ni sample.
 - **Rap de canto pegajoso** que se repite como cántico (estilo SaWaDiKa).
 - **Perreo duro hasta el suelo**, rap bailable (estilo la parte del rap de Power Trip).
-- **Glitcheado y trabado:** el beat se congela como CD rayado y regresa cortado; voces picadas y repetidas ("se mece, se mece", "CeR-CeR-CeRVeDRiLo", "lu-lu-luces"), luces estroboscópicas (estilo Club classics).
+- **Transición estilo club (sin glitch):** antes del coro final el beat baja a solo el bajo y un bombo suave, la voz cercana y relajada, y sube rápido de nuevo. Un cambio limpio.
 - **El final** con un cambio fuerte, como el cierre de Tarde.
 
 ## El gancho: "modo CeRVeDRiLo"
@@ -183,7 +177,7 @@ SaWaDiKa (LISA, 2026) · Tarde (Kenia Os, 2026), su final glitcheado · Power Tr
 **"Se mece, se mece, el yate se mece"**: el yate se balancea en el agua igual que la cadera al perrear. Doble sentido, repetición pegajosa estilo reguetón. Rima: *colada / acaba* y *mece / duerme*.
 
 ## El rap (frases de Gabriel)
-*"Intoxicated"*, *"look, my thong"* y *"tattoo inside her lip"*: inglés atrevido, picado y glitcheado, en un rap medio susurrado con actitud. El tatuaje por dentro del labio es real (se ve solo cuando se baja el labio o cuando se ríe).
+*"Intoxicated"*, *"look, my thong"* y *"tattoo inside her lip"*: inglés atrevido, en un rap medio susurrado con actitud. El tatuaje por dentro del labio es real (se ve solo cuando se baja el labio o cuando se ríe).
 
 ## El Drop Final (la parte que te obliga a subirle el volumen)
 Lo que hace que no puedas dejar de moverte:
@@ -196,7 +190,7 @@ Lo que hace que no puedas dejar de moverte:
 
 ## CERVEDRILO FM (la radio de la canción)
 - **Nombre:** *cerve*za + coco*drilo*. Jingle: *"Una fría pa' mí y otra pa'l caimán… ¡Fría y Caimán, de Río a San Juan! Cerveza en la cabeza, cocodrilo con estilo… ¡CER-VE-DRI-LO FM!"* (líneas de Gabriel: *"Pásame una cervezita bien friita y ready"*, *"una fría pa' mí y otra pa'l caimán"*, *"Fría y Caimán, de Río a San Juan"*).
-- **Aparece 3 veces:** el Radio Intro, un grito antes del Glitch Break y la despedida al amanecer.
+- **Aparece 3 veces:** el Radio Intro, una frase antes de la Transición 2 y la despedida al amanecer.
 - **Voz del locutor:** grave, rápida, de radio latina de los 2000, con efecto de "dentro de la radio" y estática.
 - *"Una fría"* = una cerveza en Puerto Rico.
 
@@ -241,7 +235,7 @@ El corillo viaja por Brasil en el verano de 2024, y una del grupo es **boricua**
 - **Parte 1 (~108 BPM):** el yate va **rápido**, volando sobre el agua: guitarra tropical con ritmo, cuíca, güiro, percusión brasileña acelerada, el motor y el agua salpicando; voz con energía.
 - **Transición:** se mete el sol, un riser rápido y un redoble con el motor rugiendo… *"¡prendan las luces!"*… CLICK, neón, y **cambio de beat limpio y directo** (sin glitch ni breakdown).
 - **Parte 2 (~130 BPM, más rápido):** **funk carioca acelerado + dembow**, bajo pesado, sintes de neón; voz rapeada con energía; coros cantados en grupo, suaves, **sin gritos**.
-- **Glitch Break:** el beat se congela y tartamudea (stutter edits, cortes de cinta, voces picadas), luces estroboscópicas, y regresa todo de golpe para el coro final.
+- **Transición 2:** el beat baja a solo el bajo 808 y un bombo suave, la voz cercana, y sube rápido para el coro final. Sin glitch.
 - **Outro:** se corta el beat; pájaros, olas y el **cuatro puertorriqueño** solo.
 
 Prompt de estilo: `Latin reggaeton and Brazilian funk carioca club song, no rock, two parts: part one fast tropical speedboat ride, 108 bpm, nylon acoustic guitar, cuica, guiro, Brazilian percussion, water splashing; then a quick riser and a clean beat switch into a faster 130 bpm club perreo: dembow rhythm, tamborzao funk drums, deep clean 808 bass, bright synth riff, dance-pop chorus with four-on-the-floor kick, catchy whistle melody, smooth cool laid-back Spanish vocals, sung not shouted, smooth group vocals, warm polished mix, outro with birds, waves and a Puerto Rican cuatro`

@@ -103,13 +103,10 @@ el jaguar en mi piel — esto ya no es normal,
 billetes en el río, cocodrilos con shades,
 in-in-intoxicated… no me busques mañana.
 
-[Glitch Break: locutor + los dos]
+[Transition 2: locutor + los dos]
 CERVEDRILO FM… no le bajes…
-Lu-lu-luces, lu-lu-luces,
-los nenes bajo ti, bajo ti, bajo ti,
-CeR- CeR- Ve- DRi- Lo, CeR- CeR- Ve- DRi- Lo,
-más pegao', más pegao' — que el yate está mojao',
-lu-lu-luces…
+luces, luces, los nenes bajo ti,
+más pegao', más pegao', que el yate está mojao',
 CeRVeDRiLo…
 
 [Final Chorus: los dos + corillo]
@@ -137,9 +134,6 @@ más volumen… más volumen…
 CeR-VeDRi-Lo, CeR-VeDRi-Lo — modo CeRVeDRiLo
 la cintura se me va… se me va… se me va…
 
-[Glitch Ending: ella]
-In-in-in-intoxi— in-in— in—
-
 [Outro: ella]
 Se prenden las luces del cielo…
 los cocodrilos dormidos en la orilla…
@@ -165,9 +159,9 @@ no apaguen la radio.
 | **Transición** | — | Se mete el sol, riser rápido y redoble con el motor rugiendo → *"¡prendan las luces!"* → CLICK, neón → **cambio de beat limpio**, sin glitch. |
 | **Parte 2 · El antro** | ~130 BPM (más rápido) | **Funk carioca + dembow**, bajo 808 pesado, sintes de neón. Rap con actitud, coros cantados (sin gritos). |
 | **Coros** | ~130 BPM | **Dance pop:** bombo en cada tiempo, riff de sinte que dobla la melodía de "CeR-Ve-DRi-Lo" (sube-sube-baja-baja), silbido pegajoso, "oh-oh" sin palabras. |
-| **Glitch Break** | — | El beat se congela como CD rayado, cortes y voces picadas, luces estroboscópicas. |
+| **Transición 2** | — | El beat baja a solo el bajo y un bombo suave, voz cercana y relajada, y sube rápido para el coro final (estilo Power Trip de JENNIE). Sin glitch. |
 | **Drop Final** | doble tiempo | Solo bombo y palmas → redoble y riser → **funk brasileño hipnótico y distorsionado**, bajo que se siente en el pecho. |
-| **Outro** | — | Tape stop, silencio, amanecer: pájaros, olas y el **cuatro puertorriqueño** solo. Cierra el locutor cansado. |
+| **Outro** | — | Se apaga el beat, silencio, amanecer: pájaros, olas y el **cuatro puertorriqueño** solo. Cierra el locutor cansado. |
 
 **Voces:** hombre y mujer (canción de club), más el corillo y el locutor. Español de Puerto Rico ~70%, inglés ~20%, portugués ~10%.
 

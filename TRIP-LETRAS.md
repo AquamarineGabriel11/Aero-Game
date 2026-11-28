@@ -208,13 +208,10 @@ el jaguar en mi piel — esto ya no es normal,
 billetes en el río, cocodrilos con shades,
 in-in-intoxicated… no me busques mañana.
 
-[Glitch Break: locutor + los dos]
+[Transition 2: locutor + los dos]
 CERVEDRILO FM… no le bajes…
-Lu-lu-luces, lu-lu-luces,
-los nenes bajo ti, bajo ti, bajo ti,
-CeR- CeR- Ve- DRi- Lo, CeR- CeR- Ve- DRi- Lo,
-más pegao', más pegao' — que el yate está mojao',
-lu-lu-luces…
+luces, luces, los nenes bajo ti,
+más pegao', más pegao', que el yate está mojao',
 CeRVeDRiLo…
 
 [Final Chorus: los dos + corillo]
@@ -241,9 +238,6 @@ mais uma, mais uma, mais uma — dale, dale
 más volumen… más volumen…
 CeR-VeDRi-Lo, CeR-VeDRi-Lo — modo CeRVeDRiLo
 la cintura se me va… se me va… se me va…
-
-[Glitch Ending: ella]
-In-in-in-intoxi— in-in— in—
 
 [Outro: ella]
 Se prenden las luces del cielo…
