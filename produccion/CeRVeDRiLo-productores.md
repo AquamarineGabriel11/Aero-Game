@@ -19,14 +19,15 @@ TRIP · Track 02 · BRaSiL x PuERTo RiCo
 ¡Fría y Caimán, de Río a San Juan!
 Cerveza en la cabeza, cocodrilo con estilo…
 ¡CER-VE-DRI-LO… F-M!" (FM… FM… FM…)
-LOCUTOR (deep, fast, 2000s Latin radio energy):
+(the CeRVeDRiLo club instrumental starts underneath, low and filtered like it is coming out of an old radio: the four-on-the-floor kick and the whistle melody of the hook "CeR-Ve-DRi-Lo")
+LOCUTOR (deep, fast, 2000s Latin radio energy, talking over the instrumental):
 "¡Wepaaa! Buenas noches, Amazonas…
 estás sintonizando CERVEDRILO FM,
 la única emisora que transmite desde un yate… ¡sin capitán!
 Saludos a los caimanes de la orilla, a los delfines rosados,
 y al corillo que no se quiere ir pa' su casa…
 lo más pedido de la noche… ¡CeR-VeDRi-Lo!"
-(static cuts — a boat engine low, water against the hull, birds, ice in a cup, a güiro)
+(the radio instrumental cuts out mid-beat — static cuts — a boat engine low, water against the hull, birds, ice in a cup, a güiro)
 
 [Verse 1]
 (relaxed, half-sung)
@@ -215,6 +216,10 @@ Lo que hace que no puedas dejar de moverte:
 - **Aparece 3 veces:** el Radio Intro, un grito antes del Glitch Break y la despedida al amanecer.
 - **Voz del locutor:** grave, rápida, de radio latina de los 2000, con efecto de "dentro de la radio" y estática.
 - *"Una fría"* = una cerveza en Puerto Rico.
+
+## El instrumental de fondo en la radio (idea de Gabriel)
+Mientras el locutor presenta (*"¡Wepaaa! Buenas noches, Amazonas…"*), **suena de fondo el instrumental del coro de CeRVeDRiLo**: bajito, filtrado como si saliera de una radio vieja (sin graves, con un poco de estática), con el bombo y el silbido de la melodía "CeR-Ve-DRi-Lo". Cuando el locutor dice *"¡CeR-VeDRi-Lo!"*, el instrumental se corta de golpe y entra el yate (Parte 1).
+- Es un **adelanto**: el oyente escucha el gancho desde el segundo 10, y cuando llega el coro de verdad en la Parte 2, ya lo reconoce y explota.
 
 ## Dance pop en los coros (decisión de Gabriel)
 Que la canción sea **fácil de seguir aunque no conozcas la letra**: bombo en cada tiempo en los coros, un riff de sinte que dobla la melodía de "CeR-Ve-DRi-Lo", 4 acordes en loop y un "oh-oh-oh" sin palabras detrás del coro. Los versos siguen con perreo/funk; el coro se abre a dance pop.
