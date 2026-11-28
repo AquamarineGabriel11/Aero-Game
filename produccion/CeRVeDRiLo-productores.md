@@ -16,7 +16,7 @@ TRIP · Track 02 · BRaSiL x PuERTo RiCo
 (a can cracking open — pssst)
 🎵 JINGLE (cheap 2000s synth, cuíca, the corillo singing softly):
 "Una fría pa' mí y otra pa'l caimán…
-Fría y Caimán, de Río a San Juan
+Fría y Caimán, de Río a San Juan…
 Cerveza en la cabeza, cocodrilo con estilo…
 CER-VE-DRI-LO… F-M" (FM… FM… FM…)
 (the CeRVeDRiLo club instrumental starts underneath, low and filtered like it is coming out of an old radio: the four-on-the-floor kick and the whistle melody of the hook "CeR-Ve-DRi-Lo")
@@ -52,7 +52,7 @@ bora, bora — ¿y ahora pa' dónde van?
 Se apaga el cielo, se apaga el río,
 dos ojos dorados entre las hojas…
 (a quick riser and a drum fill, the boat engine roaring)
-prendan las luces
+prendan las luces…
 (CLICK: neon lights flood the yacht — BOOM: the faster club beat drops, no glitch, clean hard switch)
 
 ━━━━━━━━ PARTE 2 · EL YATE SE VUELVE ANTRO (perreo + funk carioca) ━━━━━━━━
@@ -92,16 +92,16 @@ modo CeRVeDRiLo — que aquí nadie tiene frío.
 Ei, ei, ei — el yate no se para,
 ei, ei, ei — the party never stops,
 ei, ei, ei — mais uma, mais uma,
-ei, ei, ei — CeRVeDRiLo
+ei, ei, ei — CeRVeDRiLo…
 
 [La Cubeta]
 (ice clinking in a metal bucket, cans sweating, the corillo counting)
 La cubeta se derrite con las frías,
 los hielos sudando igual que mi camisa,
-uno, dos, tres… nos la echamos encima
+uno, dos, tres… nos la echamos encima,
 (SPLASH — ice and water everywhere, everyone screaming and laughing)
-empapaos, gritando… y la noche todavía.
-Checa si hay más alcohol en la neverita
+empapaos, riendo… y la noche todavía.
+checa si hay más alcohol en la neverita…
 
 [Verse 3]
 El corillo se tira al agua con los cocodrilos,
@@ -125,7 +125,7 @@ billetes en el río, cocodrilos con shades,
 in-in-intoxicated… (glitch) …no me busques mañana.
 
 [Glitch Break]
-LOCUTOR (with echo): "CERVEDRILO FM No le bajes"
+LOCUTOR (with echo): "CERVEDRILO FM… no le bajes…"
 (the beat freezes like a skipping CD — strobe lights — then stutters back in, chopped and stuck)
 Lu-lu-luces, lu-lu-luces,
 los nenes bajo ti, bajo ti, bajo ti,
@@ -147,7 +147,7 @@ modo CeRVeDRiLo — que aquí nadie tiene frío.
 Ei, ei, ei — el yate no se para,
 ei, ei, ei — the party never stops,
 ei, ei, ei — mais uma, mais uma,
-ei, ei, ei — CeRVeDRiLo
+ei, ei, ei — CeRVeDRiLo…
 
 [Drop Final]
 (everything cuts except the kick and the corillo clapping… a snare roll, a riser climbing…)

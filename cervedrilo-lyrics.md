@@ -13,7 +13,7 @@ TRIP · Track 02 · BRaSiL x PuERTo RiCo
 [Radio Intro: corillo y locutor]
 Pásame una cervezita bien friita y ready…
 Una fría pa' mí y otra pa'l caimán…
-Fría y Caimán, de Río a San Juan
+Fría y Caimán, de Río a San Juan…
 Cerveza en la cabeza, cocodrilo con estilo…
 CER-VE-DRI-LO… F-M
 Wepa… buenas noches, Amazonas…
@@ -42,7 +42,7 @@ bora, bora — ¿y ahora pa' dónde van?
 [Transition: él]
 Se apaga el cielo, se apaga el río,
 dos ojos dorados entre las hojas…
-prendan las luces
+prendan las luces…
 
 [Verse 2: él]
 Se prende el neón — verde lima, verde menta,
@@ -77,14 +77,14 @@ modo CeRVeDRiLo — que aquí nadie tiene frío.
 Ei, ei, ei — el yate no se para,
 ei, ei, ei — the party never stops,
 ei, ei, ei — mais uma, mais uma,
-ei, ei, ei — CeRVeDRiLo
+ei, ei, ei — CeRVeDRiLo…
 
 [La Cubeta: corillo]
 La cubeta se derrite con las frías,
 los hielos sudando igual que mi camisa,
-uno, dos, tres… nos la echamos encima
-empapaos, gritando… y la noche todavía.
-Checa si hay más alcohol en la neverita
+uno, dos, tres… nos la echamos encima,
+empapaos, riendo… y la noche todavía.
+checa si hay más alcohol en la neverita…
 
 [Verse 3: él]
 El corillo se tira al agua con los cocodrilos,
@@ -107,13 +107,13 @@ billetes en el río, cocodrilos con shades,
 in-in-intoxicated… no me busques mañana.
 
 [Glitch Break: locutor + los dos]
-CERVEDRILO FM No le bajes
+CERVEDRILO FM… no le bajes…
 Lu-lu-luces, lu-lu-luces,
 los nenes bajo ti, bajo ti, bajo ti,
 CeR- CeR- Ve- DRi- Lo, CeR- CeR- Ve- DRi- Lo,
 más pegao', más pegao' — que el yate está mojao',
 lu-lu-luces…
-CeRVeDRiLo
+CeRVeDRiLo…
 
 [Final Chorus: los dos + corillo]
 CeR-VeDRi-Lo, CeR-VeDRi-Lo,
@@ -127,7 +127,7 @@ modo CeRVeDRiLo — que aquí nadie tiene frío.
 Ei, ei, ei — el yate no se para,
 ei, ei, ei — the party never stops,
 ei, ei, ei — mais uma, mais uma,
-ei, ei, ei — CeRVeDRiLo
+ei, ei, ei — CeRVeDRiLo…
 
 [Drop Final: los dos + corillo]
 Sube el volumen… despacito…
