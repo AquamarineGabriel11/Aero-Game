@@ -12,7 +12,8 @@ TRIP · GABRIEL
 07  Deshielo (Interlude)             🇦🇷🇨🇦🇳🇵      🤍  refrescar tu mente
 08  Mångata                          🇸🇪🇵🇹        💙  hora azul, la luna: cerrar ciclos
 
-Bonus: Seen (Extended Scene)           
+Versiones de Seen: Instrumental · feat. · Rain ver. · Tokyo ver.
+Deluxe: D1 Salt Water 🇬🇷 · D2 Butterflies 🇩🇰
 ```
 
 ---

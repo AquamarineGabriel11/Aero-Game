@@ -32,7 +32,7 @@
 | ~29 ene | Seen (Clean) | |
 | Feb | **TEA** (segundo single) | Vuelo 03 · BER |
 | Mar | **Chef's Kiss** (conecta con el final del video de TEA) | Vuelo 04 · CDG |
-| Abr | **TRIP** (álbum completo) + Seen (Extended Scene) | Aterrizaje |
+| Abr | **TRIP** (álbum completo) + Seen (Rain ver.) y Seen (Tokyo ver.) | Aterrizaje |
 
 Las fechas dependen de grabar las voces. La distribuidora necesita la música entre 2 y 4 semanas antes; el pitch a Spotify, mínimo 7 días antes (mejor 3–4 semanas).
 

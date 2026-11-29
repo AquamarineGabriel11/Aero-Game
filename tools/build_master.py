@@ -17,7 +17,7 @@ def section(path, levels=1):
 
 TRACKS = [
     ("01", "Seen", "seen-demo/seen-lyrics.md", "seen", "🇯🇵🇬🇧", "HND · LHR", "tristeza, desvelo (single)", "8.5"),
-    ("02", "CeRVeDRiLo", "cervedrilo-lyrics.md", "caipirinha", "🇧🇷🇵🇷", "GIG · MAO · SJU", "fiesta en un yate por el Amazonas que se vuelve antro (Explicit)", "9.3"),
+    ("02", "CeRVeDRiLo", "cervedrilo-lyrics.md", "cervedrilo", "🇧🇷🇵🇷", "GIG · MAO · SJU", "fiesta en un yate por el Amazonas que se vuelve antro (Explicit)", "9.3"),
     ("03", "TEA", "tea-lyrics.md", None, "🇩🇪", "BER", "seducción", "8.9"),
     ("04", "Chef's Kiss", "chefs-kiss-lyrics.md", None, "🇫🇷🇨🇭🇳🇴🇮🇹", "CDG · ZRH", "amor, el pan (single)", "8.6"),
     ("05", "Nobody's Catching Me", "nobodys-catching-me-lyrics.md", None, "🇨🇳🇺🇸", "JFK", "adrenalina con amigos", "8.0"),
@@ -27,7 +27,7 @@ TRACKS = [
 ]
 
 DUR = {"01":"2:54","02":"6:23","03":"2:28","04":"2:12","05":"4:09","06":"1:57","07":"0:41","08":"4:50"}
-VIBES = {"01":"Fogcore","02":"Brat summer tropical","03":"Dark coquette","04":"Cottagecore","05":"Grunge Y2K nocturno","06":"Spacecore","07":"Frutiger Aero / Watercore","08":"Blue hour core"}
+VIBES = {"01":"Fogcore","02":"River neon","03":"Dark coquette","04":"Cottagecore","05":"Grunge Y2K nocturno","06":"Spacecore","07":"Frutiger Aero / Watercore","08":"Blue hour core"}
 
 parts = ["""# TRIP — GABRIEL · todo el álbum
 
@@ -39,7 +39,7 @@ Se genera solo con `python3 tools/build_master.py`. Para editar algo, cambia el 
 ## Índice
 1. [Tracklist](#tracklist)
 """ + "".join(f"{i+2}. [{t[0]} · {t[1]}](#{t[0]}--{re.sub(r'[^a-z0-9]+','-',t[1].lower()).strip('-')})\n" for i,t in enumerate(TRACKS)) +
-"""10. [Bonus · Seen (Extended Scene)](#bonus--seen-extended-scene)
+"""10. [Versiones de Seen y TRIP Deluxe](#versiones-de-seen-y-trip-deluxe)
 11. [Referencias de sonido y notas](#referencias-de-sonido-y-notas)
 12. [Plan de era](#plan-de-era)
 13. [Pendientes](#pendientes)
@@ -49,7 +49,10 @@ Se genera solo con `python3 tools/build_master.py`. Para editar algo, cambia el 
 | # | Canción | País | Ruta | Tema | Vibe | Duración | Calificación |
 |---|---|---|---|---|---|---|---|
 """ + "".join(f"| {n} | **{t}** | {fl} | {code} | {theme} | {VIBES[n]} | {DUR[n]} | {r} |\n" for n,t,_,_,fl,code,theme,r in TRACKS) +
-"""| Bonus | Seen (Extended Scene) | 🇯🇵🇬🇧 | HND · LHR | todas las escenas extra | Fogcore | — | — |
+"""
+**Versiones de Seen:** Instrumental · feat. · Rain ver. · Tokyo ver.
+
+**TRIP Deluxe:** D1 Salt Water 🇬🇷 JTR · D2 Butterflies 🇩🇰 CPH
 
 ![Las vibes de TRIP](moodboards/vibes.jpg)
 
@@ -62,8 +65,10 @@ for n, title, path, mood, *_ in TRACKS:
         parts.append(f"![Moodboard de {title}](moodboards/{mood}/00-moodboard-completo.jpg)\n\nCarpeta de imágenes: `moodboards/{mood}/`\n")
     parts.append(section(path, 2))
 
-parts.append("\n---\n\n## Bonus · Seen (Extended Scene)\n")
-parts.append(section("seen-demo/seen-extended-lyrics.md", 2))
+parts.append("\n---\n\n## Versiones de Seen y TRIP Deluxe\n")
+parts.append(section("seen-demo/seen-versiones.md", 2))
+for f in ["deluxe/README.md", "deluxe/salt-water-lyrics.md", "deluxe/butterflies-lyrics.md"]:
+    parts.append("\n" + section(f, 2) + "\n")
 notes = open("TRIP-notes.md", encoding="utf-8").read()
 parts.append("\n---\n\n## Referencias de sonido y notas\n")
 for head in ["## Reglas", "## La idea central", "## Referencias de sonido (de Gabriel)"]:

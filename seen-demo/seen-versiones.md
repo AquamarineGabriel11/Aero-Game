@@ -1,0 +1,19 @@
+# SEEN — versiones (decisión de Gabriel)
+
+La **Extended Scene ya no existe**. Seen tendrá estas versiones:
+
+| Versión | Qué es | Cómo suena |
+|---|---|---|
+| **Seen** | La original (track 01) | R&B fogcore, 2:54 |
+| **Seen (Instrumental)** | Sin voz | El beat completo. Sirve para TikTok, edits y para que los fans la canten. |
+| **Seen (feat. ___)** | Colaboración | Un verso nuevo del invitado (pendiente: elegir a quién). |
+| **Seen (Rain ver.)** | Versión con lluvia | Lluvia real de fondo durante toda la canción, la voz más lejana y mojada, el paraguas transparente. Conecta con *"I cry in the rain with an umbrella"*. |
+| **Seen (Tokyo ver.)** | Más calmada, R&B | Más lenta (~70 BPM), piano eléctrico, bajo suave, la voz cerquita y respirada. Como si la cantara a las 3 a.m. en el cuarto de Tokio con el Fuji en la ventana. |
+
+## La colaboración siendo artista nuevo
+Sí se puede. Así lo hacen los artistas nuevos:
+- **Invitar a alguien de tu mismo tamaño** (artistas emergentes con pocos miles de oyentes): es más fácil que diga que sí y los dos ganan público.
+- **Mandar un DM corto y profesional** con el demo, qué parte cantaría y la fecha.
+- **Si es alguien más grande, se paga un "feature"** (una tarifa por su verso).
+- **Antes de grabar, una hoja de splits:** un papel donde quede por escrito qué porcentaje de la canción es de cada quien.
+- **Para Seen conviene una voz masculina:** él contando su lado desde Londres. Así el feat tiene sentido en la historia.

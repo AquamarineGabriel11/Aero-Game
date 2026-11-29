@@ -15,7 +15,7 @@ Se genera solo con `python3 tools/build_master.py`. Para editar algo, cambia el 
 7. [06 · Syzygy](#06--syzygy)
 8. [07 · Deshielo (Interlude)](#07--deshielo-interlude)
 9. [08 · Mångata](#08--m-ngata)
-10. [Bonus · Seen (Extended Scene)](#bonus--seen-extended-scene)
+10. [Versiones de Seen y TRIP Deluxe](#versiones-de-seen-y-trip-deluxe)
 11. [Referencias de sonido y notas](#referencias-de-sonido-y-notas)
 12. [Plan de era](#plan-de-era)
 13. [Pendientes](#pendientes)
@@ -25,14 +25,17 @@ Se genera solo con `python3 tools/build_master.py`. Para editar algo, cambia el 
 | # | Canción | País | Ruta | Tema | Vibe | Duración | Calificación |
 |---|---|---|---|---|---|---|---|
 | 01 | **Seen** | 🇯🇵🇬🇧 | HND · LHR | tristeza, desvelo (single) | Fogcore | 2:54 | 8.5 |
-| 02 | **CeRVeDRiLo** | 🇧🇷🇵🇷 | GIG · MAO · SJU | fiesta en un yate por el Amazonas que se vuelve antro (Explicit) | Brat summer tropical | 6:23 | 9.3 |
+| 02 | **CeRVeDRiLo** | 🇧🇷🇵🇷 | GIG · MAO · SJU | fiesta en un yate por el Amazonas que se vuelve antro (Explicit) | River neon | 6:23 | 9.3 |
 | 03 | **TEA** | 🇩🇪 | BER | seducción | Dark coquette | 2:28 | 8.9 |
 | 04 | **Chef's Kiss** | 🇫🇷🇨🇭🇳🇴🇮🇹 | CDG · ZRH | amor, el pan (single) | Cottagecore | 2:12 | 8.6 |
 | 05 | **Nobody's Catching Me** | 🇨🇳🇺🇸 | JFK | adrenalina con amigos | Grunge Y2K nocturno | 4:09 | 8.0 |
 | 06 | **Syzygy** | 🇳🇿 | CHC | los astros se alinean, desconectarte | Spacecore | 1:57 | 8.9 |
 | 07 | **Deshielo (Interlude)** | 🇦🇷🇨🇦🇳🇵 | FTE | refrescar tu mente | Frutiger Aero / Watercore | 0:41 | 8.9 |
 | 08 | **Mångata** | 🇸🇪🇵🇹 | ARN · LIS | hora azul, la luna: cerrar ciclos | Blue hour core | 4:50 | 9.0 |
-| Bonus | Seen (Extended Scene) | 🇯🇵🇬🇧 | HND · LHR | todas las escenas extra | Fogcore | — | — |
+
+**Versiones de Seen:** Instrumental · feat. · Rain ver. · Tokyo ver.
+
+**TRIP Deluxe:** D1 Salt Water 🇬🇷 JTR · D2 Butterflies 🇩🇰 CPH
 
 ![Las vibes de TRIP](moodboards/vibes.jpg)
 
@@ -355,9 +358,9 @@ mata ne.
 
 ## 02 · CeRVeDRiLo
 
-![Moodboard de CeRVeDRiLo](moodboards/caipirinha/00-moodboard-completo.jpg)
+![Moodboard de CeRVeDRiLo](moodboards/cervedrilo/00-moodboard-completo.jpg)
 
-Carpeta de imágenes: `moodboards/caipirinha/`
+Carpeta de imágenes: `moodboards/cervedrilo/`
 
 ### CeRVeDRiLo — letra v7 (desde cero, estilo Bad Bunny) (Explicit · Brasil x Puerto Rico · el yate por el Amazonas)
 
@@ -2253,158 +2256,321 @@ Prompt de estilo: `melancholic Scandinavian dance-pop, steady soft electronic pu
 
 ---
 
-## Bonus · Seen (Extended Scene)
+## Versiones de Seen y TRIP Deluxe
 
-### SEEN (Extended Scene) 🅴
+### SEEN — versiones (decisión de Gabriel)
 
-Versión especial con todas las escenas que salieron de la versión principal. Para lanzar después del sencillo (bonus / deluxe). ~5:00
+La **Extended Scene ya no existe**. Seen tendrá estas versiones:
+
+| Versión | Qué es | Cómo suena |
+|---|---|---|
+| **Seen** | La original (track 01) | R&B fogcore, 2:54 |
+| **Seen (Instrumental)** | Sin voz | El beat completo. Sirve para TikTok, edits y para que los fans la canten. |
+| **Seen (feat. ___)** | Colaboración | Un verso nuevo del invitado (pendiente: elegir a quién). |
+| **Seen (Rain ver.)** | Versión con lluvia | Lluvia real de fondo durante toda la canción, la voz más lejana y mojada, el paraguas transparente. Conecta con *"I cry in the rain with an umbrella"*. |
+| **Seen (Tokyo ver.)** | Más calmada, R&B | Más lenta (~70 BPM), piano eléctrico, bajo suave, la voz cerquita y respirada. Como si la cantara a las 3 a.m. en el cuarto de Tokio con el Fuji en la ventana. |
+
+#### La colaboración siendo artista nuevo
+Sí se puede. Así lo hacen los artistas nuevos:
+- **Invitar a alguien de tu mismo tamaño** (artistas emergentes con pocos miles de oyentes): es más fácil que diga que sí y los dos ganan público.
+- **Mandar un DM corto y profesional** con el demo, qué parte cantaría y la fecha.
+- **Si es alguien más grande, se paga un "feature"** (una tarifa por su verso).
+- **Antes de grabar, una hoja de splits:** un papel donde quede por escrito qué porcentaje de la canción es de cada quien.
+- **Para Seen conviene una voz masculina:** él contando su lado desde Londres. Así el feat tiene sentido en la historia.
+
+### TRIP Deluxe — tracklist en construcción
+
+| # | Canción | País | Estado |
+|---|---|---|---|
+| D1 | Salt Water | 🇬🇷 Grecia (JTR) | ✅ letra de Gabriel |
+| D2 | **Butterflies** | 🇩🇰 Dinamarca (Copenhague · CPH) | ✅ letra v1 · `butterflies-lyrics.md` |
+
+
+### SALT WATER — letra de Gabriel (TRIP Deluxe)
+
+Escrita por Gabriel meses antes. Guardada tal cual, sin cambios.
+
+**País: 🇬🇷 Grecia** (decisión de Gabriel) · islas del mar Egeo (Santorini / Mykonos) · código de aeropuerto: **JTR** (Santorini).
+- La "isla bonita" de la canción es una isla griega: casas blancas, cúpulas azules, mar turquesa.
+- El glamur del Verso 2 (diamantes, guantes largos, el cisne en el helado, cócteles a las 9 AM) encaja con una fiesta de alberca elegante frente al Egeo.
+- Doble sentido del título: el agua salada es el mar… y las lágrimas.
 
 ```text
-SEEN (Extended Scene)
-TRIP · HND · LHR
+SALT WATER
+TRIP Deluxe · JTR · 🇬🇷 Grecia
+
+[Verso 1]
+Cocktail in my hand, sun is on my skin
+Isla bonita, letting you in
+Pool is turquoise, we're spinning round and round
+Don't ask why my eyes taste like the sea now
+
+[Pre-Coro]
+Sweet like candy, dripping down slow
+Something in my chest I don't wanna show
+Dive in, baby, come and get close
+It's the sweetest kind of overflow
+
+[Coro]
+I taste like salt water, salt water
+Kissed by the sun but I'm drowning in you
+Salt water, salt water
+It's all the glow but the glow ain't the truth
+Salt water, salt water
+Can't tell you're my heaven or my flood
+Salt water, salt water, oh
+
+[Verso 2]
+Diamonds on my collar, gloves up to my arm
+Dancing in the rain and it don't do no harm
+Swan on my sundae, cherries on the tray
+9 AM cocktails, kissed the night away
+
+[Pre-Coro]
+Sweet like candy, dripping down slow
+Something in my chest I don't wanna show
+Dive in, baby, come and get close
+It's the sweetest kind of overflow
+
+[Coro]
+I taste like salt water, salt water
+Kissed by the sun but I'm drowning in you
+Salt water, salt water
+It's all the glow but the glow ain't the truth
+Salt water, salt water
+Can't tell you're my heaven or my flood
+Salt water, salt water, oh
+
+[Puente]
+Isla bonita, hiding what I feel
+Every drop that falls just makes it all more real
+Don't need you to save me, I like how it stings
+Sweet and a little broken, that's my favorite thing
+
+[Coro final]
+I taste like salt water, salt water
+Kissed by the sun but I'm drowning in you
+Salt water, salt water
+It's all the glow but the glow ain't the truth
+Salt water, salt water (salt water)
+Can't tell you're my heaven or my flood
+Salt water, salt water, oh
+```
+
+
+### BUTTERFLIES — letra v1 (antes: Airtime)
+
+**TRIP Deluxe · D2 · 🇩🇰 Copenhague · CPH · ~2:50 · voz de mujer**
+Idea de Gabriel: subirse a un juego mecánico y sentir maripositas en el estómago, **pero sin historia de amor**.
+**Título: Butterflies** (decisión de Gabriel; antes se llamaba *Airtime*). Las mariposas son el centro de la canción, y el título las reclama: *"Nobody gave me butterflies"*. El momento *"air… time…"* se queda dentro del coro (en las montañas rusas, *airtime* es el segundo en que te despegas del asiento y flotas).
+
+```text
+BUTTERFLIES
+TRIP Deluxe · D2 · CPH
 
 [Intro]
-(the phone buzzes once on a nightstand, someone typing and deleting)
-Seen, seen…
-kidoku, kidoku…
+(clack… clack… clack…)
+One ticket, please…
+just one.
 
 [Verse 1]
-It's the middle of the night in London and I'm still up,
-four percent, and I still won't plug it in,
-I typed "you up?", erased it, typed it different,
-refresh, refresh, refresh again.
-The last thing you sent me was a window,
-Shinkansen, seat E — "the better side," you swore,
-Mount Fuji with its head inside a cloud,
-"it hides most days," you wrote. "You got lucky."
+Copenhagen in June and the sun won't go down,
+eleven at night and it's pink over town,
+everybody's in twos in the line by the gate,
+sharing fries, holding hands — and I don't mind the wait.
+A wooden old coaster from 1914,
+the brakeman on board of the oldest machine,
+"Only one?" — yeah, only me,
+haven't felt a thing since you left me on seen.
 
-[Pre-Chorus]
-So I'm lucky, right? I'm lucky,
-I got the mountain, I got "mata ne,"
-I got a photo and a timestamp,
-and two coffees on the tray…
+[Pre-Chorus] (the climb: each line higher)
+Clack, clack, up we go,
+every fear I've got in a row,
+growing up, the rent, the phone,
+what if I end up alone?
+Clack, clack… almost there…
+(silence — one breath)
 
-[Chorus]
-Seen, seen, you left me on seen,
-seen, seen, you left me on seen,
-you watch it all, you never reply,
-even Fuji shows its face to the sky…
-but not you, not to me.
+[Chorus] (the drop)
+Nobody gave me butterflies,
+I bought 'em with a single ticket,
+my scream turned into a laugh mid-sky,
+(the beat cuts) air… time…
+I'm not falling, I'm flying,
+nobody's holding me — and I'm fine.
+
+[Post-Chorus]
+Sommerfugle i maven,
+up, up, and over the top,
+sommerfugle i maven,
+don't let the ride stop.
 
 [Verse 2]
-My friends all say "just block 'em, babe,"
-I tell them "tomorrow" every day,
-you used to say your heart would race whenever I posted,
-now mine's the only heart still racing when you watch.
-Lace bra you sent me as a joke —
-wore it for nobody, sent it view-once,
-you opened it in a second — and that was it,
-screen time says nine hours, six of them were you,
-you double-tap their pictures, never mine,
-and you moved me off your close friends list.
+They always said butterflies need someone's name,
+a text at midnight, a kiss in the rain,
+but I'm on a ride that's a hundred years old,
+my hair's in my mouth and my hands are cold,
+the couple in front of me fight about phones,
+and I'm in the back with the wind, on my own,
+the brakeman is laughing, the city goes round,
+and my feet haven't once touched the ground.
 
 [Pre-Chorus 2]
-They've got a word for it in Tokyo —
-kidoku mushi, read it, let it go,
-if a whole country needed a name for this ache,
-then I'm not crazy… I'm just awake.
+Clack, clack, here we go,
+eyes wide open this time, oh,
+it was never the fall I was scared of —
+it was feeling nothing at all…
+(silence — one breath)
 
 [Chorus]
-Seen, seen, you left me on seen,
-seen, seen, you left me on seen,
-you watch it all, you never reply,
-even Fuji shows its face to the sky…
-but not you, not to me.
+Nobody gave me butterflies,
+I bought 'em with a single ticket,
+my scream turned into a laugh mid-sky,
+(the beat cuts) air… time…
+I'm not falling, I'm flying,
+nobody's holding me — and I'm fine.
 
 [Post-Chorus]
-Kidoku, kidoku,
-ki-do-ku mu-shi,
-read it, leave it,
-read it, leave it,
-kidoku, kidoku…
+Sommerfugle i maven,
+up, up, and over the top,
+sommerfugle i maven,
+don't let the ride stop.
 
-[Verse 3]
-Your Tamagotchi's beeping on my nightstand,
-you left it here and said, "keep it alive for me,"
-I feed it every morning, clean up after it,
-it's the only thing of yours that still needs me.
-
-[Verse 4]
-I shower just to leave my phone outside,
-hot water on my face so nobody can tell,
-"go freshen up" — like I could wash you off,
-but the towel you left still won't let go of your smell.
-The mirror fogs, "u up?" in your handwriting,
-from the night that you stayed,
-the water on my hips, I pretend it's you,
-slide down the tiles, low, pretending it's you,
-wine red as velvet used to run down to my abs,
-now it's only water, only water,
-déjà vu, déjà vu.
-
-[Bridge]
-"Mind the gap" — I'm living in it,
-the Thames is gray like the ticks before they turned blue,
-changing of the guard at Buckingham,
-that's how fast you replaced me…
-People climb Mount Fuji in the dark to catch the sun,
-headlamps in a line like a message going up,
-I'd climb it with no light, no map, and no one,
-if that's what it would take to make your screen light up.
-
-[Pre-Final]
-My friends don't say "just block 'em" anymore,
-they got tired of hearing "tomorrow,"
-I kept the ashtray full of every cigarette you smoked,
-it still smells like the nights you didn't leave,
-I used to sleep with my tits pressed to your back,
-now I sleep in your hoodie, nothing underneath,
-it's forgetting you, so I spray your perfume on the sleeves,
-I try to undo you like a Windsor knot,
-every pull, tighter, tighter…
+[Bridge] (at the very top: everything stops)
+In Danish they call it a summer bird,
+sommerfugl — the prettiest word,
+a bird that only comes back in June…
+and it came back…
+and it wasn't for you.
 
 [Final Chorus]
-(just voice and piano)
-Seen, seen, I'm still on seen,
-seen, seen, I'm still on seen,
-(everything comes back)
-you watch it all, you'll never reply,
-and Fuji's hiding its face from the sky…
-not today.
-
-[Post-Chorus]
-Kidoku, kidoku,
-ki-do-ku mu-shi,
-read it, leave it,
-read it, leave it,
-kidoku, kidoku…
+Nobody gave me butterflies,
+I gave 'em to myself this time,
+my scream turned into a laugh mid-sky,
+(the beat cuts) air… time…
+I'm not falling, I'm flying,
+nobody's holding me — and I'm fine,
+sommerfugle i maven,
+don't let the ride stop.
 
 [Outro]
-Sake, tequila, Bacardí,
-three copas deep and still it's you,
-drunk-typed your name, deleted it,
-same night again… again…
-mata ne…
-(battery 1% — the phone slips — a Tamagotchi beeps in the dark)
+(the ride stops — she's out of breath, laughing)
+Again?
+One ticket, please…
+(clack… clack… clack…)
 ```
 
-Clean: `my tits pressed to your back` → `my chest pressed to your back`
-
-
-#### Escenas extra de la historia v3 (para la versión Extended)
+#### Traducción
 ```text
-[Extended Verse: los días]
-I fail every test, I can't focus at all,
-I sleep through my classes, I stare at the wall,
-I check if she's pretty, I count every like —
-she used to be your crush, now she's your life,
-I come home and I cry with the Fuji in view,
-Japan is so pretty… and none of it's you,
-Mom in one house and Dad in another,
-nobody gets it — not one or the other.
+[Intro]
+Un boleto, por favor…
+solo uno.
+
+[Verso 1]
+Copenhague en junio y el sol no se mete,
+las once de la noche y la ciudad está rosa,
+en la fila de la entrada todos van en pareja,
+comparten papas, se toman de la mano — y no me molesta esperar.
+Una montaña rusa de madera de 1914,
+el frenero va a bordo de la máquina más vieja,
+"¿Solo uno?" — sí, solo yo,
+no he sentido nada desde que me dejaste en visto.
+
+[Pre-coro]
+Clack, clack, vamos subiendo,
+todos mis miedos en fila,
+crecer, la renta, el celular,
+¿y si me quedo sola?
+Clack, clack… ya casi…
+(silencio — una respiración)
+
+[Coro]
+Nadie me dio mariposas,
+me las compré con un solo boleto,
+mi grito se volvió risa en pleno cielo,
+(se corta el beat) flo… tar…
+no me estoy cayendo, estoy volando,
+nadie me está sosteniendo — y estoy bien.
+
+[Post-coro]
+Mariposas en el estómago (en danés),
+arriba, arriba y por encima de la cima,
+mariposas en el estómago,
+que no se detenga el juego.
+
+[Verso 2]
+Siempre dijeron que las mariposas necesitan el nombre de alguien,
+un mensaje a medianoche, un beso bajo la lluvia,
+pero yo voy en un juego de cien años,
+con el cabello en la boca y las manos frías,
+la pareja de enfrente pelea por los celulares,
+y yo atrás, con el viento, sola,
+el frenero se ríe, la ciudad da vueltas,
+y mis pies no han tocado el suelo ni una vez.
+
+[Pre-coro 2]
+Clack, clack, ahí vamos,
+esta vez con los ojos bien abiertos,
+nunca me dio miedo la caída —
+me daba miedo no sentir nada…
+
+[Puente]
+En danés le dicen "pájaro de verano",
+sommerfugl — la palabra más bonita,
+un pájaro que solo regresa en junio…
+y regresó…
+y no fue por ti.
+
+[Coro final]
+Nadie me dio mariposas,
+esta vez me las di yo sola…
+
+[Outro]
+¿Otra vez?
+Un boleto, por favor…
 ```
-*(Repruebo cada examen, no me puedo concentrar, me duermo en las clases, me quedo viendo la pared, reviso si ella es bonita, cuento cada like: antes era tu crush, ahora es tu vida. Llego a casa y lloro con el Fuji en la ventana, Japón es tan bonito… y nada de eso eres tú. Mamá en una casa y papá en otra, nadie me entiende, ni uno ni el otro.)*
-Personajes adultos: las clases y los exámenes son de la universidad.
+
+#### La historia: "nadie me las dio"
+Todo el mundo cree que las mariposas en el estómago **solo te las da alguien**. Esta canción dice lo contrario: **ella compra un boleto y se las da sola.**
+
+- **El lugar: Copenhague, Dinamarca 🇩🇰, en verano.** Uno de los parques de diversiones más viejos del mundo (abrió en 1843) tiene una **montaña rusa de madera de 1914** que todavía funciona, con un **frenero** que va sentado en el carrito porque no tiene frenos automáticos. En junio casi no oscurece.
+- **Ella va sola.** Un solo boleto. Viene de no sentir nada por mucho tiempo (después de **Seen**: *"since you left me on seen"*).
+- **La subida:** el *clack, clack* de la cadena y todos sus miedos en fila: crecer, la renta, el celular, quedarse sola.
+- **La cima:** todo se detiene. Ve la ciudad rosa de las once de la noche… y siente las maripositas. Son suyas.
+- **La caída:** el grito se vuelve risa. Está asustada **y le gusta**.
+- **El final:** se baja temblando, se ríe sola… y compra otro boleto.
+
+**El mensaje:** el miedo y la emoción se sienten igual en el cuerpo. Las mariposas no son de nadie: son tuyas.
+
+#### Por qué estas palabras
+- ***"Nobody gave me butterflies, / I bought 'em with a single ticket"***: el gancho. Voltea la frase de amor más usada del pop.
+- ***"haven't felt a thing since you left me on seen"***: la única mención al ex, y es para decir que ya no importa. Conecta con **Seen** (track 01).
+- ***"it was never the fall I was scared of — it was feeling nothing at all"***: el corazón de la canción. El miedo real no era caer, era estar entumida.
+- ***"Sommerfugle i maven"***: "mariposas en el estómago" en danés. Se pronuncia más o menos *"so-mer-fu-le i ma-ven"*. Es el cántico del post-coro.
+- ***"sommerfugl"***: "mariposa" en danés, literalmente **"pájaro de verano"**. El puente juega con eso: un pájaro que solo vuelve en junio… *"and it wasn't for you"*.
+- ***"the brakeman on board"***: real. La montaña rusa de madera de 1914 de Copenhague todavía lleva a una persona encargada de frenar a mano.
+
+#### La canción hace lo mismo que la montaña rusa
+- **Intro:** el *clack-clack* de la cadena es el ritmo, y va subiendo de tono y de velocidad.
+- **Pre-coro:** la subida; cada línea se canta una nota más arriba.
+- **Un segundo de silencio** (la cima: una sola respiración).
+- **Coro = la caída:** entra el beat completo de golpe.
+- **"air… time…":** el beat se corta un instante en medio del coro: flotas.
+- **Outro:** vuelve el *clack-clack*, porque se sube otra vez.
+
+#### Producción
+Dance-pop eufórico con toques de hyperpop: sintes brillantes, campanitas de feria, un órgano de carrusel deformado, gritos y risas de feria de fondo convertidos en sonido, y el *clack* de la cadena como percusión. ~124 BPM.
+
+Prompt de estilo: `euphoric dance pop with hyperpop touches, 124 bpm, rollercoaster song, intro of a clacking chain lift as rhythm rising in pitch and speed, pre-chorus that climbs higher every line, one second of total silence before the chorus, explosive drop chorus, brief beat cut mid-chorus like floating, bright synths, fairground chimes, warped carousel organ, distant crowd screams turned into laughter, airy female vocals, sung not shouted, joyful, summer night, outro returns to the clacking chain`
+
+**Excluir:** `rock, metal, electric guitar, screaming lead vocals, sad ballad`
+
+#### Visuales
+- **Sin rostro:** de espaldas en el último carrito, el cabello volando, las manos arriba.
+- **Colores:** rosa de las noches claras de junio · rojo y dorado de feria · madera · las luces de los focos del parque.
+- **Momento clave del video:** la cima. Todo en cámara lenta, silencio, la ciudad rosa… y la caída.
+- **Ojo:** el nombre y el logo del parque de Copenhague son marca registrada; en lo oficial se usa "Copenhagen" y una montaña rusa de madera sin logos.
+
 
 ---
 
@@ -2470,7 +2636,7 @@ Brújula general: el álbum **Addison** de Addison Rae. Pop etéreo y brillante,
 | ~29 ene | Seen (Clean) | |
 | Feb | **TEA** (segundo single) | Vuelo 03 · BER |
 | Mar | **Chef's Kiss** (conecta con el final del video de TEA) | Vuelo 04 · CDG |
-| Abr | **TRIP** (álbum completo) + Seen (Extended Scene) | Aterrizaje |
+| Abr | **TRIP** (álbum completo) + Seen (Rain ver.) y Seen (Tokyo ver.) | Aterrizaje |
 
 Las fechas dependen de grabar las voces. La distribuidora necesita la música entre 2 y 4 semanas antes; el pitch a Spotify, mínimo 7 días antes (mejor 3–4 semanas).
 
@@ -2682,7 +2848,7 @@ Brújula general: el álbum **Addison** de Addison Rae. Pop etéreo y brillante,
 - Títulos que cambiaron en el camino: Rearview → Nobody's Catching Me · Hyacinth Macaw → Caipirinha → PRoPiNa → CeRVeDRiLo · Tekapo → Syzygy · Moonwater → (descartado) · el EP futuro: Díaz.
 
 #### Tracklist oficial (aprobado por Gabriel)
-01 Seen · 02 CeRVeDRiLo · 03 TEA · 04 Chef's Kiss · 05 Nobody's Catching Me · 06 Syzygy · 07 Deshielo (Interlude) · 08 Mångata · Bonus: Seen (Extended Scene)
+01 Seen · 02 CeRVeDRiLo · 03 TEA · 04 Chef's Kiss · 05 Nobody's Catching Me · 06 Syzygy · 07 Deshielo (Interlude) · 08 Mångata · Versiones de Seen: Instrumental · feat. · Rain ver. · Tokyo ver. · Deluxe: Salt Water · Butterflies
 - Energía: lenta → explota → sensual → cálida → **sube otra vez** (Nobody's Catching Me) → se abre el cielo → respiro → cierre.
 - Conexiones de historia: **CeRVeDRiLo → TEA** (el billete del yate es la propina del mesero) · TEA → Chef's Kiss · Seen → Deshielo → Mångata. Las demás son mundos sueltos.
 
@@ -2718,7 +2884,8 @@ TRIP · GABRIEL
 07  Deshielo (Interlude)             🇦🇷🇨🇦🇳🇵      🤍  refrescar tu mente
 08  Mångata                          🇸🇪🇵🇹        💙  hora azul, la luna: cerrar ciclos
 
-Bonus: Seen (Extended Scene)           
+Versiones de Seen: Instrumental · feat. · Rain ver. · Tokyo ver.
+Deluxe: D1 Salt Water 🇬🇷 · D2 Butterflies 🇩🇰
 ```
 
 ---
