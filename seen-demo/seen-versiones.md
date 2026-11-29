@@ -1,6 +1,6 @@
 # SEEN — versiones (decisión de Gabriel)
 
-**Orden:** primero sale **Seen** solo (voz de Gabriel) para que agarre público. El feat va después.
+**Feat elegido: Vanita Renée** (respaldo: Emma Novena). **Orden:** primero sale **Seen** solo (voz de Gabriel) para que agarre público. El feat va después.
 
 La **Extended Scene ya no existe**. Seen tendrá estas versiones:
 
@@ -8,7 +8,7 @@ La **Extended Scene ya no existe**. Seen tendrá estas versiones:
 |---|---|---|
 | **Seen** | La original (track 01), **versión masculina, voz de Gabriel** | R&B fogcore, 2:54 |
 | **Seen (Instrumental)** | Sin voz | El beat completo. Sirve para TikTok, edits y para que los fans la canten. |
-| **Seen (feat. SOF)** | Colaboración (la invitada que Gabriel quiere) | Dueto: Gabriel canta el lado de él y SOF el de ella. |
+| **Seen (feat. Vanita Renée)** | Colaboración (decisión de Gabriel) | Dueto: Gabriel canta el lado de él y Vanita Renée el de ella. Sale 4–8 semanas después de Seen solo. |
 | **Seen (Rain ver.)** | Versión con lluvia | Lluvia real de fondo durante toda la canción, la voz más lejana y mojada, el paraguas transparente. Conecta con *"I cry in the rain with an umbrella"*. |
 | **Seen (Tokyo ver.)** | Más calmada, R&B | Más lenta (~70 BPM), piano eléctrico, bajo suave, la voz cerquita y respirada. Como si la cantara a las 3 a.m. en el cuarto de Tokio con el Fuji en la ventana. |
 

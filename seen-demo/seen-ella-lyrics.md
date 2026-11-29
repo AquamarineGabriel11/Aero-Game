@@ -1,6 +1,6 @@
 # SEEN — versión de ella (v3) · para el feat (la canta la invitada)
 
-> Esta era la letra principal de Seen. Ahora es **la parte de ella** para **Seen (feat. ___)**. La versión principal (masculina, la canta Gabriel) está en `seen-lyrics.md`.
+> Esta era la letra principal de Seen. Ahora es **la parte de ella** para **Seen (feat. Vanita Renée)**. La versión principal (masculina, la canta Gabriel) está en `seen-lyrics.md`.
 
 ## La historia
 Vivían juntos en **Tokio**, una pareja sana y muy unida; desde su ventana se veía el **Monte Fuji** en las mañanas despejadas de invierno. Es invierno: hace mucho frío y la **niebla** domina las calles. Él dice que sigue en la ciudad, que solo tiene **trabajo extra**, pero ya planeaba irse. Ella le pide **una foto del Fuji** para comprobar que sigue ahí: él la ignora, rechaza sus llamadas y empieza a **ghostearla**. Una semana después **hace sus maletas y se va a Londres**. En su historia del avión hay **dos cafés juntos**: hay otra persona. **Nunca la bloquea**: solo deja de responder… pero sigue abriendo **primero** sus fotos (el brasier de encaje, las del espejo), aunque ya tiene novia nueva. *¿A qué se debe esto?*
