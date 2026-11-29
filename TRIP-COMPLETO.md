@@ -2359,24 +2359,33 @@ Salt water, salt water, oh
 
 **Orden de lanzamiento:** sale con el Deluxe, después de Seen y de Seen (feat. Vanita Renée). Respaldo si IamOutlandish no acepta: Chloe Jai.
 
-#### Duración oficial (análisis del audio real del beat, corregido)
-**3:30** · ~100 BPM · 4/4 · la voz entra en **0:19**.
+#### Duración oficial (análisis del demo real, 3:29.6)
+| Sección | Minuto | Segundos | % | Quién |
+|---|---|---|---|---|
+| Intro | 0:00–0:19 | 19 | 9.1% | Instrumental (pads, pulso) |
+| Verso 1 | 0:19–0:36 | 17 | 8.1% | Gabriel |
+| Pre-Coro 1 | 0:36–0:47 | 11 | 5.2% | IamOutlandish + Gabriel |
+| Coro 1 | 0:47–1:16 | 29 | 13.8% | Gabriel (ecos de ella) |
+| Verso 2 | 1:16–1:39 | 23 | 11.0% | IamOutlandish |
+| Pre-Coro 2 | 1:39–1:52 | 13 | 6.2% | IamOutlandish + Gabriel |
+| Coro 2 | 1:52–2:25 | 33 | 15.7% | Los dos |
+| Puente | 2:25–2:49 | 24 | 11.5% | Gabriel + IamOutlandish |
+| Coro final | 2:49–3:25 | 36 | 17.2% | Los dos (ecos de ella) |
+| Outro | 3:25–3:30 | 5 | 2.4% | Instrumental |
 
-| Sección | Minuto | Segundos | Quién |
-|---|---|---|---|
-| Intro | 0:00–0:19 | 19 | Instrumental |
-| Verso 1 | 0:19–0:37 | 18 | Gabriel |
-| Pre-Coro 1 | 0:37–0:47 | 10 | IamOutlandish + Gabriel |
-| Coro 1 | 0:47–1:16 | 29 | Gabriel (ecos de ella) |
-| Verso 2 | 1:16–1:43 | 27 | IamOutlandish |
-| Pre-Coro 2 | 1:43–1:53 | 10 | IamOutlandish + Gabriel |
-| Coro 2 | 1:53–2:21 | 28 | Los dos |
-| Puente | 2:21–2:50 | 29 | Gabriel + IamOutlandish |
-| Coro final | 2:50–3:23 | 33 | Los dos |
-| Outro | 3:23–3:30 | 7 | Instrumental |
+**Los tres coros = 98 s (47%)**: es lo que más hay que variar.
+**Reparto:** Gabriel solo ~70 s · IamOutlandish sola ~47 s · juntos ~69 s · instrumental ~24 s.
 
-**Reparto corregido** (Gemini contó el Coro 1 como compartido, pero es de Gabriel): Gabriel solo ~71 s · IamOutlandish sola ~52 s · juntos ~61 s · instrumental ~26 s.
-Nota: Gemini puso el álbum como "Secrets in My Bag"; es un error: Salt Water es de **TRIP Deluxe**.
+#### Plan de arreglo (sin quitar letra)
+- **Intro:** que empiece con agua filtrada y vaya sumando; susurro de ella *"salt water…"*. Para el sencillo/radio, versión corta de 9 s.
+- **Coro 1 (Gabriel):** primera mitad con poca batería, segunda mitad completa. Ecos de ella solo en "salt water".
+- **Coro 2 (los dos):** ella toma la voz principal en la primera mitad y Gabriel responde; en *"drowning in you"* todo suena **como bajo el agua** (filtro) por un compás y vuelve. Batería a medio tiempo en la primera mitad.
+- **Transición al puente:** un *splash* y todo se va: solo voz y un instrumento.
+- **Fin del puente:** un compás de silencio total → Gabriel *a capela*: *"salt water…"* → explota el coro final.
+- **Coro final:** **sube medio tono**, armonías de los dos, ad-libs de ella; la última *"salt water, oh"* sostenida y se queda solo el agua.
+- **Outro:** olas solas, 5 s.
+- **Transiciones:** barridos "bajo el agua" (filtro que abre y cierra), sonido de clavado al entrar a cada coro, platillo al revés.
+- **Mezcla:** el demo es de Suno y se nota en la voz. Para la versión oficial: un productor recrea el beat y Gabriel e IamOutlandish graban sus voces reales.
 
 
 ### BUTTERFLIES — letra v1 (antes: Airtime)
