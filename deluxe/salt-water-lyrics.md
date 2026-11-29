@@ -68,3 +68,12 @@ Salt water, salt water (salt water)
 Can't tell you're my heaven or my flood
 Salt water, salt water, oh
 ```
+
+## Feat (idea de Gabriel)
+Salt Water también llevará colaboración. Propuesta de reparto:
+- **Gabriel:** Verso 1, Pre-Coro 1 y coros.
+- **La invitada:** **Verso 2** (el glamur: diamantes, guantes largos, el cisne en el helado, los cócteles a las 9 AM) y el **Puente** (*"Don't need you to save me, I like how it stings"*).
+- **Los dos:** el Coro final, con ella haciendo los ecos *(salt water)*.
+
+**Candidatas:** **IamOutlandish** (estética de brillos y glamur: va con *"diamonds on my collar"*) · **Chloe Jai** (voz soñadora; vibra de verano y agua).
+**Orden:** sale con el Deluxe, después de Seen y de Seen (feat. Vanita Renée), así no se cruzan los dos feats.
