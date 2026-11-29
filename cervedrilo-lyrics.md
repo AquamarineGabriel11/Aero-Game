@@ -51,17 +51,17 @@ CeR-VeDRi-Lo… CeR-VeDRi-Lo.
 Una fría pa' mí y otra pa'l caimán,
 el yate no frena, de Río a San Juan,
 una fría pa' mí y otra pa'l caimán,
-mais uma, mais uma… y nos vamos, ya se van.
+mais uma, mais uma… y aquí nadie se va.
 
 [Verse 2: él]
 Se prende el neón, verde lima, verde menta,
 el yate en automático y nadie se sienta,
 el capitán perreando, ya perdió la cuenta,
+la noche está caliente y el río se calienta,
 billetes por el aire, que llueva la propina,
 la cubeta de hielo — uno, dos, tres — encima,
-empapaos, riendo, y la noche todavía,
-four a.m. and nobody's checkin' the time,
-mami, esta noche es mía.
+four a.m. y el corillo todavía se anima,
+mami, esta noche es mía… y nadie me la quita.
 
 [Chorus: los dos]
 Ella me pregunta qué es un CeRVeDRiLo,
@@ -73,19 +73,22 @@ CeR-VeDRi-Lo… CeR-VeDRi-Lo.
 
 [Rap: ella]
 Intoxicated, el yate da vueltas,
-look, my thong, leopardo, que se vea la tela,
-ella tiene un tattoo inside her lip,
-lo enseña cuando se ríe… drip, drip,
+tanga de leopardo y las gafas puestas,
+I got a tattoo inside my lip,
+lo enseño cuando me río… drip, drip,
 caimanes en la proa del manglar,
 mirándome bajar, subir, perrear,
-very demure, very mindful… ¿pa' qué?
-si esta noche, papi, no vuelvo a ser la de ayer.
+que me miren, que me graben… ¿y qué?
+esta noche, papi, no vuelvo a ser la de ayer.
 
-[Bridge: los dos, el beat baja]
-Sube el volumen, despacito,
-pegaíto, pegaíto,
-la cintura se me va… se me va…
-y el río nos lleva pa' donde quiera.
+[Bridge: los dos, el beat baja, solo la radio]
+(ella) Que no se apague la radio…
+(él) que no se derrita el hielo…
+(ella) que el sol se quede dormido…
+(los dos) y el río nos lleve lejos…
+(ella) que no se apague la radio…
+(él) que no se derrita el hielo…
+(locutor, filtrado) CER-VE-DRI-LO… F-M
 
 [Final Chorus: los dos + corillo]
 Ella me pregunta qué es un CeRVeDRiLo,
@@ -99,12 +102,12 @@ CeR-VeDRi-Lo… CeR-VeDRi-Lo.
 Una fría pa' mí y otra pa'l caimán,
 el yate no frena, de Río a San Juan,
 una fría pa' mí y otra pa'l caimán,
-mais uma, mais uma… y nos vamos, ya se van.
+mais uma, mais uma… y aquí nadie se va.
 
 [Outro: ella]
 Ya salió el sol y los caimanes duermen,
 nadie se acuerda, pero todos se mueren por volver,
-obrigada, Lima… tudo bem…
+obrigada, Manaus… tudo bem…
 see you next summer.
 
 [Outro: locutor]
@@ -138,7 +141,7 @@ SaWaDiKa (LISA, 2026) · Tarde (Kenia Os, 2026) · Power Trip (JENNIE): la parte
 **"Se mece, se mece, el yate se mece"**: el yate se balancea en el agua igual que la cadera al perrear. Doble sentido, repetición pegajosa estilo reguetón. Rima: *colada / acaba* y *mece / duerme*.
 
 ## El rap (frases de Gabriel)
-*"Intoxicated"*, *"look, my thong"* y *"tattoo inside her lip"*: inglés atrevido, en un rap medio susurrado con actitud. El tatuaje por dentro del labio es real (se ve solo cuando se baja el labio o cuando se ríe).
+*"Intoxicated"*, *"tanga de leopardo"* y *"I got a tattoo inside my lip"*: inglés atrevido, en primera persona, en un rap medio susurrado con actitud. El tatuaje por dentro del labio es real (se ve solo cuando se baja el labio o cuando se ríe).
 
 ## El Drop Final (la parte que te obliga a subirle el volumen)
 Lo que hace que no puedas dejar de moverte:
