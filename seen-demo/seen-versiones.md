@@ -6,7 +6,7 @@ La **Extended Scene ya no existe**. Seen tendrá estas versiones:
 |---|---|---|
 | **Seen** | La original (track 01) | R&B fogcore, 2:54 |
 | **Seen (Instrumental)** | Sin voz | El beat completo. Sirve para TikTok, edits y para que los fans la canten. |
-| **Seen (feat. ___)** | Colaboración | Un verso nuevo del invitado (pendiente: elegir a quién). |
+| **Seen (feat. SOF)** | Colaboración (la invitada que Gabriel quiere) | Dueto: Gabriel canta el lado de él y SOF el de ella. |
 | **Seen (Rain ver.)** | Versión con lluvia | Lluvia real de fondo durante toda la canción, la voz más lejana y mojada, el paraguas transparente. Conecta con *"I cry in the rain with an umbrella"*. |
 | **Seen (Tokyo ver.)** | Más calmada, R&B | Más lenta (~70 BPM), piano eléctrico, bajo suave, la voz cerquita y respirada. Como si la cantara a las 3 a.m. en el cuarto de Tokio con el Fuji en la ventana. |
 
@@ -17,3 +17,10 @@ Sí se puede. Así lo hacen los artistas nuevos:
 - **Si es alguien más grande, se paga un "feature"** (una tarifa por su verso).
 - **Antes de grabar, una hoja de splits:** un papel donde quede por escrito qué porcentaje de la canción es de cada quien.
 - **Gabriel es hombre**, así que en el feat **Gabriel canta el lado de él** (desde Londres, lo que nunca contestó) y **la invitada es una mujer** que canta el lado de ella. Seen se vuelve un dueto: los dos lados del "visto".
+
+## La invitada: SOF
+- La artista de **"WHY?"** (su canción más escuchada, ~153 mil reproducciones). Otras: *MEMEME*, *how could you ever?*, *no estoy in love with you!*
+- **~22.5 mil oyentes mensuales** (captura de Gabriel). Es un tamaño realista para un primer feat.
+- **Por qué le queda a Seen:** sus títulos son preguntas a alguien que la lastimó (*"why?"*, *"how could you ever?"*), igual que Seen; mezcla inglés y español; estética oscura y fría que va con el fogcore.
+- **Idea para su parte:** que cante el lado de ella con una línea en español (como en *"no estoy in love with you!"*).
+- **Pendiente:** el DM, con el demo y la propuesta del dueto.
