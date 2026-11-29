@@ -153,7 +153,8 @@ Salt water, salt water, oh
 **Los tres coros = 98 s (47%)**: es lo que más hay que variar.
 **Reparto:** Gabriel solo ~70 s · IamOutlandish sola ~47 s · juntos ~69 s · instrumental ~24 s.
 
-## Plan de arreglo (sin quitar letra)
+## Plan de arreglo (sin quitar letra) — NO SE USA
+> **Decisión de Gabriel:** Salt Water se queda tal como está, sin cambios de estructura ni de arreglo. Estas ideas quedan solo como referencia.
 - **Intro:** que empiece con agua filtrada y vaya sumando; susurro de ella *"salt water…"*. Para el sencillo/radio, versión corta de 9 s.
 - **Coro 1 (Gabriel):** primera mitad con poca batería, segunda mitad completa. Ecos de ella solo en "salt water".
 - **Coro 2 (los dos):** ella toma la voz principal en la primera mitad y Gabriel responde; en *"drowning in you"* todo suena **como bajo el agua** (filtro) por un compás y vuelve. Batería a medio tiempo en la primera mitad.
