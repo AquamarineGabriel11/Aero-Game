@@ -54,6 +54,20 @@ el yate no frena, de Río a San Juan,
 una fría pa' mí y otra pa'l caimán,
 mais uma, mais uma… y aquí nadie se va.
 
+[Transición: el yate se vuelve antro]
+(todo se corta: solo el motor y el agua)
+(locutor, por la radio) Atención, Amazonas… se metió el sol…
+el capitán soltó el timón… y el yate es nuestro…
+(corillo, contando con el redoble) tres… dos… uno…
+(él) Prendan las luces.
+(CLICK — neón verde — BOOM: entra el club)
+
+[Cántico: corillo]
+Se prendió, se prendió, el yate se prendió,
+se prendió, se prendió, y nadie lo apagó,
+desmadre en el río, el capitán ya no ve,
+desmadre en el río… súbele otra vez.
+
 [Verse 2: él]
 Se prende el neón, verde lima, verde menta,
 el yate en automático y nadie se sienta,
@@ -104,6 +118,18 @@ Una fría pa' mí y otra pa'l caimán,
 el yate no frena, de Río a San Juan,
 una fría pa' mí y otra pa'l caimán,
 mais uma, mais uma… y aquí nadie se va.
+
+[Drop Final: desmadre total]
+(todo se corta: solo bombo y palmas del corillo)
+(locutor) Última canción de la noche… ¿seguro?
+(corillo) ¡Otra! ¡Otra!
+(BOOM: el beat a doble tiempo)
+Se prendió, se prendió, el yate se prendió,
+se prendió, se prendió, y nadie lo apagó,
+desmadre en el río, el capitán ya no ve,
+desmadre en el río… súbele otra vez.
+CeR-VeDRi-Lo, CeR-VeDRi-Lo,
+CeR-VeDRi-Lo… CeR-VeDRi-Lo.
 
 [Outro: ella]
 Ya salió el sol y los caimanes duermen,
