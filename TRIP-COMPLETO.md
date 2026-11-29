@@ -2360,7 +2360,7 @@ Salt water, salt water, oh
 **Orden de lanzamiento:** sale con el Deluxe, después de Seen y de Seen (feat. Vanita Renée). Respaldo si IamOutlandish no acepta: Chloe Jai.
 
 #### Duración (cálculo de Gemini v2, corregido)
-100 compases en 4/4, con un **intro de 8 compases (~18–19.5 s)**. **Tempo recomendado: 108 BPM → ~3:42** (a 100 BPM sería ~4:00).
+100 compases en 4/4. **El beat real de Gabriel tiene un intro instrumental de ~19.5 s: la voz entra en el segundo 19** (decisión: se queda así). **Tempo recomendado: 108 BPM → ~3:42** (a 100 BPM sería ~4:00).
 
 | Sección | Compases | A 108 BPM | Quién |
 |---|---|---|---|
