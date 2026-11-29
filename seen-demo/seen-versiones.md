@@ -16,4 +16,4 @@ Sí se puede. Así lo hacen los artistas nuevos:
 - **Mandar un DM corto y profesional** con el demo, qué parte cantaría y la fecha.
 - **Si es alguien más grande, se paga un "feature"** (una tarifa por su verso).
 - **Antes de grabar, una hoja de splits:** un papel donde quede por escrito qué porcentaje de la canción es de cada quien.
-- **Para Seen conviene una voz masculina:** él contando su lado desde Londres. Así el feat tiene sentido en la historia.
+- **Gabriel es hombre**, así que en el feat **Gabriel canta el lado de él** (desde Londres, lo que nunca contestó) y **la invitada es una mujer** que canta el lado de ella. Seen se vuelve un dueto: los dos lados del "visto".
