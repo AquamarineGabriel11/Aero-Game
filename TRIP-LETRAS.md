@@ -126,131 +126,92 @@ y al corillo que no se quiere ir pa' su casa…
 lo más pedido de la noche… CeR-VeDRi-Lo
 
 [Verse 1: él]
-Un yate volando en el pantano, rapidito, rapidito,
-el corillo en traje corto — casi nada, poquito,
-dirty money en una mano, piña colada en la otra,
-el hielo se derrite y, acho, aquí nadie se preocupa.
-Pink dolphins jumpin' right next to the boat,
-guacamayos azules, un capibara de guardia,
-un tucán me puso four out of ten — ¿qué te pasa, loca?
-Y en la orilla, los cocodrilos… mirándonos la boca.
-
-[Hook 1: corillo]
-Dirty money con piña colada,
-mitad Brasil, mitad San Juan,
-the sun goes down and nobody's leavin',
-bora, bora — ¿y ahora pa' dónde van?
-
-[Transition: él]
-Se apaga el cielo, se apaga el río,
-dos ojos dorados entre las hojas…
-prendan las luces…
-
-[Verse 2: él]
-Se prende el neón — verde lima, verde menta,
-el aire acondicionado a full y nadie se sienta,
-la botella en hielo, el DJ en la proa,
-solo maneja este yate en automático,
-el capitán perreando como un lunático,
-los chavos volando, billetes por el culo de las morras —
-make it rain, make it rain, que llueva la propina,
-leopardo de pies a cabeza, chocolate de Dubái,
-very demure, very mindful… ¿pa' qué? Bye.
+Arrancó el yate y el agua salpica,
+el corillo en bikini, la neverita está rica,
+delfines rosaditos, aquí nadie se complica,
+y un tucán me mira raro… el cabrón me critica,
+four out of ten, ¿y qué? yo sigo en lo mío,
+dinero en una mano, en la otra lo frío,
+los caimanes en la orilla me miran de lado,
+y yo con las gafas puestas, bien relajado.
 
 [Pre-Chorus: ella]
-Pull an all-nighter with Charli,
-el yate prendío', esto es un party,
-embriagarme with that, with that — ¿y qué?
-si el río da vueltas y yo también,
-caimanes en la proa del manglar,
-mirándome bajar, subir, perrear,
-dirty money volando, nadie va a contar,
-que espere el sol — hoy no lo dejamos entrar.
+Pull an all-nighter, que el sol no se va,
+la piel con sal, mojaíta de más,
+bora, bora, si me buscas, búscame en el río,
+que aquí nadie tiene frío…
 
-[Chorus: los dos + corillo]
+[Chorus: los dos]
+Ella me pregunta qué es un CeRVeDRiLo,
+le digo: "mami, mírame el estilo",
+frío por fuera, por dentro tranquilo,
+se mueve lento y no pierde el hilo,
 CeR-VeDRi-Lo, CeR-VeDRi-Lo,
-una fría en la mano, perreando tranquilo,
-CeR-VeDRi-Lo, CeR-VeDRi-Lo,
-el yate se mece y yo no pierdo el estilo,
-modo CeRVeDRiLo — no me saques del río,
-modo CeRVeDRiLo — que aquí nadie tiene frío.
+CeR-VeDRi-Lo… CeR-VeDRi-Lo.
 
-[Post-Chorus: los dos + corillo]
-Ei, ei, ei — el yate no se para,
-ei, ei, ei — the party never stops,
-ei, ei, ei — mais uma, mais uma,
-ei, ei, ei — CeRVeDRiLo…
-
-[La Cubeta: corillo]
-La cubeta se derrite con las frías,
-los hielos sudando igual que mi camisa,
-uno, dos, tres… nos la echamos encima,
-empapaos, riendo… y la noche todavía.
-checa si hay más alcohol en la neverita…
-
-[Verse 3: él]
-El corillo se tira al agua con los cocodrilos,
-nadando en círculos, borrachos y tranquilos,
-les tiramos dirty money y se ríen los cabrones,
+[Post-Chorus: corillo]
+Una fría pa' mí y otra pa'l caimán,
+el yate no frena, de Río a San Juan,
 una fría pa' mí y otra pa'l caimán,
-un caimán con shades pidiendo otra ronda,
-funk de Río con perreo de la isla en la misma onda,
+mais uma, mais uma… y nos vamos, ya se van.
+
+[Verse 2: él]
+Se prende el neón, verde lima, verde menta,
+el yate en automático y nadie se sienta,
+el capitán perreando, ya perdió la cuenta,
+billetes por el aire, que llueva la propina,
+la cubeta de hielo — uno, dos, tres — encima,
+empapaos, riendo, y la noche todavía,
 four a.m. and nobody's checkin' the time,
-que delícia, Brasil — esto está brutal, mi pana.
+mami, esta noche es mía.
+
+[Chorus: los dos]
+Ella me pregunta qué es un CeRVeDRiLo,
+le digo: "mami, mírame el estilo",
+frío por fuera, por dentro tranquilo,
+se mueve lento y no pierde el hilo,
+CeR-VeDRi-Lo, CeR-VeDRi-Lo,
+CeR-VeDRi-Lo… CeR-VeDRi-Lo.
 
 [Rap: ella]
-In-in-intoxicated, el yate da vueltas,
-look, my thong — leopardo, que se vea la tela,
+Intoxicated, el yate da vueltas,
+look, my thong, leopardo, que se vea la tela,
 ella tiene un tattoo inside her lip,
-lo enseña cuando se ríe — CeRVeDRiLo, drip, drip,
-el aire acondicionado y yo sudando igual,
-el jaguar en mi piel — esto ya no es normal,
-billetes en el río, cocodrilos con shades,
-in-in-intoxicated… no me busques mañana.
+lo enseña cuando se ríe… drip, drip,
+caimanes en la proa del manglar,
+mirándome bajar, subir, perrear,
+very demure, very mindful… ¿pa' qué?
+si esta noche, papi, no vuelvo a ser la de ayer.
 
-[Transition 2: locutor + los dos]
-CERVEDRILO FM… no le bajes…
-luces, luces, los nenes bajo ti,
-más pegao', más pegao', que el yate está mojao',
-CeRVeDRiLo…
+[Bridge: los dos, el beat baja]
+Sube el volumen, despacito,
+pegaíto, pegaíto,
+la cintura se me va… se me va…
+y el río nos lleva pa' donde quiera.
 
 [Final Chorus: los dos + corillo]
+Ella me pregunta qué es un CeRVeDRiLo,
+le digo: "mami, mírame el estilo",
+frío por fuera, por dentro tranquilo,
+se mueve lento y no pierde el hilo,
 CeR-VeDRi-Lo, CeR-VeDRi-Lo,
-una fría en la mano, perreando tranquilo,
-CeR-VeDRi-Lo, CeR-VeDRi-Lo,
-el yate se mece y yo no pierdo el estilo,
-modo CeRVeDRiLo — no me saques del río,
-modo CeRVeDRiLo — que aquí nadie tiene frío.
+CeR-VeDRi-Lo… CeR-VeDRi-Lo.
 
-[Post-Chorus: los dos + corillo]
-Ei, ei, ei — el yate no se para,
-ei, ei, ei — the party never stops,
-ei, ei, ei — mais uma, mais uma,
-ei, ei, ei — CeRVeDRiLo…
-
-[Drop Final: los dos + corillo]
-Sube el volumen… despacito…
-CeR-VeDRi-Lo, CeR-VeDRi-Lo — modo CeRVeDRiLo
-CeR-VeDRi-Lo, CeR-VeDRi-Lo — modo CeRVeDRiLo
-la cintura se me va, la cintura se me va,
-la cintura se me va…
-mais uma, mais uma, mais uma — dale, dale
-más volumen… más volumen…
-CeR-VeDRi-Lo, CeR-VeDRi-Lo — modo CeRVeDRiLo
-la cintura se me va… se me va… se me va…
+[Post-Chorus: corillo]
+Una fría pa' mí y otra pa'l caimán,
+el yate no frena, de Río a San Juan,
+una fría pa' mí y otra pa'l caimán,
+mais uma, mais uma… y nos vamos, ya se van.
 
 [Outro: ella]
-Se prenden las luces del cielo…
-los cocodrilos dormidos en la orilla…
-Obrigada, Lima…
-obrigada, Brasil…
-y Puerto Rico… gracias por venir.
-Tudo bem…
+Ya salió el sol y los caimanes duermen,
+nadie se acuerda, pero todos se mueren por volver,
+obrigada, Lima… tudo bem…
 see you next summer.
 
 [Outro: locutor]
-Ya salió el sol, corillo… los cocodrilos se durmieron… el capitán también…
-esto fue CERVEDRILO FM. Fría y Caimán, de Río a San Juan…
+Esto fue CERVEDRILO FM…
+Fría y Caimán, de Río a San Juan…
 no apaguen la radio.
 ```
 
