@@ -2285,6 +2285,12 @@ Sí se puede. Así lo hacen los artistas nuevos:
 - **Idea para su parte:** que cante el lado de ella con una línea en español (como en *"no estoy in love with you!"*).
 - **Pendiente:** el DM, con el demo y la propuesta del dueto.
 
+#### Opción 2: IamOutlandish
+- Verificada por Spotify · **~14.6 mil oyentes mensuales** (captura de Gabriel). Más chica que SOF: más probable que acepte gratis.
+- Canciones: *IDK?* (~96 mil), *SPIDERZ* (~50 mil), *DEUX* (~35 mil).
+- **Por qué le queda a Seen:** *IDK?* es otra pregunta sin respuesta, como el "visto"; su foto de perfil son **lágrimas de brillos**: llorar bonito, justo la vibra de Seen. Estética etérea y fría que va con el fogcore y la Rain ver.
+- **Pendiente:** escucharla con atención (que su voz sea suave y respirada) y mandarle DM si SOF no contesta, o a las dos a la vez.
+
 ### TRIP Deluxe — tracklist en construcción
 
 | # | Canción | País | Estado |
