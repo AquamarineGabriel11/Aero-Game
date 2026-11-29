@@ -1,11 +1,11 @@
-# AIRTIME — letra v1
+# BUTTERFLIES — letra v1 (antes: Airtime)
 
 **TRIP Deluxe · D4 · 🇩🇰 Copenhague · CPH · ~2:50 · voz de mujer**
 Idea de Gabriel: subirse a un juego mecánico y sentir maripositas en el estómago, **pero sin historia de amor**.
-**Airtime** = el segundo en que la montaña rusa cae y te despegas del asiento: flotas. Es un término real de las montañas rusas.
+**Título: Butterflies** (decisión de Gabriel; antes se llamaba *Airtime*). Las mariposas son el centro de la canción, y el título las reclama: *"Nobody gave me butterflies"*. El momento *"air… time…"* se queda dentro del coro (en las montañas rusas, *airtime* es el segundo en que te despegas del asiento y flotas).
 
 ```text
-AIRTIME
+BUTTERFLIES
 TRIP Deluxe · D4 · CPH
 
 [Intro]
