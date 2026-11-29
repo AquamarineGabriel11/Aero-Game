@@ -2200,7 +2200,7 @@ Sí se puede. Así lo hacen los artistas nuevos:
 #### Cantantes nuevos que encontró Gabriel (capturas de Spotify)
 | Cantante | Oyentes/mes | Canción más fuerte | Nota |
 |---|---|---|---|
-| **Vanita Renée** | ~2.3 mil | *Nothing* (~21 mil) | ⭐ Su proyecto se llama *Flight* y la portada es un **pase de abordar**: es TRIP. |
+| **Vanita Renée** | ~2.3 mil | *Nothing* (~21 mil) | ⭐ De **Brooklyn, Nueva York (EE. UU.)**, según Apple Music; canta en inglés. Su EP *Flight* (2024) se llama *Flight* y la portada es un **pase de abordar**: es TRIP. |
 | **Chloe Jai** | ~6.4 mil | *unknown* (~93 mil) | ⭐ Vibra soñadora y nocturna; *get it right*, *HEARTBEAT*. |
 | **Emma Novena** | ~1.6 mil | *Steer* (~11 mil) | ⭐ La más chica (más probable que acepte); portada con nieve: invierno, como el Tokio de Seen. |
 | **IamOutlandish** | ~14.6 mil | *IDK?* (~96 mil) | Verificada; lágrimas de brillos. |
