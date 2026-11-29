@@ -2,5 +2,5 @@
 
 | # | Canción | País | Estado |
 |---|---|---|---|
-| D1 | Salt Water (feat. ___) | 🇬🇷 Grecia (JTR) | ✅ letra de Gabriel · feat. por elegir (IamOutlandish o Chloe Jai) |
+| D1 | Salt Water (feat. IamOutlandish) | 🇬🇷 Grecia (JTR) | ✅ letra de Gabriel · voces repartidas |
 | D2 | **Butterflies** | 🇩🇰 Dinamarca (Copenhague · CPH) | ✅ letra v1 · `butterflies-lyrics.md` |

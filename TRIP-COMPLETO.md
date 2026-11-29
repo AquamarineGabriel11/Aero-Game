@@ -2217,7 +2217,7 @@ Sí se puede. Así lo hacen los artistas nuevos:
 
 | # | Canción | País | Estado |
 |---|---|---|---|
-| D1 | Salt Water (feat. ___) | 🇬🇷 Grecia (JTR) | ✅ letra de Gabriel · feat. por elegir (IamOutlandish o Chloe Jai) |
+| D1 | Salt Water (feat. IamOutlandish) | 🇬🇷 Grecia (JTR) | ✅ letra de Gabriel · voces repartidas |
 | D2 | **Butterflies** | 🇩🇰 Dinamarca (Copenhague · CPH) | ✅ letra v1 · `butterflies-lyrics.md` |
 
 
@@ -2292,14 +2292,72 @@ Can't tell you're my heaven or my flood
 Salt water, salt water, oh
 ```
 
-#### Feat (idea de Gabriel)
-Salt Water también llevará colaboración. Propuesta de reparto:
-- **Gabriel:** Verso 1, Pre-Coro 1 y coros.
-- **La invitada:** **Verso 2** (el glamur: diamantes, guantes largos, el cisne en el helado, los cócteles a las 9 AM) y el **Puente** (*"Don't need you to save me, I like how it stings"*).
-- **Los dos:** el Coro final, con ella haciendo los ecos *(salt water)*.
+#### Salt Water (feat. IamOutlandish) — reparto de voces (decisión de Gabriel)
+Regla de Gabriel: **las partes más masculinas o neutras son de Gabriel; las más femeninas, de IamOutlandish.** La letra no cambia: solo se reparte.
 
-**Candidatas:** **IamOutlandish** (estética de brillos y glamur: va con *"diamonds on my collar"*) · **Chloe Jai** (voz soñadora; vibra de verano y agua).
-**Orden:** sale con el Deluxe, después de Seen y de Seen (feat. Vanita Renée), así no se cruzan los dos feats.
+```text
+SALT WATER (feat. IamOutlandish)
+TRIP Deluxe · JTR · 🇬🇷 Grecia
+
+[Verso 1: Gabriel]
+Cocktail in my hand, sun is on my skin
+Isla bonita, letting you in
+Pool is turquoise, we're spinning round and round
+Don't ask why my eyes taste like the sea now
+
+[Pre-Coro: IamOutlandish + Gabriel]
+(IamOutlandish) Sweet like candy, dripping down slow
+(IamOutlandish) Something in my chest I don't wanna show
+(Gabriel) Dive in, baby, come and get close
+(Gabriel) It's the sweetest kind of overflow
+
+[Coro: Gabriel, ecos de IamOutlandish]
+I taste like salt water, salt water (salt water)
+Kissed by the sun but I'm drowning in you
+Salt water, salt water (salt water)
+It's all the glow but the glow ain't the truth
+Salt water, salt water (salt water)
+Can't tell you're my heaven or my flood
+Salt water, salt water, oh
+
+[Verso 2: IamOutlandish]
+Diamonds on my collar, gloves up to my arm
+Dancing in the rain and it don't do no harm
+Swan on my sundae, cherries on the tray
+9 AM cocktails, kissed the night away
+
+[Pre-Coro: IamOutlandish + Gabriel]
+(IamOutlandish) Sweet like candy, dripping down slow
+(IamOutlandish) Something in my chest I don't wanna show
+(Gabriel) Dive in, baby, come and get close
+(Gabriel) It's the sweetest kind of overflow
+
+[Coro: los dos]
+I taste like salt water, salt water
+Kissed by the sun but I'm drowning in you
+Salt water, salt water
+It's all the glow but the glow ain't the truth
+Salt water, salt water
+Can't tell you're my heaven or my flood
+Salt water, salt water, oh
+
+[Puente: Gabriel + IamOutlandish]
+(Gabriel) Isla bonita, hiding what I feel
+(Gabriel) Every drop that falls just makes it all more real
+(IamOutlandish) Don't need you to save me, I like how it stings
+(IamOutlandish) Sweet and a little broken, that's my favorite thing
+
+[Coro final: los dos, ecos de IamOutlandish]
+I taste like salt water, salt water
+Kissed by the sun but I'm drowning in you
+Salt water, salt water
+It's all the glow but the glow ain't the truth
+Salt water, salt water (salt water)
+Can't tell you're my heaven or my flood
+Salt water, salt water, oh
+```
+
+**Orden de lanzamiento:** sale con el Deluxe, después de Seen y de Seen (feat. Vanita Renée). Respaldo si IamOutlandish no acepta: Chloe Jai.
 
 
 ### BUTTERFLIES — letra v1 (antes: Airtime)
