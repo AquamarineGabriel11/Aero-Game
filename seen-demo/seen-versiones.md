@@ -1,10 +1,12 @@
 # SEEN — versiones (decisión de Gabriel)
 
+**Orden:** primero sale **Seen** solo (voz de Gabriel) para que agarre público. El feat va después.
+
 La **Extended Scene ya no existe**. Seen tendrá estas versiones:
 
 | Versión | Qué es | Cómo suena |
 |---|---|---|
-| **Seen** | La original (track 01) | R&B fogcore, 2:54 |
+| **Seen** | La original (track 01), **versión masculina, voz de Gabriel** | R&B fogcore, 2:54 |
 | **Seen (Instrumental)** | Sin voz | El beat completo. Sirve para TikTok, edits y para que los fans la canten. |
 | **Seen (feat. SOF)** | Colaboración (la invitada que Gabriel quiere) | Dueto: Gabriel canta el lado de él y SOF el de ella. |
 | **Seen (Rain ver.)** | Versión con lluvia | Lluvia real de fondo durante toda la canción, la voz más lejana y mojada, el paraguas transparente. Conecta con *"I cry in the rain with an umbrella"*. |
