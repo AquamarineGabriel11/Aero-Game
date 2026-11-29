@@ -2359,23 +2359,23 @@ Salt water, salt water, oh
 
 **Orden de lanzamiento:** sale con el Deluxe, después de Seen y de Seen (feat. Vanita Renée). Respaldo si IamOutlandish no acepta: Chloe Jai.
 
-#### Duración (cálculo de Gemini v2, corregido)
-100 compases en 4/4. **El beat real de Gabriel tiene un intro instrumental de ~19.5 s: la voz entra en el segundo 19** (decisión: se queda así). **Tempo recomendado: 108 BPM → ~3:44** (a 100 BPM sería ~4:00).
+#### Duración oficial (análisis del audio real del beat, corregido)
+**3:30** · ~100 BPM · 4/4 · la voz entra en **0:19**.
 
-| Sección | Compases | A 108 BPM | Quién |
+| Sección | Minuto | Segundos | Quién |
 |---|---|---|---|
-| Intro | 8 | 0:00–0:19 | Instrumental (ambiente de alberca, va sumando elementos) |
-| Verso 1 | 8 | 0:19–0:37 | Gabriel |
-| Pre-Coro 1 | 8 | 0:37–0:55 | IamOutlandish + Gabriel |
-| Coro 1 | 16 | 0:55–1:31 | Gabriel (ecos de ella) |
-| Verso 2 | 8 | 1:31–1:48 | IamOutlandish |
-| Pre-Coro 2 | 8 | 1:48–2:06 | IamOutlandish + Gabriel |
-| Coro 2 | 16 | 2:06–2:42 | Los dos |
-| Puente | 8 | 2:42–3:00 | Gabriel + IamOutlandish |
-| Coro final | 16 | 3:00–3:35 | Los dos |
-| Outro | 4 | 3:35–3:44 | Instrumental |
+| Intro | 0:00–0:19 | 19 | Instrumental |
+| Verso 1 | 0:19–0:37 | 18 | Gabriel |
+| Pre-Coro 1 | 0:37–0:47 | 10 | IamOutlandish + Gabriel |
+| Coro 1 | 0:47–1:16 | 29 | Gabriel (ecos de ella) |
+| Verso 2 | 1:16–1:43 | 27 | IamOutlandish |
+| Pre-Coro 2 | 1:43–1:53 | 10 | IamOutlandish + Gabriel |
+| Coro 2 | 1:53–2:21 | 28 | Los dos |
+| Puente | 2:21–2:50 | 29 | Gabriel + IamOutlandish |
+| Coro final | 2:50–3:23 | 33 | Los dos |
+| Outro | 3:23–3:30 | 7 | Instrumental |
 
-**Reparto corregido** (Gemini contó el Coro 1 como "los dos", pero es de Gabriel): Gabriel solo ~80 s · IamOutlandish sola ~44 s · juntos ~71 s · instrumental ~27 s.
+**Reparto corregido** (Gemini contó el Coro 1 como compartido, pero es de Gabriel): Gabriel solo ~71 s · IamOutlandish sola ~52 s · juntos ~61 s · instrumental ~26 s.
 Nota: Gemini puso el álbum como "Secrets in My Bag"; es un error: Salt Water es de **TRIP Deluxe**.
 
 
