@@ -50,7 +50,7 @@ Se genera solo con `python3 tools/build_master.py`. Para editar algo, cambia el 
 
 Carpeta de imágenes: `moodboards/seen/`
 
-### SEEN — letra v4 (Explicit) · versión de él (la canta Gabriel)
+### SEEN — letra v5 (Explicit) · versión de él (la canta Gabriel) · spanglish + japonés
 
 > **Decisión de Gabriel:** Seen sale primero como **solo de Gabriel**, con su voz, en **versión masculina**. La letra anterior (la de ella, con "tits" y "lace bra") ahora es **la parte de la invitada** para **Seen (feat. ___)**: está en `seen-ella-lyrics.md`.
 
@@ -60,7 +60,7 @@ Sus amigos le dicen *"bro, ya supérala, ella tiene a otro, bloquéala"* y él j
 Personajes **adultos**.
 
 **TRIP · Track 01 · HND · LHR · R&B soft · bedroom · 88 BPM · ~3:45 · voz: Gabriel**
-Idioma principal: inglés (con japonés) · **Explicit**
+Idiomas: **inglés + español + japonés** (decisión de Gabriel: spanglish-japonés, sin agregar líneas nuevas: solo se pasaron algunas al español) · **Explicit**
 **Vibe: fogcore.** Sonido: R&B suave con mucha reverberación, como escuchado a través de la niebla. Voz masculina **suave, cerquita y respirada**: triste, pero no débil.
 
 ```text
@@ -78,11 +78,11 @@ your side of the bed still cold on the sheets,
 then why does your phone keep turning me down?
 Fuji in our window, every single dawn —
 I asked for one picture to prove you're not gone,
-you read it, you left it, you let it ring,
-and I learned that silence can say everything.
+lo leíste, lo dejaste, lo dejaste sonar,
+y aprendí que el silencio también sabe hablar.
 
 [Pre-Chorus]
-I know, I know, I'm stupid,
+Ya sé, ya sé, soy un tonto,
 my text still on "delivered,"
 and every time my phone lights up…
 it's never, never you.
@@ -92,15 +92,15 @@ Seen, seen, you left me on seen,
 seen, seen, you left me on seen,
 you watch it all, you never reply,
 even Fuji shows its face to the sky…
-but not you, not to me.
+pero tú no… tú no.
 
 [Verse 2]
 A week went by and your suitcase was gone,
 your hoodie still here with your perfume on,
 you posted a plane, the clouds and the sea,
 two coffees together — and one wasn't for me.
-"Bro, get over her, she's got someone new,
-just block her already, she's done with you" —
+"Bro, ya supérala, ya tiene a alguien más,
+bloquéala ya, no va a regresar" —
 "Yeah, tomorrow, I swear"… tomorrow again,
 'cause you never blocked me — you just let it end.
 
@@ -115,13 +115,13 @@ Seen, seen, you left me on seen,
 seen, seen, you left me on seen,
 you watch it all, you never reply,
 even Fuji shows its face to the sky…
-but not you, not to me.
+pero tú no… tú no.
 
 [Post-Chorus]
 Aitai, aitai,
 dōshite, dōshite?
 read it, leave it,
-read it, leave it,
+lo lees, lo dejas,
 aitai…
 
 [Verse 3]
@@ -140,7 +140,7 @@ now it's your hoodie… and I'm losing track,
 I post a story at four in the night,
 you watch it first — but you won't say goodnight,
 you've got him in London and me on your screen,
-so tell me, baby… what does that mean?
+así que dime, baby… what does that mean?
 
 [Final Chorus]
 (just voice and piano)
@@ -150,7 +150,7 @@ seen, seen, I'm still on seen,
 (everything comes back)
 you'll watch it all, you'll never reply,
 and Fuji's hiding its face from the sky…
-not today.
+hoy no.
 
 [Outro]
 Sake, tequila, Bacardí,
