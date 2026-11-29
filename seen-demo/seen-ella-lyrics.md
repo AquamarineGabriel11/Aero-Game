@@ -46,8 +46,8 @@ even Fuji shows its face to the sky…
 but not you, not to me.
 
 [Verse 2]
-A week went by and your suitcase was gone,
-your hoodie still here with your perfume on,
+Pasó una semana y tu maleta se fue,
+me devolviste mi sudadera… y con tu liga me quedé,
 you posted a plane, the clouds and the sea,
 two coffees together — and one wasn't for me.
 "Girl, get over him, he's got someone new,

@@ -56,7 +56,7 @@ Carpeta de imágenes: `moodboards/seen/`
 
 #### La historia (versión de él)
 Vivían juntos en **Tokio**; desde su ventana se veía el **Monte Fuji** en las mañanas despejadas de invierno. Es invierno, hace frío y la **niebla** domina las calles. **Ella** dice que sigue en la ciudad, que solo tiene **trabajo extra**, pero ya planeaba irse. Él le pide **una foto del Fuji** para comprobar que sigue ahí: ella lo ignora, rechaza sus llamadas y empieza a **ghostearlo**. Una semana después **hace sus maletas y se va a Londres**. En su historia del avión hay **dos cafés juntos**: hay otra persona. **Nunca lo bloquea**: solo deja de responder… pero sigue viendo **primero** cada historia que él sube a las cuatro de la mañana.
-Sus amigos le dicen *"bro, ya supérala, ella tiene a otro, bloquéala"* y él jura que *mañana* lo hará. Cada noche se encierra en la regadera a fumar la cajetilla que ella dejó y a beber hasta olvidar. Ella le **devolvió su sudadera** (todavía huele a su perfume) y él **se quedó con su liga** del cabello, que trae en la muñeca. Audífonos, ruido blanco, scroll sin parar. Hace sus lecciones diarias del idioma para poder ir a Londres y no deja morir **la racha**. Muchas chavas lo buscan, pero él le sigue siendo fiel, por si regresa.
+Sus amigos le dicen *"bro, ya supérala, ella tiene a otro, bloquéala"* y él jura que *mañana* lo hará. Cada noche se encierra en la regadera a fumar la cajetilla que ella dejó y a beber hasta olvidar. Usa el hoodie que ella dejó con su perfume. Audífonos, ruido blanco, scroll sin parar. Hace sus lecciones diarias del idioma para poder ir a Londres y no deja morir **la racha**. Muchas chavas lo buscan, pero él le sigue siendo fiel, por si regresa.
 Personajes **adultos**.
 
 **TRIP · Track 01 · HND · LHR · R&B soft · bedroom · 88 BPM · ~3:45 · voz: Gabriel**
@@ -95,8 +95,8 @@ even Fuji shows its face to the sky…
 pero tú no… tú no.
 
 [Verse 2]
-Pasó una semana y tu maleta se fue,
-me devolviste mi sudadera… y con tu liga me quedé,
+A week went by and your suitcase was gone,
+your hoodie still here with your perfume on,
 you posted a plane, the clouds and the sea,
 two coffees together — and one wasn't for me.
 "Bro, ya supérala, ya tiene a alguien más,
@@ -128,7 +128,7 @@ aitai…
 Every night in the shower I hide from my phone,
 I smoke the pack that you left, drinking alone,
 dark circles, no sleep, I look wasted and worn,
-my hoodie came back with your perfume on,
+your hoodie's the only thing I've got on,
 earbuds in, white noise, my song on repeat,
 scroll, scroll, scroll… and I still can't sleep,
 every girl wants my number — I give them my back,
@@ -136,7 +136,7 @@ I'm still being faithful… in case you come back.
 
 [Bridge]
 I used to sleep with my arms 'round your back,
-now it's just your hair tie… and I'm losing track,
+now it's your hoodie… and I'm losing track,
 I post a story at four in the night,
 you watch it first — but you won't say goodnight,
 you've got him in London and me on your screen,
@@ -166,9 +166,7 @@ mata ne.
 | Antes (ella) | Ahora (él) |
 |---|---|
 | "Girl, get over him, he's got someone new, / just block him already…" | "Bro, get over her, she's got someone new, / just block her already…" |
-| "your hoodie still here with your perfume on" | "me devolviste mi sudadera… y con tu liga me quedé" (idea de Gabriel) |
-| "your hoodie, your zip-up, the ones I have on" | "my hoodie came back with your perfume on" |
-| "now it's your hoodie" | "now it's just your hair tie" |
+| "your hoodie, your zip-up, the ones I have on" | "your hoodie's the only thing I've got on" |
 | "every boy wants my number" | "every girl wants my number" |
 | "I used to sleep with my tits pressed to your back" | "I used to sleep with my arms 'round your back" |
 | "lace bra in the mirror, view-once at night, / you open it first" | "I post a story at four in the night, / you watch it first" |
@@ -202,8 +200,8 @@ hasta el Fuji le muestra la cara al cielo…
 pero tú no, no a mí.
 
 [Verso 2]
-Pasó una semana y tu maleta se fue,
-me devolviste mi sudadera… y con tu liga me quedé,
+Pasó una semana y tu maleta ya no estaba,
+tu hoodie sigue aquí, con tu perfume,
 subiste un avión, las nubes y el mar,
 dos cafés juntos… y uno no era para mí.
 "Bro, ya supérala, ella tiene a otro,
@@ -224,7 +222,7 @@ Aitai, aitai (quiero verte), / dōshite, dōshite? (¿por qué, por qué?), / l�
 Todas las noches me escondo del celular en la regadera,
 fumo la cajetilla que dejaste, bebiendo solo,
 ojeras, sin dormir, me veo desvelado y gastado,
-mi sudadera regresó con tu perfume,
+tu hoodie es lo único que traigo puesto,
 audífonos puestos, ruido blanco, mi canción en repetición,
 scroll, scroll, scroll… y sigo sin poder dormir,
 todas las chavas quieren mi número; yo les doy la espalda,
@@ -232,7 +230,7 @@ sigo siéndote fiel… por si regresas.
 
 [Puente]
 Dormía abrazándote por la espalda,
-ahora es solo tu liga… y estoy perdiendo la cuenta,
+ahora es tu hoodie… y estoy perdiendo la cuenta,
 subo una historia a las cuatro de la mañana,
 la ves primero… pero no me das las buenas noches,
 lo tienes a él en Londres y a mí en tu pantalla,
@@ -2198,6 +2196,22 @@ Sí se puede. Así lo hacen los artistas nuevos:
 - Canciones: *IDK?* (~96 mil), *SPIDERZ* (~50 mil), *DEUX* (~35 mil).
 - **Por qué le queda a Seen:** *IDK?* es otra pregunta sin respuesta, como el "visto"; su foto de perfil son **lágrimas de brillos**: llorar bonito, justo la vibra de Seen. Estética etérea y fría que va con el fogcore y la Rain ver.
 - **Pendiente:** escucharla con atención (que su voz sea suave y respirada) y mandarle DM si SOF no contesta, o a las dos a la vez.
+
+#### Cantantes nuevos que encontró Gabriel (capturas de Spotify)
+| Cantante | Oyentes/mes | Canción más fuerte | Nota |
+|---|---|---|---|
+| **Vanita Renée** | ~2.3 mil | *Nothing* (~21 mil) | ⭐ Su proyecto se llama *Flight* y la portada es un **pase de abordar**: es TRIP. |
+| **Chloe Jai** | ~6.4 mil | *unknown* (~93 mil) | ⭐ Vibra soñadora y nocturna; *get it right*, *HEARTBEAT*. |
+| **Emma Novena** | ~1.6 mil | *Steer* (~11 mil) | ⭐ La más chica (más probable que acepte); portada con nieve: invierno, como el Tokio de Seen. |
+| **IamOutlandish** | ~14.6 mil | *IDK?* (~96 mil) | Verificada; lágrimas de brillos. |
+| **luccca.** | ~7.4 mil | *PICTURES & PLANTS* (~10 mil) | Estética verde: le va más a CeRVeDRiLo o Syzygy. |
+| **Aaron Brown** | ~6.7 mil | *Feed The Flame* (~284 mil) | Tiene canciones grandes: menos probable gratis. |
+| **Anthony Luna** | ~3.2 mil | *If I Lose My Mind* (~86 mil) | Voz masculina: para otra canción, no para el lado de ella. |
+| **CastrØnyx** | ~2.6 mil | *WUNDERKIND* (~93 mil) | Voz masculina. |
+| **Duälisms** | ~3.4 mil | *Manipulate* (~52 mil) | Voz masculina. |
+| **Berry Jones** | ~271 | *Feel The Love* (~3.5 mil) | Voz masculina, muy nuevo. |
+
+**Top 3 para el lado de ella:** Vanita Renée · Chloe Jai · Emma Novena (falta escuchar sus voces).
 
 ### TRIP Deluxe — tracklist en construcción
 

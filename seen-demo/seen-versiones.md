@@ -32,3 +32,19 @@ Sí se puede. Así lo hacen los artistas nuevos:
 - Canciones: *IDK?* (~96 mil), *SPIDERZ* (~50 mil), *DEUX* (~35 mil).
 - **Por qué le queda a Seen:** *IDK?* es otra pregunta sin respuesta, como el "visto"; su foto de perfil son **lágrimas de brillos**: llorar bonito, justo la vibra de Seen. Estética etérea y fría que va con el fogcore y la Rain ver.
 - **Pendiente:** escucharla con atención (que su voz sea suave y respirada) y mandarle DM si SOF no contesta, o a las dos a la vez.
+
+## Cantantes nuevos que encontró Gabriel (capturas de Spotify)
+| Cantante | Oyentes/mes | Canción más fuerte | Nota |
+|---|---|---|---|
+| **Vanita Renée** | ~2.3 mil | *Nothing* (~21 mil) | ⭐ Su proyecto se llama *Flight* y la portada es un **pase de abordar**: es TRIP. |
+| **Chloe Jai** | ~6.4 mil | *unknown* (~93 mil) | ⭐ Vibra soñadora y nocturna; *get it right*, *HEARTBEAT*. |
+| **Emma Novena** | ~1.6 mil | *Steer* (~11 mil) | ⭐ La más chica (más probable que acepte); portada con nieve: invierno, como el Tokio de Seen. |
+| **IamOutlandish** | ~14.6 mil | *IDK?* (~96 mil) | Verificada; lágrimas de brillos. |
+| **luccca.** | ~7.4 mil | *PICTURES & PLANTS* (~10 mil) | Estética verde: le va más a CeRVeDRiLo o Syzygy. |
+| **Aaron Brown** | ~6.7 mil | *Feed The Flame* (~284 mil) | Tiene canciones grandes: menos probable gratis. |
+| **Anthony Luna** | ~3.2 mil | *If I Lose My Mind* (~86 mil) | Voz masculina: para otra canción, no para el lado de ella. |
+| **CastrØnyx** | ~2.6 mil | *WUNDERKIND* (~93 mil) | Voz masculina. |
+| **Duälisms** | ~3.4 mil | *Manipulate* (~52 mil) | Voz masculina. |
+| **Berry Jones** | ~271 | *Feel The Love* (~3.5 mil) | Voz masculina, muy nuevo. |
+
+**Top 3 para el lado de ella:** Vanita Renée · Chloe Jai · Emma Novena (falta escuchar sus voces).
