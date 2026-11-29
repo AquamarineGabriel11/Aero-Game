@@ -1,4 +1,6 @@
-# CAIPIRINHA — moodboard (referencias de Gabriel)
+# CAIPIRINHA — moodboard (versión vieja)
+
+> **Ojo:** esta era la vibra de la versión vieja (Caipirinha). La vibra actual de CeRVeDRiLo está en `moodboards/cervedrilo/`.
 
 **TRIP · Track 02 · GIG · MAO**
 Verano 2024 en Brasil con amigos: dorado de atardecer, verde lima, estampado de jaguar, antojos virales y animales de la selva.
