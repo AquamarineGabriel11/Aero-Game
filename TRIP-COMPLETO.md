@@ -2360,20 +2360,20 @@ Salt water, salt water, oh
 **Orden de lanzamiento:** sale con el Deluxe, después de Seen y de Seen (feat. Vanita Renée). Respaldo si IamOutlandish no acepta: Chloe Jai.
 
 #### Duración (cálculo de Gemini v2, corregido)
-100 compases en 4/4. **El beat real de Gabriel tiene un intro instrumental de ~19.5 s: la voz entra en el segundo 19** (decisión: se queda así). **Tempo recomendado: 108 BPM → ~3:42** (a 100 BPM sería ~4:00).
+100 compases en 4/4. **El beat real de Gabriel tiene un intro instrumental de ~19.5 s: la voz entra en el segundo 19** (decisión: se queda así). **Tempo recomendado: 108 BPM → ~3:44** (a 100 BPM sería ~4:00).
 
 | Sección | Compases | A 108 BPM | Quién |
 |---|---|---|---|
-| Intro | 8 | 0:00–0:18 | Instrumental (ambiente de alberca, va sumando elementos) |
-| Verso 1 | 8 | 0:18–0:36 | Gabriel |
-| Pre-Coro 1 | 8 | 0:36–0:54 | IamOutlandish + Gabriel |
-| Coro 1 | 16 | 0:54–1:29 | Gabriel (ecos de ella) |
-| Verso 2 | 8 | 1:29–1:47 | IamOutlandish |
-| Pre-Coro 2 | 8 | 1:47–2:05 | IamOutlandish + Gabriel |
-| Coro 2 | 16 | 2:05–2:40 | Los dos |
-| Puente | 8 | 2:40–2:58 | Gabriel + IamOutlandish |
-| Coro final | 16 | 2:58–3:34 | Los dos |
-| Outro | 4 | 3:34–3:42 | Instrumental |
+| Intro | 8 | 0:00–0:19 | Instrumental (ambiente de alberca, va sumando elementos) |
+| Verso 1 | 8 | 0:19–0:37 | Gabriel |
+| Pre-Coro 1 | 8 | 0:37–0:55 | IamOutlandish + Gabriel |
+| Coro 1 | 16 | 0:55–1:31 | Gabriel (ecos de ella) |
+| Verso 2 | 8 | 1:31–1:48 | IamOutlandish |
+| Pre-Coro 2 | 8 | 1:48–2:06 | IamOutlandish + Gabriel |
+| Coro 2 | 16 | 2:06–2:42 | Los dos |
+| Puente | 8 | 2:42–3:00 | Gabriel + IamOutlandish |
+| Coro final | 16 | 3:00–3:35 | Los dos |
+| Outro | 4 | 3:35–3:44 | Instrumental |
 
 **Reparto corregido** (Gemini contó el Coro 1 como "los dos", pero es de Gabriel): Gabriel solo ~80 s · IamOutlandish sola ~44 s · juntos ~71 s · instrumental ~27 s.
 Nota: Gemini puso el álbum como "Secrets in My Bag"; es un error: Salt Water es de **TRIP Deluxe**.
