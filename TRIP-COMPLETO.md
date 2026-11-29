@@ -388,8 +388,8 @@ lo más pedido de la noche… CeR-VeDRi-Lo
 Arrancó el yate y el agua salpica,
 el corillo en bikini, la neverita está rica,
 delfines rosaditos, aquí nadie se complica,
-y un tucán me mira raro… el cabrón me critica,
-four out of ten, ¿y qué? yo sigo en lo mío,
+y el sol de Manaus en la piel nos pica,
+el yate va volando, que tiemble el caserío,
 dinero en una mano, en la otra lo frío,
 los caimanes en la orilla me miran de lado,
 y yo con las gafas puestas, bien relajado.
@@ -2421,7 +2421,7 @@ Brújula general: el álbum **Addison** de Addison Rae. Pop etéreo y brillante,
 | # | Canción | Ruta | Color |
 |---|---|---|---|
 | 01 | Seen | HND · LHR | gris azulado |
-| 02 | CeRVeDRiLo | GIG · MAO · SJU | verde lima y verde neón |
+| 02 | CeRVeDRiLo | GIG · MAO · SJU | verde lima, morado neón y amarillo Brasil |
 | 03 | TEA | BER | negro y blanco (ajedrez) |
 | 04 | Chef's Kiss | CDG · ZRH | caramelo y crema |
 | 05 | Nobody's Catching Me | JFK | rojo farol y naranja rana |

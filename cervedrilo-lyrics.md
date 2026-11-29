@@ -27,8 +27,8 @@ lo más pedido de la noche… CeR-VeDRi-Lo
 Arrancó el yate y el agua salpica,
 el corillo en bikini, la neverita está rica,
 delfines rosaditos, aquí nadie se complica,
-y un tucán me mira raro… el cabrón me critica,
-four out of ten, ¿y qué? yo sigo en lo mío,
+y el sol de Manaus en la piel nos pica,
+el yate va volando, que tiemble el caserío,
 dinero en una mano, en la otra lo frío,
 los caimanes en la orilla me miran de lado,
 y yo con las gafas puestas, bien relajado.

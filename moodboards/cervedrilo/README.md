@@ -11,7 +11,7 @@
 - **El viaje (04, 05):** la lancha en el río café del Amazonas (de día) y el yate blanco con **luz azul bajo el agua** (de noche). Son los dos tiempos de la canción: el yate rápido del verso 1 y el club después del cambio de beat.
 - **La neverita (06) y las cajas verdes (07):** la hielera llena de latas con hielo y las cajas de plástico que se usan como asientos. Es *"la neverita está rica"* y *"la cubeta de hielo — uno, dos, tres — encima"*. Lo casero del corillo: fiesta de lujo, pero con cajas de refresco de asiento.
 - **El personaje: el cocodrilo cool (09, 13, 14, 17):** gafas de sol, cadena, chaqueta, patineta, palo de golf, tirado en el camastro. **Este es CeRVeDRiLo**: *"frío por fuera, por dentro tranquilo"*. El caimán morado entre nenúfares (17) es su lado salvaje en el río.
-- **El lujo ridículo (10, 11, 12):** la llanta firmada, el perfume blanco, la pelota de golf pop art. Es el "rico de yate" que se toma en serio… mientras un tucán le pone 4 de 10.
+- **El lujo ridículo (10, 11, 12):** la llanta firmada, el perfume blanco, la pelota de golf pop art. Es el "rico de yate" que se toma demasiado en serio.
 - **Retro tropical (08, 16, 18):** las palomitas cayendo con reflectores, Miami con neón y palmeras, la isla disco con un camino de teclas de piano. Pintura de aerógrafo de los 80: así puede verse la **portada**.
 - **Brasil (19, 20):** la bandera dentro de las letras (#CHAVE) y la playera amarilla de Brasil 2006 con brillitos. El outfit de *ella*: amarillo canarinho, verde y pedrería.
 
