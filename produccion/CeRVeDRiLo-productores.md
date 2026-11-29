@@ -114,11 +114,30 @@ Fría y Caimán, de Río a San Juan…
 no apaguen la radio.
 ```
 
-## La estructura (cambio de ritmo a mitad de canción)
-- **Parte 1 · El yate:** beat lento, guitarra de bossa, agua, pájaros. La fiesta empieza tranquila.
-- **La transición:** se apaga el cielo, el jaguar, silencio… **CLICK** (se prenden las luces de neón) y **BOOM** (entra el beat de club).
-- **Parte 2 · El antro en el yate:** perreo + funk carioca, para alocarte.
-- **Outro:** amanece, se corta el beat; los cocodrilos dormidos en la orilla.
+## Género (decisión de Gabriel): reguetón combinado
+**Reguetón + club remix de DJ + dance pop + electro house + synth pop + electropop + acid techno + electroclash de los 2000 + pop urbano.**
+La base siempre es **reguetón** (el dembow nunca se va del todo), y encima cada sección suma un género distinto, como un remix de DJ que va cambiando. El toque de Brasil (cuíca, güiro, percusión) queda como **color**, no como género principal.
+
+| Sección | Tempo | Qué género manda | Sonido |
+|---|---|---|---|
+| **Radio Intro** | — | **Synth pop de los 2000** | Estática, dial de radio, lata que se abre, jingle de sinte barato, locutor de radio latina. De fondo, el coro filtrado como radio vieja. |
+| **Verse 1 · el yate** | ~108 BPM | **Reguetón + pop urbano** | Dembow limpio, bajo 808, cuíca y güiro de color, el agua salpicando. Voz de él relajada, con flow. |
+| **Pre-Chorus** | ~108 → sube | **Electropop** | Sintes brillantes que suben, palmas, la voz de ella cantada y dulce. Prepara la explosión. |
+| **Chorus** | ~128 BPM | **Dance pop + electro house** | Bombo en cada tiempo, bajo de electro house que rebota, riff de sinte que dobla "CeR-Ve-DRi-Lo" (sube-sube-baja-baja). El dembow sigue en la percusión. |
+| **Post-Chorus** | ~128 BPM | **Club remix de DJ** | Cortes de voz ("una fría pa' mí…" picado y repetido), scratch, efecto de DJ que sube y baja los graves. |
+| **Verse 2 · se prende el neón** | ~128 BPM | **Reguetón + electro house** | El perreo vuelve pero más rápido, con sintes de neón y el bajo de electro house debajo. |
+| **Rap · ella** | ~128 BPM | **Electroclash de los 2000 + acid techno** | Sinte análogo sucio, cencerro (cowbell), caja de ritmos tipo 2000s, **bajo acid que chilla y burbujea**. Voz de ella fría, segura, medio hablada pero con ritmo (sin gritos). |
+| **Bridge · "que no se apague la radio"** | baja | **Synth pop** | Casi todo se va: solo pads, la voz de los dos y la radio filtrada. Un bombo de techno entra poquito a poquito… |
+| **Final Chorus + Post-Chorus** | ~128 BPM | **Todo junto: remix de DJ** | Reguetón + electro house + la línea acid debajo + el riff de dance pop. El momento más grande de la canción. |
+| **Outro** | — | **Pop urbano suave** | Se corta el beat: amanecer, pájaros, olas, el cuatro puertorriqueño solo, y el locutor se despide. |
+
+**Para que NO suene a rock:** la "distorsión" del acid y del electroclash es **de sintetizador**, nunca de guitarra. Nada de guitarra eléctrica, power chords, batería de rock ni gritos.
+
+**Prompt de estilo (largo):** `reggaeton club remix, dembow rhythm always present, fused with dance pop, electro house, synth pop, electropop, acid techno and 2000s electroclash, urban pop vocals; intro: cheap 2000s synth radio jingle with static; verses 108 bpm clean reggaeton with 808 bass, light Brazilian percussion (cuica, guiro); chorus rises to 128 bpm four-on-the-floor dance pop with bouncy electro house bass and a catchy synth riff doubling the hook; post-chorus DJ remix vocal chops; female rap over 2000s electroclash: analog synths, cowbell, drum machine, squelchy acid 303 bassline; bridge breaks down to synth pads and filtered radio; final chorus everything together; outro birds, waves, Puerto Rican cuatro; male and female vocals, smooth, sung not shouted, polished mix`
+
+**Excluir:** `rock, metal, punk, electric guitar, distorted guitar, power chords, rock drums, screaming, shouting, aggressive vocals`
+
+**Prompt corto (200 caracteres):** `Reggaeton club remix, dance pop, electro house, synth pop, acid techno bass, 2000s electroclash, urban pop, 108-128 bpm, male & female vocals, catchy synth hook, no rock`
 
 ## Referencias del club (Parte 2)
 SaWaDiKa (LISA, 2026) · Tarde (Kenia Os, 2026) · Power Trip (JENNIE): la parte del rap y **la transición** (el beat baja y vuelve a subir, sin glitch) · Guess (Charli XCX con Billie Eilish) · Club classics (Charli XCX) · EoO (Bad Bunny). Solo inspiración: no se copia letra, melodía ni sample.
@@ -154,14 +173,7 @@ Mientras el locutor presenta (*"¡Wepaaa! Buenas noches, Amazonas…"*), **suena
 ## Dance pop en los coros (decisión de Gabriel)
 Que la canción sea **fácil de seguir aunque no conozcas la letra**: bombo en cada tiempo en los coros, un riff de sinte que dobla la melodía de "CeR-Ve-DRi-Lo", 4 acordes en loop y un "oh-oh-oh" sin palabras detrás del coro. Los versos siguen con perreo/funk; el coro se abre a dance pop.
 
-## Producción (Brasil x Puerto Rico · dos beats)
-- **Parte 1 (~108 BPM):** el yate va **rápido**, volando sobre el agua: guitarra tropical con ritmo, cuíca, güiro, percusión brasileña acelerada, el motor y el agua salpicando; voz con energía.
-- **Transición:** se mete el sol, un riser rápido y un redoble con el motor rugiendo… *"¡prendan las luces!"*… CLICK, neón, y **cambio de beat limpio y directo** (sin glitch ni breakdown).
-- **Parte 2 (~130 BPM, más rápido):** **funk carioca acelerado + dembow**, bajo pesado, sintes de neón; voz rapeada con energía; coros cantados en grupo, suaves, **sin gritos**.
-- **Transición 2:** el beat baja a solo el bajo 808 y un bombo suave, la voz cercana, y sube rápido para el coro final. Sin glitch.
-- **Outro:** se corta el beat; pájaros, olas y el **cuatro puertorriqueño** solo.
-
-Prompt de estilo: `Latin reggaeton and Brazilian funk carioca club song, no rock, two parts: part one fast tropical speedboat ride, 108 bpm, nylon acoustic guitar, cuica, guiro, Brazilian percussion, water splashing; then a quick riser and a clean beat switch into a faster 130 bpm club perreo: dembow rhythm, tamborzao funk drums, deep clean 808 bass, bright synth riff, dance-pop chorus with four-on-the-floor kick, catchy whistle melody, smooth cool laid-back Spanish vocals, sung not shouted, smooth group vocals, warm polished mix, outro with birds, waves and a Puerto Rican cuatro`
+*(La producción por secciones y el prompt de estilo están arriba, en "Género (decisión de Gabriel)".)*
 
 ## Para el video (importante)
 - **Nada de animales reales con alcohol ni gente nadando con cocodrilos reales**: todo con animación o efectos (como el arte del cocodrilo morado de tu moodboard). Así se ve de caricatura y no hay riesgo.

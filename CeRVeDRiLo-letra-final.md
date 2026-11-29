@@ -113,19 +113,30 @@ Fría y Caimán, de Río a San Juan…
 no apaguen la radio.
 ```
 
-## Estilo musical
-**Género:** fiesta latina de verano en dos partes: **yate tropical rápido → perreo de club todavía más rápido** (funk carioca de Brasil + reguetón de Puerto Rico), con **coros de dance pop** para que se siga aunque no te sepas la letra. ~6:23, estilo mix de DJ.
+## Estilo musical — Género (decisión de Gabriel): reguetón combinado
+**Reguetón + club remix de DJ + dance pop + electro house + synth pop + electropop + acid techno + electroclash de los 2000 + pop urbano.**
+La base siempre es **reguetón** (el dembow nunca se va del todo), y encima cada sección suma un género distinto, como un remix de DJ que va cambiando. El toque de Brasil (cuíca, güiro, percusión) queda como **color**, no como género principal.
 
-| Parte | Tempo | Sonido |
-|---|---|---|
-| **Radio Intro** | — | Estática, dial de radio, lata que se abre, jingle de sinte barato de los 2000, locutor de voz grave de radio latina de los 2000. |
-| **Parte 1 · El yate** | ~108 BPM | El yate va **rápido**: guitarra tropical con ritmo, cuíca, güiro, percusión brasileña acelerada, el motor y el agua salpicando. Voz con energía. |
-| **Transición** | — | Se mete el sol, riser rápido y redoble con el motor rugiendo → *"¡prendan las luces!"* → CLICK, neón → **cambio de beat limpio**, sin glitch. |
-| **Parte 2 · El antro** | ~130 BPM (más rápido) | **Funk carioca + dembow**, bajo 808 pesado, sintes de neón. Rap con actitud, coros cantados (sin gritos). |
-| **Coros** | ~130 BPM | **Dance pop:** bombo en cada tiempo, riff de sinte que dobla la melodía de "CeR-Ve-DRi-Lo" (sube-sube-baja-baja), silbido pegajoso, "oh-oh" sin palabras. |
-| **Transición 2** | — | El beat baja a solo el bajo y un bombo suave, voz cercana y relajada, y sube rápido para el coro final (estilo Power Trip de JENNIE). Sin glitch. |
-| **Drop Final** | doble tiempo | Solo bombo y palmas → redoble y riser → **funk brasileño hipnótico y distorsionado**, bajo que se siente en el pecho. |
-| **Outro** | — | Se apaga el beat, silencio, amanecer: pájaros, olas y el **cuatro puertorriqueño** solo. Cierra el locutor cansado. |
+| Sección | Tempo | Qué género manda | Sonido |
+|---|---|---|---|
+| **Radio Intro** | — | **Synth pop de los 2000** | Estática, dial de radio, lata que se abre, jingle de sinte barato, locutor de radio latina. De fondo, el coro filtrado como radio vieja. |
+| **Verse 1 · el yate** | ~108 BPM | **Reguetón + pop urbano** | Dembow limpio, bajo 808, cuíca y güiro de color, el agua salpicando. Voz de él relajada, con flow. |
+| **Pre-Chorus** | ~108 → sube | **Electropop** | Sintes brillantes que suben, palmas, la voz de ella cantada y dulce. Prepara la explosión. |
+| **Chorus** | ~128 BPM | **Dance pop + electro house** | Bombo en cada tiempo, bajo de electro house que rebota, riff de sinte que dobla "CeR-Ve-DRi-Lo" (sube-sube-baja-baja). El dembow sigue en la percusión. |
+| **Post-Chorus** | ~128 BPM | **Club remix de DJ** | Cortes de voz ("una fría pa' mí…" picado y repetido), scratch, efecto de DJ que sube y baja los graves. |
+| **Verse 2 · se prende el neón** | ~128 BPM | **Reguetón + electro house** | El perreo vuelve pero más rápido, con sintes de neón y el bajo de electro house debajo. |
+| **Rap · ella** | ~128 BPM | **Electroclash de los 2000 + acid techno** | Sinte análogo sucio, cencerro (cowbell), caja de ritmos tipo 2000s, **bajo acid que chilla y burbujea**. Voz de ella fría, segura, medio hablada pero con ritmo (sin gritos). |
+| **Bridge · "que no se apague la radio"** | baja | **Synth pop** | Casi todo se va: solo pads, la voz de los dos y la radio filtrada. Un bombo de techno entra poquito a poquito… |
+| **Final Chorus + Post-Chorus** | ~128 BPM | **Todo junto: remix de DJ** | Reguetón + electro house + la línea acid debajo + el riff de dance pop. El momento más grande de la canción. |
+| **Outro** | — | **Pop urbano suave** | Se corta el beat: amanecer, pájaros, olas, el cuatro puertorriqueño solo, y el locutor se despide. |
+
+**Para que NO suene a rock:** la "distorsión" del acid y del electroclash es **de sintetizador**, nunca de guitarra. Nada de guitarra eléctrica, power chords, batería de rock ni gritos.
+
+**Prompt de estilo (largo):** `reggaeton club remix, dembow rhythm always present, fused with dance pop, electro house, synth pop, electropop, acid techno and 2000s electroclash, urban pop vocals; intro: cheap 2000s synth radio jingle with static; verses 108 bpm clean reggaeton with 808 bass, light Brazilian percussion (cuica, guiro); chorus rises to 128 bpm four-on-the-floor dance pop with bouncy electro house bass and a catchy synth riff doubling the hook; post-chorus DJ remix vocal chops; female rap over 2000s electroclash: analog synths, cowbell, drum machine, squelchy acid 303 bassline; bridge breaks down to synth pads and filtered radio; final chorus everything together; outro birds, waves, Puerto Rican cuatro; male and female vocals, smooth, sung not shouted, polished mix`
+
+**Excluir:** `rock, metal, punk, electric guitar, distorted guitar, power chords, rock drums, screaming, shouting, aggressive vocals`
+
+**Prompt corto (200 caracteres):** `Reggaeton club remix, dance pop, electro house, synth pop, acid techno bass, 2000s electroclash, urban pop, 108-128 bpm, male & female vocals, catchy synth hook, no rock`
 
 **Voces:** hombre y mujer (canción de club), más el corillo y el locutor. Español de Puerto Rico ~70%, inglés ~20%, portugués ~10%.
 
