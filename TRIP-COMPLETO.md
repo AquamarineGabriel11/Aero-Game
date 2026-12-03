@@ -1014,9 +1014,9 @@ no apaguen la radio.
 
 ## 03 · TEA
 
-### TEA — letra (v15: el paraíso en una taza · suave, angelical y sensual) · Explicit
+### TEA — letra (v15: el paraíso en una taza · slow jam adulto y sensual) · Explicit
 
-**TRIP · Track 03 · 🇩🇪 Germany (Berlín · BER) · R&B de spa, soñador y sensual · ~2:15 (corta)**
+**TRIP · Track 03 · 🇩🇪 Germany (Berlín · BER) · R&B slow jam adulto y sensual · ~2:15 (corta)**
 **Concepto (idea de Gabriel):** *el paraíso en una taza de té.* Ella flota desnuda en una **taza gigante de porcelana llena de té de manzanilla** y flores, con **pepinos en los ojos**, vapor por todos lados, mientras unas manos le dan **masaje con aceites de lavanda y romero**. Suave, relajante… y sensual. Un beso de ángel.
 Versiones anteriores guardadas: `archivo/tea-v13-cafe.md` (el café) y `archivo/tea-v14-sauna.md` (la sauna).
 
@@ -1031,7 +1031,7 @@ TRIP · Track 03 · BER
 
 [Intro]
 (water drops into a giant porcelain cup. soft steam. a harp.)
-(airy, angelic, almost whispered)
+(low, husky, almost whispered)
 Kamille… Lavendel… Rosmarin…
 (soft, slowed, dreamy)
 Heiß. Süß. Nass. Kuss.
@@ -1053,23 +1053,21 @@ warm oil, slow circles, nobody's in a rush,
 "…anywhere you want."
 
 [Chorus]
-(soft and lush — the drop is a sigh, not a bang)
-Steep me, steep me in my TEA-TEA-TEA,
-chamomile flowers all over me-me-me,
-lavender hands, rosemary breeze-breeze-breeze,
-melt me like honey down to my knees-knees-knees,
-(spell it!) T-E-A, (again!) T-E-A,
-I'm in paradise… in a cup of TEA-TEA-TEA.
+(slow and sultry — the chorus is a sigh, not a drop)
+It's just tea… it's just tea,
+that's what I'll say when they ask about me,
+lavender, rosemary, hands I'll never see,
+it's just tea… baby, it's just tea.
 
 [Post-Chorus]
-(an angel choir, floating)
-Heiß, süß, nass… Kuss (Engel, Engel),
-heiß, süß, nass… Kuss (Engel, Engel),
-let me float… let me steep…
+(low, whispered, background voices)
+Heiß… süß… nass… Kuss,
+heiß… süß… nass… Kuss,
+slow hands, slow heat… I don't want to leave…
 Engelskuss.
 
 [Verse 2]
-Bubbles on my skin like a thousand little kisses,
+Hot water rising, his thumbs on my wrists,
 Kirsch on my lips — the only color in the mist,
 he smells like fresh bread… on a Sunday? Who is he?
 "Na, Süße?" — sweet is the honey, baby… I'm the heat.
@@ -1083,12 +1081,10 @@ my body's a cloud and your hands are the rain,
 hold me in the steam… and do it again.
 
 [Chorus]
-Steep me, steep me in my TEA-TEA-TEA,
-chamomile flowers all over me-me-me,
-lavender hands, rosemary breeze-breeze-breeze,
-melt me like honey down to my knees-knees-knees,
-(spell it!) T-E-A, (again!) T-E-A,
-I'm in paradise… in a cup of TEA-TEA-TEA.
+It's just tea… it's just tea,
+that's what I'll say when they ask about me,
+lavender, rosemary, hands I'll never see,
+it's just tea… baby, it's just tea.
 
 [Bridge: the angel part]
 (everything floats: harp, choir, water)
@@ -1105,13 +1101,11 @@ I just need to feel…
 
 [Final Chorus]
 (everything blooms back, choir on top)
-Steep me, steep me in my TEA-TEA-TEA,
-chamomile flowers all over me-me-me,
-lavender hands, rosemary breeze-breeze-breeze,
-melt me like honey down to my knees-knees-knees,
-okay, okay, I'll spill the tea:
+It's just tea… it's just tea,
+that's what I'll say when they ask about me,
+okay, okay… I'll spill the tea:
 when the steam was gone, he whispered "come with me."
-T-E-A.
+It's just tea.
 
 [Outro]
 (the cup goes quiet. a white robe. chamomile to drink.)
@@ -1150,20 +1144,18 @@ aceite tibio, círculos lentos, nadie tiene prisa,
 "…donde tú quieras."
 
 [Coro]
-Remójame, remójame en mi TÉ-TÉ-TÉ,
-flores de manzanilla por todo mi cuerpo,
-manos de lavanda, brisa de romero,
-derríteme como miel hasta las rodillas,
-(¡deletréalo!) T-E-A, (¡otra vez!) T-E-A,
-estoy en el paraíso… en una taza de TÉ.
+Solo es té… solo es té,
+eso voy a decir cuando pregunten por mí,
+lavanda, romero, manos que nunca voy a ver,
+solo es té… baby, solo es té.
 
 [Post-Coro]
-Caliente, dulce, mojado… beso (ángel, ángel) x2,
-déjame flotar… déjame reposar…
+Caliente… dulce… mojado… beso (x2),
+manos lentas, calor lento… no me quiero ir…
 beso de ángel.
 
 [Verso 2]
-Burbujas en mi piel como mil besitos,
+Sube el agua caliente, sus pulgares en mis muñecas,
 cereza en mis labios: el único color entre la niebla,
 él huele a pan recién hecho… ¿en domingo? ¿Quién es?
 "¿Qué tal, dulzura?" — dulce es la miel, baby… yo soy el calor.
@@ -1188,7 +1180,7 @@ solo necesito sentir…
 
 [Coro Final]
 (igual) … está bien, está bien, voy a soltar el chisme:
-cuando se fue el vapor, me susurró "ven conmigo". T-E-A.
+cuando se fue el vapor, me susurró "ven conmigo". Solo es té.
 
 [Outro]
 (la taza en silencio; una bata blanca; manzanilla para tomar)
@@ -1207,18 +1199,18 @@ Giro sobre mi stiletto… jaque mate.
 
 **Pronunciación:** Heiß → jais · Süß → süs · Nass → nas · Kuss → kus · Engelskuss → EN-guels-kus · Kamille → ka-MI-le · Lavendel → la-VEN-del · Rosmarin → ROS-ma-rin · Kirsch → kirsh · Na, Süße? → na, SÜ-se · Tschüss → chüs
 
-**Juegos de palabras:** *"steep me"* = déjame reposar como un té (y suena a *deep*) · *"spill the tea"* = contar el chisme · *"still wet"* = el agua en la amatista… o ella · *"anywhere you want"* = el masaje… o no.
+**Juegos de palabras:** *"it's just tea"* = la mentira coqueta (no fue solo un té) · *"spill the tea"* = contar el chisme · *"still wet"* = el agua en la amatista… o ella · *"anywhere you want"* = el masaje… o no.
 
 #### Qué cambió de v14 a v15
 - **Adiós al "click, click"** (sonaba genérico) y al sonido robótico/hyperpop: ahora todo es **suave, flotando, de spa**.
 - **Nueva escena:** la **taza gigante** de manzanilla, los pepinos, el masaje a cuatro manos con lavanda y romero.
-- **Coro nuevo:** *"Steep me, steep me in my TEA-TEA-TEA… I'm in paradise… in a cup of TEA."*
+- **Coro (decisión de Gabriel, opción C):** *"It's just tea… it's just tea, / that's what I'll say when they ask about me…"* La mentira coqueta: pasó de todo, pero ella dice que *solo fue un té*. Se quitaron las repeticiones infantiles (*TEA-TEA-TEA, me-me-me*), el *(spell it!)*, las burbujas y el *Engel, Engel*: ahora es **R&B de adulto**.
 - **Se queda:** Heiß. Süß. Nass. Kuss., Engelskuss, la cereza (labial), la amatista, *Na, Süße?*, el panadero, la propina del río, *viens avec moi*, el giro del stiletto y *checkmate*, y *Tschüss*.
 
-#### Producción: paraíso suave
-- **R&B de spa:** ~88 BPM, groove lento y sensual, Rhodes tibio, bajo profundo y redondo.
+#### Producción: slow jam adulto
+- **R&B adulto de noche:** ~82 BPM, groove lento y sensual, Rhodes tibio, bajo profundo, voz de mujer **grave, ronca y segura** (nada aguda ni tierna).
 - **El agua es la percusión:** gotas, burbujas, el agua moviéndose en la taza, el vapor suave. **Nada de golpes duros.**
-- **Ángel:** arpa, coro aéreo, falsete respirado, susurros muy cerca del micrófono (ASMR).
+- **Lo angelical** está en la letra y en la imagen, no en una voz aguda: susurros cerca del micrófono y armonías graves de fondo.
 - **El coro no explota: suspira.** Se abre como una flor, con brillo suave.
 
 #### Video (sin caras · solo adultos · nada explícito)

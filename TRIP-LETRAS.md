@@ -254,7 +254,7 @@ TRIP · Track 03 · BER
 
 [Intro]
 (water drops into a giant porcelain cup. soft steam. a harp.)
-(airy, angelic, almost whispered)
+(low, husky, almost whispered)
 Kamille… Lavendel… Rosmarin…
 (soft, slowed, dreamy)
 Heiß. Süß. Nass. Kuss.
@@ -276,23 +276,21 @@ warm oil, slow circles, nobody's in a rush,
 "…anywhere you want."
 
 [Chorus]
-(soft and lush — the drop is a sigh, not a bang)
-Steep me, steep me in my TEA-TEA-TEA,
-chamomile flowers all over me-me-me,
-lavender hands, rosemary breeze-breeze-breeze,
-melt me like honey down to my knees-knees-knees,
-(spell it!) T-E-A, (again!) T-E-A,
-I'm in paradise… in a cup of TEA-TEA-TEA.
+(slow and sultry — the chorus is a sigh, not a drop)
+It's just tea… it's just tea,
+that's what I'll say when they ask about me,
+lavender, rosemary, hands I'll never see,
+it's just tea… baby, it's just tea.
 
 [Post-Chorus]
-(an angel choir, floating)
-Heiß, süß, nass… Kuss (Engel, Engel),
-heiß, süß, nass… Kuss (Engel, Engel),
-let me float… let me steep…
+(low, whispered, background voices)
+Heiß… süß… nass… Kuss,
+heiß… süß… nass… Kuss,
+slow hands, slow heat… I don't want to leave…
 Engelskuss.
 
 [Verse 2]
-Bubbles on my skin like a thousand little kisses,
+Hot water rising, his thumbs on my wrists,
 Kirsch on my lips — the only color in the mist,
 he smells like fresh bread… on a Sunday? Who is he?
 "Na, Süße?" — sweet is the honey, baby… I'm the heat.
@@ -306,12 +304,10 @@ my body's a cloud and your hands are the rain,
 hold me in the steam… and do it again.
 
 [Chorus]
-Steep me, steep me in my TEA-TEA-TEA,
-chamomile flowers all over me-me-me,
-lavender hands, rosemary breeze-breeze-breeze,
-melt me like honey down to my knees-knees-knees,
-(spell it!) T-E-A, (again!) T-E-A,
-I'm in paradise… in a cup of TEA-TEA-TEA.
+It's just tea… it's just tea,
+that's what I'll say when they ask about me,
+lavender, rosemary, hands I'll never see,
+it's just tea… baby, it's just tea.
 
 [Bridge: the angel part]
 (everything floats: harp, choir, water)
@@ -328,13 +324,11 @@ I just need to feel…
 
 [Final Chorus]
 (everything blooms back, choir on top)
-Steep me, steep me in my TEA-TEA-TEA,
-chamomile flowers all over me-me-me,
-lavender hands, rosemary breeze-breeze-breeze,
-melt me like honey down to my knees-knees-knees,
-okay, okay, I'll spill the tea:
+It's just tea… it's just tea,
+that's what I'll say when they ask about me,
+okay, okay… I'll spill the tea:
 when the steam was gone, he whispered "come with me."
-T-E-A.
+It's just tea.
 
 [Outro]
 (the cup goes quiet. a white robe. chamomile to drink.)
