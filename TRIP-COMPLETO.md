@@ -1335,6 +1335,9 @@ En el outro ella deja su **propina** debajo del platito: *"a wrinkled bill that 
 | **Verde tallo** (`#7C9A5B`) | solo detalles: tallos y hojas |
 | **Madera clara** (`#E3D3BC`) | mesas y piso del café |
 | **Lavanda** (`#8E7CC3`) | acento: la tetera de lavanda del verso 2, flores en la mesa |
+| **Cereza negra** (`#4A0E1F`) | **el labial**: en el borde de la taza, en su cuello y en la propina. El único color oscuro: el lado hot |
+| **Amatista humo** (`#B9A3C9`) | la tetera de vidrio, los brillos de los coros |
+| **Porcelana craquelada** (`#E6D9C3`) | las tazas antiguas del café |
 
 - **Video:** taza de **vidrio** con flores de manzanilla flotando (vista desde arriba), gotas de miel en cámara lenta, flores secas como confeti. El mesero de camisa **blanca** y mandil **crema**.
 - **Juego de palabras que se queda:** en inglés **"check"** es **la cuenta** (y también "jaque"). Él trae la cuenta → *"check. Your move."* Al final → *"checkmate."* Ya no hay piso de ajedrez: el chiste vive solo en la letra.

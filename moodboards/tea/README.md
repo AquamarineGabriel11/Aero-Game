@@ -13,10 +13,14 @@
 - **Mimosa con luz (07):** amarillo borroso y luminoso. Así se ven los coros angelicales: luz, flor y desenfoque.
 - **Cortinas blancas con sol (08):** el *"sunlight through the curtain lace"* del puente. Domingo en la mañana en Berlín.
 - **Lavanda (09, 10, 11):** el ramo sobre lino, las espigas con sombra dura y el campo desenfocado. Es el *"Lavendel for sleep"* y la tetera de vidrio del verso 2.
+- **Lavanda seca en plato craquelado (13):** porcelana vieja, beige con grietas finas: así se ven **las tazas del café** (antiguas, de abuela alemana).
+- **Lavanda con sombra en pared dorada (14):** luz de tarde, sombras largas. Fondo perfecto para el **lyric video** y los posts.
+- **Cerezas negras (15):** el **acento hot** de TEA: el color del **labial** en el borde de la taza y en su cuello de camisa. Brillantes y mojadas.
+- **Cuarzo amatista (16):** lavanda + humo + transparencia: el color de la **tetera de vidrio** con lavanda y del brillo plástico de los coros.
 - **Manzanilla en la tetera (12):** las flores flotando con vapor en el vidrio. Es el intro: *"Kamille… Lavendel…"*.
 
 ## Paleta
-**Blanco Cloud Dancer** (Pantone 11-4201 TCX, aprox. `#F0EEE9`) · **amarillo manzanilla** `#E8B923` · **dorado miel** `#C9A227`→`#D8B85A` · **blanco pétalo** `#FFFDF6` · **verde tallo** `#7C9A5B` (solo detalles) · **madera clara** `#E3D3BC` · **lavanda** `#8E7CC3` (acento, nunca de fondo) · **sepia de sombra** `#8A6A45`.
+**Blanco Cloud Dancer** (Pantone 11-4201 TCX, aprox. `#F0EEE9`) · **amarillo manzanilla** `#E8B923` · **dorado miel** `#C9A227`→`#D8B85A` · **blanco pétalo** `#FFFDF6` · **verde tallo** `#7C9A5B` (solo detalles) · **madera clara** `#E3D3BC` · **lavanda** `#8E7CC3` (acento, nunca de fondo) · **sepia de sombra** `#8A6A45` · **cereza negra** `#4A0E1F` (solo el labial: el acento hot) · **amatista humo** `#B9A3C9`.
 Regla: **nada de negro.**
 
 ## Ojo con derechos
