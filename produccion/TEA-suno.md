@@ -10,12 +10,12 @@ TEA
 
 ## Style of Music
 ```text
-dreamy sensual spa R&B, soft and lush, 88 bpm, slow sensual groove, floating airy female vocals, breathy close-mic whispers, angelic falsetto harmonies, heavenly choir pads, harp glissandos, warm Rhodes, deep round sub bass, gentle water drops and bubbles as percussion, water swirling in a porcelain cup, soft steam, distant Sunday church bell, soft shimmering synths blooming in the chorus, chorus is a sigh not a drop, ASMR intimacy, relaxing, paradise, angelic, sensual, catchy
+sultry adult contemporary R&B slow jam, 82 bpm, mature sensual female vocals in a low alto register, smoky, husky, intimate, confident, close-mic whispers, laid-back late-night groove, warm Rhodes, deep round sub bass, soft live drums with rimshots, subtle water drops and steam as texture, distant church bell, lush low background harmonies, adult and seductive, spa at night, warm, slow, grown-up
 ```
 
 ## Exclude styles
 ```text
-rock, metal, electric guitar, screaming vocals, rap, country, dark, aggressive, hyperpop, harsh, distorted, EDM drop
+childlike, cute, kawaii, nursery rhyme, children's music, Disney, musical theatre, bubblegum pop, high-pitched vocals, chipmunk, cartoon, sparkly chimes, hyperpop, EDM drop, rock, metal, rap, screaming
 ```
 
 ## Lyrics
@@ -120,6 +120,7 @@ Tschüss.
 ```
 
 ## Consejos
+- **Si suena infantil:** el problema son palabras como *airy, angelic, harp, bubbles, dreamy* (Suno las vuelve voz aguda de caricatura). Este Style ya pide voz **adulta, grave y sensual** y prohíbe lo infantil en *Exclude*.
 - Genera **varias versiones** y quédate con la mejor (con audífonos: es una canción para sentirla).
 - Si Suno pronuncia mal el alemán, escríbelo como se oye: `Heiß. Süß. Nass. Kuss.` → `Hice. Süs. Nass. Kuss.` · `Engelskuss` → `Engels-kuss` · `Rosmarin` → `Ros-ma-rin` · `Tschüss` → `Chüs`.
 - Si suena muy movida, baja a `80 bpm` en el estilo.
