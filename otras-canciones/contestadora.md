@@ -1,5 +1,7 @@
 # (Sin título) — la canción de la contestadora · letra de Gabriel
 
+**No va en TRIP** (decisión de Gabriel: suena demasiado a Seen). Es una canción suelta.
+
 Guardada tal cual. Títulos propuestos: *Mensaje Nuevo* · *Memoria Llena* · *Contestadora* · *Play*.
 
 ```text
