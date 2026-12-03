@@ -1126,7 +1126,7 @@ Tschüss.
 
 ```text
 [Intro]
-(gotas de agua cayendo en una taza gigante de porcelana; vapor suave; un arpa)
+(gotas de agua cayendo en una taza gigante de porcelana; vapor suave; un piano Rhodes tibio)
 Manzanilla… Lavanda… Romero…
 Caliente. Dulce. Mojado. Beso.
 
