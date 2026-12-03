@@ -1,4 +1,4 @@
-# TEA — para crearla en Suno (Custom mode)
+# TEA (v12: manzanilla, lavanda y Alemania) — para crearla en Suno (Custom mode)
 
 Uso personal (plan gratis = no comercial). Las indicaciones van entre **[corchetes]** para que Suno no las cante.
 **Tacones (idea de Gabriel):** el sonido de **stilettos** marca el ritmo: entran al café, cruzan las piernas, giran sobre el piso de madera en *"checkmate"* y se van al final.
@@ -11,30 +11,31 @@ TEA
 
 ## Style of Music
 ```text
-seductive strange pop-R&B with hyperpop choruses, 95 bpm, late-90s R&B verses with smooth swing groove, plastic bubbly hyperpop chorus, latex squeak synths, rubbery bass, metallic percussion, porcelain cup and spoon foley as drums, stiletto heel clicks on wooden floor as percussion, steam hiss, sugar crackle ASMR, pitched robotic vocal chops, sudden silences, call and response hook, confident playful breathy female vocals, sung not shouted, flirty, weird, catchy
+seductive angelic pop-R&B with soft glossy hyperpop choruses, 95 bpm, late-90s R&B verses with smooth swing groove, breathy airy female vocals, sung not shouted, angelic falsetto harmonies, soft heavenly choir pads, harp glissandos, distant Sunday church bells, glass teapot and porcelain spoon foley as drums, stiletto heel clicks on wooden floor, rock sugar crackle ASMR, steam hiss, rubbery bass, bubbly plastic synths in the chorus, pitched vocal chops, sudden silences, call and response hook, warm golden morning, sensual, dreamy, flirty, catchy
 ```
 
 ## Exclude styles
 ```text
-rock, metal, electric guitar, screaming vocals, rap, country
+rock, metal, electric guitar, screaming vocals, rap, country, dark, aggressive
 ```
 
 ## Lyrics
 ```text
 [Intro]
-[stiletto heels clicking across a wooden café floor, on the beat]
-[a porcelain cup squeaks like rubber. steam hisses, pitched up]
+[stiletto heels on a wooden floor, glass teapot, soft steam]
+[airy, angelic, almost whispered]
+Kamille… Lavendel…
 [pitched, robotic]
 Hot. Wet. Sweet. Steep.
 Hot. Wet. Sweet. Steep.
 
 [Chorus]
-[a cup slammed on a saucer, on the beat]
+[Kluntje cracks in the cup, on the beat]
 I love making this TEA-TEA-TEA,
-sugar cracking, only just for me-me-me,
-whipped cream clouds — squeeze-squeeze-squeeze,
-cinnamon breeze down to my knees-knees-knees,
-espresso shot, secret receipt — for me-me-me,
+Kluntje cracking, only just for me-me-me,
+cream like a Wolke — don't stir it, please-please-please,
+chamomile, lavender, down to my knees-knees-knees,
+three cups or nothing, that's the law for me-me-me,
 (spell it!) T-E-A, (again!) T-E-A,
 I love making this TEA-TEA-TEA.
 
@@ -42,6 +43,8 @@ I love making this TEA-TEA-TEA.
 [heel clicks keep the rhythm]
 Cloud-white dress, golden skin, nothing underneath,
 porcelain legs on a honey floor, chamomile between my teeth,
+Sunday in Berlin, everything's closed but this café,
+church bells are ringing — I didn't come here to pray,
 I cross 'em, uncross 'em — he spills the milk, he blames the cup,
 "How do you take it?" — "Hot. Wet. Filled right up."
 "You're not gonna stir it?" — "No. You stir me."
@@ -55,29 +58,31 @@ hot, hot, hot — put your mouth on it.
 
 [Chorus]
 I love making this TEA-TEA-TEA,
-sugar cracking, only just for me-me-me,
-whipped cream clouds — squeeze-squeeze-squeeze,
-cinnamon breeze down to my knees-knees-knees,
-espresso shot, secret receipt — for me-me-me,
+Kluntje cracking, only just for me-me-me,
+cream like a Wolke — don't stir it, please-please-please,
+chamomile, lavender, down to my knees-knees-knees,
+three cups or nothing, that's the law for me-me-me,
 (spell it!) T-E-A, (again!) T-E-A,
 I love making this TEA-TEA-TEA.
 
 [Post-Chorus]
-[chopped, squeaky, plastic — the part that won't leave your head]
+[glossy, bubbly, plastic]
 In, out, in, out (tea, tea, tea),
 dip it, dip it, drip it all on me, me, me,
 in, out, let it steep (tea, tea, tea),
 three minutes in, and he's all me.
+[a soft choir, far away]
+Engel… Engel…
 
 [Verse 2]
 He never asks me what I want, he pours me what I need,
-holds the pot up high so I can watch it stream,
+lavender in a glass pot, blooming slow like a dream,
 a warm Brötchen in his palm — "squeeze it, it's on me" —
 lipstick on the rim, lipstick on his collar, let the whole café see.
 "Milk first or after?" — "After. Always after. Then again."
+"Na, Süße?" — sweet is the sugar, baby… I'm the heat,
 Thursday I brought my friends — "Who's the chef? Who made this?"
 I just lick the spoon… and I let them guess.
-[the camera holds on his cup, the hot water turning amber]
 He walked in clear like water —
 now he's my color, my flavor, my name.
 
@@ -89,10 +94,10 @@ don't pull it out too soon… let it steep in me.
 
 [Chorus]
 I love making this TEA-TEA-TEA,
-sugar cracking, only just for me-me-me,
-whipped cream clouds — squeeze-squeeze-squeeze,
-cinnamon breeze down to my knees-knees-knees,
-espresso shot, secret receipt — for me-me-me,
+Kluntje cracking, only just for me-me-me,
+cream like a Wolke — don't stir it, please-please-please,
+chamomile, lavender, down to my knees-knees-knees,
+three cups or nothing, that's the law for me-me-me,
 (spell it!) T-E-A, (again!) T-E-A,
 I love making this TEA-TEA-TEA.
 
@@ -101,17 +106,25 @@ In, out, in, out (tea, tea, tea),
 dip it, dip it, drip it all on me, me, me,
 in, out, let it steep (tea, tea, tea),
 three minutes in, and he's all me.
+[a soft choir, closer]
+Engel… Engel…
 
-[Bridge]
-[everything goes plastic: the spoon on the cup sped up into a machine]
+[Bridge: the angel part]
+[harp, airy angelic choir, soft]
+Sunlight through the curtain lace,
+gold on my shoulders, gold on your face,
+an angel in white… with a devil's taste,
+Kamille for the nerves, Lavendel for sleep,
+but nobody's sleeping… and nobody's sweet.
+[the spoon on the cup sped up into a machine]
 "You know what the spoon means?" — "Tell me. I'm all ears."
 "If you leave it in, you're done." — "Then, chef… leave it right here."
-Sugar cube on my tongue — watch it melt, watch it go,
+Kluntje on my tongue — hear it crack, watch it go,
 I suck the honey off the spoon — he drops the tray, porcelain everywhere.
-Sugar on my lips — lick it off, every grain.
+Sugar on my lips — suck it off, every grain.
 [pitched up, almost a machine]
 Hot. Wet. Sweet. Steep.
-Crack me like a sugar cube.
+Crack me like a Kluntje.
 Hot. Wet. Sweet. Steep.
 Pour. Pour. Pour.
 I never, never leave it in…
@@ -119,12 +132,12 @@ I never, never leave it in…
 …unless you ask me nice.
 
 [Final Chorus]
-[everything slams back in]
+[everything slams back in, choir on top]
 I love making this TEA-TEA-TEA,
-sugar cracking, only just for me-me-me,
-whipped cream clouds — squeeze-squeeze-squeeze,
-cinnamon breeze down to my knees-knees-knees,
-espresso shot, secret receipt — for me-me-me,
+Kluntje cracking, only just for me-me-me,
+cream like a Wolke — don't stir it, please-please-please,
+chamomile, lavender, down to my knees-knees-knees,
+three cups or nothing, that's the law for me-me-me,
 (spell it!) T-E-A, (again!) T-E-A,
 okay, okay, I'll spill the tea:
 the last receipt just says "come with me."
@@ -140,7 +153,6 @@ don't blow on it — come to me.
 [his voice, soft, almost whispered]
 "Flip it over…"
 "…viens avec moi."
-[you smile, slide your sunglasses back on]
 sip…
 I leave my propina under the saucer —
 a wrinkled bill that still smells like the river,
@@ -151,13 +163,15 @@ checkmate.
 [spoken, bored, stilettos clicking away]
 Like… I hate the tea —
 the pressure on my chest…
-bye.
+Tschüss.
+[heels fade out, one church bell]
 
-[stiletto heels fade out]
 [End]
 ```
 
 ## Consejos
 - Genera varias versiones y quédate con la mejor.
 - Si Suno aun así la bloquea, dime qué línea marca y la ajusto.
+- Si Suno pronuncia mal el alemán, escríbelo como se oye: `Kluntje` → `Klunt-ye`, `Wolke` → `Vol-ke`, `Tschüss` → `Chüs`.
+- Si el coro angelical no aparece, agrega `[angelic choir]` antes de *Engel… Engel…*.
 - Si no respeta los silencios, cambia `[silence]` por `[Break]`.
