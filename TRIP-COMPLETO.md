@@ -1040,8 +1040,8 @@ espresso shot, secret receipt — for me-me-me,
 I love making this TEA-TEA-TEA.
 
 [Verse 1]
-Black dress, white pearls, nothing underneath,
-porcelain legs on the checkered floor, pearls between my teeth,
+Cloud-white dress, golden skin, nothing underneath,
+porcelain legs on a honey floor, chamomile between my teeth,
 I cross 'em, uncross 'em — he spills the milk, he blames the cup,
 "How do you take it?" — "Hot. Wet. Filled right up."
 "You're not gonna stir it?" — "No. You stir me."
@@ -1169,8 +1169,8 @@ un shot de espresso, un recibo secreto, para mí-mí-mí,
 me encanta preparar este TÉ-TÉ-TÉ.
 
 [Verso 1]
-Vestido negro, perlas blancas, nada debajo,
-piernas de porcelana en el piso de ajedrez, perlas entre los dientes,
+Vestido blanco nube, piel dorada, nada debajo,
+piernas de porcelana en un piso color miel, manzanilla entre los dientes,
 las cruzo, las descruzo; a él se le cae la leche y le echa la culpa a la taza,
 "¿Cómo lo tomas?" — "Caliente. Mojado. Bien lleno."
 "¿No lo vas a revolver?" — "No. Revuélveme tú a mí."
@@ -1271,7 +1271,7 @@ no le soples: ven a mí.
 - **La revelación es en Chef's Kiss:** llegas a la dirección a las 5 a.m., abres la puerta de la cocina… y quien está amasando es **el mesero**. Él era el chef.
 
 #### Los stilettos (idea de Gabriel)
-El clic de los **tacones stiletto** sobre el piso de ajedrez es parte de la percusión: entran al café en el intro, marcan el ritmo del Verse 1, **giran sobre el tacón** justo antes de *"checkmate"* y se alejan en el outro.
+El clic de los **tacones stiletto** sobre el piso de madera clara es parte de la percusión: entran al café en el intro, marcan el ritmo del Verse 1, **giran sobre el tacón** justo antes de *"checkmate"* y se alejan en el outro.
 
 #### Groove de los versos (R&B)
 **Pop-R&B coqueto y adictivo**, inspiración de vibra en el R&B de finales de los 90 que regresó en 2024 (sin copiar ninguna canción): groove a medio tempo (~90–95 BPM), bajo redondo, batería con swing suave, armonías de voz en capas, **llamada y respuesta** en el gancho ("TEA-TEA-TEA" / "me-me-me" / "breeze-breeze-breeze"), actitud traviesa y segura. Detalles cálidos: tazas y cucharita como percusión, un piano eléctrico suave.
@@ -1281,16 +1281,25 @@ En el outro ella deja su **propina** debajo del platito: *"a wrinkled bill that 
 - La palabra **"propina"** va en español a propósito dentro de una canción en inglés: es el guiño a la canción anterior.
 
 #### Dirección visual
-- **Apertura:** amanecer, afuera del café-panadería. Tú (sin mostrar cara), de **negro y blanco**, mirando la vitrina del pan. Luego entras.
-- **Look de todo el video:** blanco y negro elegante + el color cálido del pan y el té, y destellos plásticos y brillantes en los coros (la parte rara).
+- **Apertura:** amanecer, afuera del café-panadería. Tú (sin mostrar cara), de **blanco Cloud Dancer**, mirando la vitrina del pan. Luego entras.
+- **Look de todo el video:** blanco nube + amarillo manzanilla + dorado miel, con luz de mañana; destellos plásticos y brillantes en los coros (la parte rara). **Nada de negro.**
 - **El mesero/chef:** camisa blanca arremangada, impecable; misterioso.
 - **El gato gris** aparece en el café (el mismo de Chef's Kiss).
 - **Final:** la taza-sticker guiña → vapor → cocina de Chef's Kiss.
 
-#### Ajedrez (idea de Gabriel)
-- Tu look **negro y blanco** combina con el **piso de ajedrez** del café: eres **la reina** del tablero.
-- Doble sentido: en inglés **"check"** es **la cuenta** y también **"jaque"**. Él trae la cuenta → "check. Your move." Al final → **"checkmate."**
-- Video: piso de cuadros blanco y negro; el mesero de camisa blanca y mandil negro; **terrones de azúcar y tazas movidos como piezas de ajedrez** sobre la mesa; tu labial en la taza es "tu jugada".
+#### Color de TEA: manzanilla (decisión de Gabriel)
+**Se quitaron el blanco y negro, las perlas y el piso de ajedrez.** TEA ahora es del color del **té de manzanilla**: moodboard en `moodboards/tea/`.
+| Color | Dónde |
+|---|---|
+| **Blanco Cloud Dancer** (Pantone 11-4201 TCX, aprox. `#F0EEE9`) | el color base: tu vestido, las tazas, las paredes del café |
+| **Amarillo manzanilla** (`#E8B923`) | el centro de las flores; los destellos de los coros |
+| **Dorado miel / té** (`#C9A227` → `#D8B85A`) | el té en la taza de vidrio, la luz de la mañana, el piso |
+| **Blanco pétalo** (`#FFFDF6`) | pétalos, vapor, crema batida |
+| **Verde tallo** (`#7C9A5B`) | solo detalles: tallos y hojas |
+| **Madera clara** (`#E3D3BC`) | mesas y piso del café |
+
+- **Video:** taza de **vidrio** con flores de manzanilla flotando (vista desde arriba), gotas de miel en cámara lenta, flores secas como confeti. El mesero de camisa **blanca** y mandil **crema**.
+- **Juego de palabras que se queda:** en inglés **"check"** es **la cuenta** (y también "jaque"). Él trae la cuenta → *"check. Your move."* Al final → *"checkmate."* Ya no hay piso de ajedrez: el chiste vive solo en la letra.
 
 #### Detalles de la letra
 - **"Then, chef…"**: ella le dice "chef" al mesero en el Bridge. Sospecha quién es él, pero nadie lo confirma hasta Chef's Kiss.
@@ -2735,7 +2744,7 @@ Brújula general: el álbum **Addison** de Addison Rae. Pop etéreo y brillante,
 |---|---|---|---|
 | 01 | Seen | HND · LHR | gris azulado |
 | 02 | CeRVeDRiLo | GIG · MAO · SJU | verde lima, morado neón y amarillo Brasil |
-| 03 | TEA | BER | negro y blanco (ajedrez) |
+| 03 | TEA | BER | blanco Cloud Dancer + amarillo manzanilla |
 | 04 | Chef's Kiss | CDG · ZRH | caramelo y crema |
 | 05 | Nobody's Catching Me | JFK | rojo farol y naranja rana |
 | 06 | Syzygy | CHC | azul noche y dorado Saturno |

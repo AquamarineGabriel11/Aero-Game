@@ -1,7 +1,7 @@
 # TEA — para crearla en Suno (Custom mode)
 
 Uso personal (plan gratis = no comercial). Las indicaciones van entre **[corchetes]** para que Suno no las cante.
-**Tacones (idea de Gabriel):** el sonido de **stilettos** marca el ritmo: entran al café, cruzan las piernas, giran sobre el piso de ajedrez en *"checkmate"* y se van al final.
+**Tacones (idea de Gabriel):** el sonido de **stilettos** marca el ritmo: entran al café, cruzan las piernas, giran sobre el piso de madera en *"checkmate"* y se van al final.
 **Versión para Suno:** igual a la letra final, con solo 2 palabras suavizadas para que la moderación de Suno no la bloquee (*ass → lips*, *tits → chest*). La letra Explicit original sigue en `tea-lyrics.md`.
 
 ## Title
@@ -11,7 +11,7 @@ TEA
 
 ## Style of Music
 ```text
-seductive strange pop-R&B with hyperpop choruses, 95 bpm, late-90s R&B verses with smooth swing groove, plastic bubbly hyperpop chorus, latex squeak synths, rubbery bass, metallic percussion, porcelain cup and spoon foley as drums, stiletto heel clicks on tile as percussion, steam hiss, sugar crackle ASMR, pitched robotic vocal chops, sudden silences, call and response hook, confident playful breathy female vocals, sung not shouted, flirty, weird, catchy
+seductive strange pop-R&B with hyperpop choruses, 95 bpm, late-90s R&B verses with smooth swing groove, plastic bubbly hyperpop chorus, latex squeak synths, rubbery bass, metallic percussion, porcelain cup and spoon foley as drums, stiletto heel clicks on wooden floor as percussion, steam hiss, sugar crackle ASMR, pitched robotic vocal chops, sudden silences, call and response hook, confident playful breathy female vocals, sung not shouted, flirty, weird, catchy
 ```
 
 ## Exclude styles
@@ -22,7 +22,7 @@ rock, metal, electric guitar, screaming vocals, rap, country
 ## Lyrics
 ```text
 [Intro]
-[stiletto heels clicking across a checkered tile floor, on the beat]
+[stiletto heels clicking across a wooden café floor, on the beat]
 [a porcelain cup squeaks like rubber. steam hisses, pitched up]
 [pitched, robotic]
 Hot. Wet. Sweet. Steep.
@@ -40,8 +40,8 @@ I love making this TEA-TEA-TEA.
 
 [Verse 1]
 [heel clicks keep the rhythm]
-Black dress, white pearls, nothing underneath,
-porcelain legs on the checkered floor, pearls between my teeth,
+Cloud-white dress, golden skin, nothing underneath,
+porcelain legs on a honey floor, chamomile between my teeth,
 I cross 'em, uncross 'em — he spills the milk, he blames the cup,
 "How do you take it?" — "Hot. Wet. Filled right up."
 "You're not gonna stir it?" — "No. You stir me."
@@ -146,7 +146,7 @@ I leave my propina under the saucer —
 a wrinkled bill that still smells like the river,
 my lipstick on it…
 [the cup squeaks one last time]
-[a stiletto heel turns on the tile]
+[a stiletto heel turns on the floor]
 checkmate.
 [spoken, bored, stilettos clicking away]
 Like… I hate the tea —

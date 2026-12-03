@@ -14,7 +14,7 @@
 |---|---|---|---|
 | 01 | Seen | HND · LHR | gris azulado |
 | 02 | CeRVeDRiLo | GIG · MAO · SJU | verde lima, morado neón y amarillo Brasil |
-| 03 | TEA | BER | negro y blanco (ajedrez) |
+| 03 | TEA | BER | blanco Cloud Dancer + amarillo manzanilla |
 | 04 | Chef's Kiss | CDG · ZRH | caramelo y crema |
 | 05 | Nobody's Catching Me | JFK | rojo farol y naranja rana |
 | 06 | Syzygy | CHC | azul noche y dorado Saturno |

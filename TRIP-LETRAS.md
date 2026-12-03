@@ -269,8 +269,8 @@ espresso shot, secret receipt — for me-me-me,
 I love making this TEA-TEA-TEA.
 
 [Verse 1]
-Black dress, white pearls, nothing underneath,
-porcelain legs on the checkered floor, pearls between my teeth,
+Cloud-white dress, golden skin, nothing underneath,
+porcelain legs on a honey floor, chamomile between my teeth,
 I cross 'em, uncross 'em — he spills the milk, he blames the cup,
 "How do you take it?" — "Hot. Wet. Filled right up."
 "You're not gonna stir it?" — "No. You stir me."
