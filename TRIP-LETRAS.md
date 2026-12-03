@@ -253,106 +253,100 @@ TEA (Explicit)
 TRIP · Track 03 · BER
 
 [Intro]
-(stiletto heels on wet tile… then kicked off. a wooden door closes. hot stones hiss.)
+(water drops into a giant porcelain cup. soft steam. a harp.)
 (airy, angelic, almost whispered)
-Kamille… Lavendel… Kirsch…
-(pitched, robotic)
+Kamille… Lavendel… Rosmarin…
+(soft, slowed, dreamy)
 Heiß. Süß. Nass. Kuss.
 
 [Verse 1]
-(heel clicks keep the rhythm, then only the stones)
-Sunday in Berlin, church bells, the whole city sleeps,
-I leave my stilettos at the door — click, click — and the heat runs deep,
-cloud-white towel, golden skin, nothing underneath,
-everybody's naked here, so nobody looks… but he.
-Sand in the hourglass, fifteen minutes on the wall,
-"First time?" — "No. First time with you, that's all."
-He pours the lavender on the stones — tsssss —
-and the whole room sighs… like a kiss.
+Sunday in Berlin, the church bells ring so slow,
+I leave my stilettos and the whole world at the door,
+I slip into a teacup the size of a dream,
+chamomile up to my lips, flowers floating over me,
+cucumbers on my eyes, I can't see a thing —
+four hands, no names… and the heat they bring.
 
 [Pre-Chorus]
-Rule number one: nobody leaves in the middle,
-rule number two: not a drop on the wood,
-rule number three: when he swings that towel…
+Lavender on my shoulders, rosemary down my back,
+warm oil, slow circles, nobody's in a rush,
+"Tell me where it hurts…" — "Everywhere… don't stop."
+"Tell me where you want it…"
 (silence)
-…I forget every rule.
+"…anywhere you want."
 
 [Chorus]
-(the towel swings, a wave of heat on the beat)
-Aufguss, Aufguss, pour it on me-me-me,
-lavender rising, chamomile in the steam-steam-steam,
-he swings that towel and the heat comes down on me-me-me,
-honey on my skin — Engelskuss — please-please-please,
+(soft and lush — the drop is a sigh, not a bang)
+Steep me, steep me in my TEA-TEA-TEA,
+chamomile flowers all over me-me-me,
+lavender hands, rosemary breeze-breeze-breeze,
+melt me like honey down to my knees-knees-knees,
 (spell it!) T-E-A, (again!) T-E-A,
-after the fire… the sweetest TEA-TEA-TEA.
+I'm in paradise… in a cup of TEA-TEA-TEA.
 
 [Post-Chorus]
-(glossy, bubbly, plastic, an angel choir on top)
+(an angel choir, floating)
 Heiß, süß, nass… Kuss (Engel, Engel),
 heiß, süß, nass… Kuss (Engel, Engel),
-three rounds of fire, and I still want more…
+let me float… let me steep…
 Engelskuss.
 
 [Verse 2]
-Round two — he brings the honey: "rub it in, it's how it's done,"
-my cherry on his neck, the hourglass melting like the sun,
+Bubbles on my skin like a thousand little kisses,
+Kirsch on my lips — the only color in the mist,
 he smells like fresh bread… on a Sunday? Who is he?
 "Na, Süße?" — sweet is the honey, baby… I'm the heat.
-He walked in cold like the ice outside —
+He walked in cold like the morning outside —
 now he's my color, my flavor, my name.
 
 [Pre-Chorus 2]
-Then the ice bucket, cold down my back,
-cold like a halo, hot like a slap,
-the whole room claps for the man with the towel —
-but I'm the one who made him sweat.
+Warmer, warmer, pour a little more,
+one more drop of lavender, I'm melting through the floor,
+my body's a cloud and your hands are the rain,
+hold me in the steam… and do it again.
 
 [Chorus]
-Aufguss, Aufguss, pour it on me-me-me,
-lavender rising, chamomile in the steam-steam-steam,
-he swings that towel and the heat comes down on me-me-me,
-honey on my skin — Engelskuss — please-please-please,
+Steep me, steep me in my TEA-TEA-TEA,
+chamomile flowers all over me-me-me,
+lavender hands, rosemary breeze-breeze-breeze,
+melt me like honey down to my knees-knees-knees,
 (spell it!) T-E-A, (again!) T-E-A,
-after the fire… the sweetest TEA-TEA-TEA.
+I'm in paradise… in a cup of TEA-TEA-TEA.
 
 [Bridge: the angel part]
-(harp, airy angelic choir, white steam, light through frosted glass)
-Steam like a cloud, I'm an angel in white,
-a halo of lavender, a devil's appetite,
+(everything floats: harp, choir, water)
+Steam like heaven, I'm an angel in white,
+a chamomile halo, a devil's appetite,
 keep me like the water inside amethyst —
 a million years… and still wet.
-(the stones hiss, sped up into a machine)
-"If you leave in the middle, you lose." — "Then I'm staying… till the last drop."
-Kirsch on my tongue, honey down my spine —
-(pitched up, almost a machine)
-Heiß. Süß. Nass. Kuss.
-Pour. Pour. Pour.
-I never, never stay till the end…
+(whispered, closer)
+Don't take the cucumbers off…
+I don't need to see…
+I just need to feel…
 (silence)
-…unless you pour it nice.
+…everything.
 
 [Final Chorus]
-(everything slams back in, choir on top)
-Aufguss, Aufguss, pour it on me-me-me,
-lavender rising, chamomile in the steam-steam-steam,
-he swings that towel and the heat comes down on me-me-me,
-honey on my skin — Engelskuss — please-please-please,
+(everything blooms back, choir on top)
+Steep me, steep me in my TEA-TEA-TEA,
+chamomile flowers all over me-me-me,
+lavender hands, rosemary breeze-breeze-breeze,
+melt me like honey down to my knees-knees-knees,
 okay, okay, I'll spill the tea:
-in the quiet room he whispers "come with me."
+when the steam was gone, he whispered "come with me."
 T-E-A.
 
 [Outro]
-(the quiet room: a cup of chamomile, white robes, birds outside)
+(the cup goes quiet. a white robe. chamomile to drink.)
 (his voice, soft, almost whispered)
 "Five a.m.…" "…viens avec moi."
 I leave my propina under the teacup —
 a wrinkled bill that still smells like the river, cherry on it…
-(heels back on, one click)
 I turn on my stiletto… checkmate.
-(spoken, bored, stilettos clicking away)
+(spoken, soft, smiling)
 Like… I hate the heat — the pressure on my tits…
 Tschüss.
-(heels fade out, one last church bell)
+(one last water drop, one last church bell)
 ```
 
 ---

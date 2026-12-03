@@ -12,7 +12,7 @@ Construí TRIP, un álbum conceptual con una idea muy clara y fuerte: "Cada viaj
 Tracklist:
 01 Seen (Japón · Londres, HND·LHR). Construí Seen con un concepto muy claro: una pareja en Tokio con el Monte Fuji en la ventana; ella se va a Londres y lo deja en "visto". Fogcore: niebla, lluvia, gris. Spanglish con japonés (aitai, dōshite, mata ne). Detalles reales de la vida digital: el texto en "entregado", la racha del búho verde, ver la historia primero sin contestar.
 02 CeRVeDRiLo (Brasil x Puerto Rico). Una fiesta en un yate por el Amazonas que se vuelve antro, con una radio inventada (CERVEDRILO FM) y un cocodrilo con gafas como personaje. Reguetón combinado con dance pop, electro house y electroclash. Gancho estilo Bad Bunny: "Ella me pregunta qué es un CeRVeDRiLo".
-03 TEA (Berlín, Alemania). Un beso de ángel en una sauna alemana: el ritual del Aufguss (vapor con lavanda, miel, hielo), toallas blancas, stilettos en la puerta y té de manzanilla al final. Hot pero angelical; gancho en alemán: "Heiß. Süß. Nass. Kuss."
+03 TEA (Berlín, Alemania). El paraíso en una taza: ella flota en una taza gigante de té de manzanilla, con pepinos en los ojos, mientras unas manos la masajean con lavanda y romero. Suave, angelical y sensual; gancho en alemán: "Heiß. Süß. Nass. Kuss."
 04 Chef's Kiss (Francia y Europa). Amor contado a través del pan; banda sonora de comedia romántica de los 90.
 05 Nobody's Catching Me (Chinatown, Nueva York). Adrenalina con amigos.
 06 Syzygy (Lago Tekapo, Nueva Zelanda). Los planetas se alinean; desconectarte.
