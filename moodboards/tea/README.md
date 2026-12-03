@@ -36,3 +36,11 @@ Son fotos de otras personas: se toma la vibra, no la foto. La tarjeta de Pantone
 - **La chica en la taza (27):** **la imagen exacta de TEA**: alguien dormida dentro de una taza de té gigante con vapor. Es obra de otro artista (está firmada): sirve de referencia, no se copia.
 
 **Ojo:** 17, 18 y 21 son fotos de personas reales: solo referencia de vibra. En el video oficial se recrea con modelos adultos y sin mostrar caras.
+
+## Bali dentro de Berlín (30–33)
+- **Cuarto de masaje para dos (30):** dos camillas, luz baja dorada, espejo redondo con luz por detrás, una vela y un mural de selva con cascada. Es **de noche** y es **para dos**: el lugar del *"four hands, no names"*. La toalla tiene el logo de un spa: **no se usa**.
+- **Tina redonda de piedra con flores (31):** piedra crema, agua verde clara, flores blancas y rojas flotando, jardín tropical con sol. **Esta es la "taza gigante" de día**: solo le falta el asa.
+- **Cuenco de cobre con pétalos (32):** baño de pies con agua lechosa, pétalos rosas y una flor de cempasúchil; al lado, toallas color malva, sal de mar, limones y pétalos. El ritual de bienvenida.
+- **Tetera de vidrio con varias bolsitas (33):** muchos tés en una sola tetera, con las etiquetas colgando. Idea: **en la taza gigante cuelgan etiquetas de té diseñadas por TRIP** (una por país del álbum). Las marcas de la foto **no se usan**.
+
+**Paleta que suman:** cobre `#B0643C` · mostaza `#C9A23F` · malva `#9C6B73` · cempasúchil `#E8891C` · verde agua `#BFD3C1`. Calientes y de atardecer: TEA se mueve del blanco de la mañana al dorado de la noche.
