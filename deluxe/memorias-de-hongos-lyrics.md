@@ -60,3 +60,21 @@ soñando despierto, aprendiendo a vagar.
 Bajo el asfalto, algo vuelve a crecer,
 la ciudad respira; yo vuelvo a perderme.
 ```
+
+## La ruta exacta por la CDMX (un día perdido en la ciudad)
+| Línea | Lugar real | Por qué |
+|---|---|---|
+| *"Salí sin mapa por la avenida"* | **Avenida Álvaro Obregón**, colonia Roma | El camellón con árboles y bancas: caminar sin rumbo. |
+| *"Los hongos guardaban viejas postales"* | **Mercado de La Lagunilla** (tianguis de antigüedades, domingos) | Puestos de postales y fotos viejas. |
+| *"Cada esquina cambiaba de nombre"* | **Centro Histórico: calle Madero → Avenida Juárez** | Al cruzar el Eje Central, Madero se convierte en Juárez: la calle cambia de nombre de verdad. |
+| *"los edificios se alzaban como un mar"* | **Mirador de la Torre Latinoamericana** | Desde arriba, la ciudad parece un mar de edificios. Y la CDMX está construida **sobre un lago** (Texcoco). |
+| *"Un taxi cruzó como pez entre luces"* | **Eje Central de noche** | Los taxis **rosa con blanco** entre los anuncios de neón. |
+| *"la gente era un río rumbo al andén"* | **Metro Pino Suárez** (o Pantitlán) | Transbordos llenos: la gente fluye como corriente. |
+| *"Pensé en aquel bosque después de la lluvia"* | **Desierto de los Leones** (Cuajimalpa) | Bosque de la CDMX donde salen hongos en temporada de lluvias (junio–septiembre). |
+| *"Bajo el ruido, escuché algo antiguo"* | **Templo Mayor**, junto al Zócalo | Tenochtitlan sigue debajo de la ciudad moderna. |
+| *"Y las torres abrieron un hueco / donde el musgo me habló con su olor"* | **Parque México**, colonia Condesa | Un hueco verde y húmedo entre edificios. |
+| *"seguiré la humedad hasta el jardín"* | **Xochimilco** | Canales y chinampas; su nombre en náhuatl se refiere a un sembradío de flores. |
+| *"Bajo el asfalto, algo vuelve a crecer"* | **Toda la ciudad (el lago de Texcoco)** | Debajo del asfalto estaba el agua: la ciudad que "respira". |
+
+**Color de la canción:** verde musgo · gris asfalto · rosa taxi · dorado de luces de noche.
+**Detalle de gastronomía:** el **huitlacoche** (hongo del maíz) y las quesadillas de hongos: hongos que también son memoria de México.
