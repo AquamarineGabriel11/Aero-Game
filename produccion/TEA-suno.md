@@ -44,7 +44,7 @@ Cloud-white dress, golden skin, nothing underneath,
 porcelain legs on a honey floor, chamomile between my teeth,
 Sunday in Berlin, everything's closed but this café,
 church bells are ringing — I didn't come here to pray,
-I cross 'em, uncross 'em — he spills the milk, he blames the cup,
+I cross 'em, uncross 'em, my stiletto swings — he spills the milk, he blames the cup,
 "How do you take it?" — "Hot. Wet. Filled right up."
 "You're not gonna stir it?" — "No. You stir me."
 "You always listen to strangers?" — "Only when they're on their knees."
@@ -90,7 +90,7 @@ don't pull it out too soon… let it steep in me.
 [Bridge: the angel part]
 [harp, airy angelic choir, sunlight through white curtains]
 Sunlight through the curtain lace,
-an angel in white… with a devil's taste,
+an angel in white, in stilettos… with a devil's taste,
 keep me like the water inside amethyst —
 a million years… and still wet.
 [the spoon on the cup, sped up into a machine]
@@ -124,7 +124,7 @@ T-E-A.
 I leave my propina under the saucer —
 a wrinkled bill that still smells like the river, cherry on it…
 [a stiletto heel turns on the floor]
-checkmate.
+I turn on my stiletto… checkmate.
 [spoken, bored, stilettos clicking away]
 Like… I hate the tea — the pressure on my chest…
 Tschüss.

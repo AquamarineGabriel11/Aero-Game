@@ -30,7 +30,7 @@ Cloud-white dress, golden skin, nothing underneath,
 porcelain legs on a honey floor, chamomile between my teeth,
 Sunday in Berlin, everything's closed but this café,
 church bells are ringing — I didn't come here to pray,
-I cross 'em, uncross 'em — he spills the milk, he blames the cup,
+I cross 'em, uncross 'em, my stiletto swings — he spills the milk, he blames the cup,
 "How do you take it?" — "Hot. Wet. Filled right up."
 "You're not gonna stir it?" — "No. You stir me."
 "You always listen to strangers?" — "Only when they're on their knees."
@@ -75,7 +75,7 @@ don't pull it out too soon… let it steep in me.
 [Bridge: the angel part]
 (harp, airy angelic choir, sunlight through white curtains)
 Sunlight through the curtain lace,
-an angel in white… with a devil's taste,
+an angel in white, in stilettos… with a devil's taste,
 keep me like the water inside amethyst —
 a million years… and still wet.
 (the spoon on the cup, sped up into a machine)
@@ -109,7 +109,7 @@ T-E-A.
 I leave my propina under the saucer —
 a wrinkled bill that still smells like the river, cherry on it…
 (a stiletto heel turns on the floor)
-checkmate.
+I turn on my stiletto… checkmate.
 (spoken, bored, stilettos clicking away)
 Like… I hate the tea — the pressure on my tits…
 Tschüss.
@@ -137,7 +137,7 @@ Vestido blanco nube, piel dorada, nada debajo,
 piernas de porcelana en un piso color miel, manzanilla entre los dientes,
 domingo en Berlín, todo está cerrado menos este café,
 las campanas de la iglesia suenan: yo no vine a rezar,
-las cruzo, las descruzo; a él se le cae la leche y le echa la culpa a la taza,
+las cruzo, las descruzo, mi stiletto se balancea; a él se le cae la leche y le echa la culpa a la taza,
 "¿Cómo lo tomas?" — "Caliente. Mojado. Bien lleno."
 "¿No lo vas a revolver?" — "No. Revuélveme tú a mí."
 "¿Siempre le haces caso a desconocidos?" — "Solo cuando están de rodillas."
@@ -171,7 +171,7 @@ no la saques tan pronto… déjala reposar en mí.
 
 [Puente: la parte del ángel]
 La luz del sol entre el encaje de la cortina,
-un ángel de blanco… con gusto de diablo,
+un ángel de blanco, en stilettos… con gusto de diablo,
 guárdame como el agua dentro de la amatista:
 un millón de años… y sigo mojada.
 "¿Sabes qué significa la cuchara?" — "Si la dejas dentro, ya terminaste."
@@ -191,7 +191,7 @@ el último recibo solo dice "ven conmigo". T-E-A.
 [Outro]
 "Voltéalo…" "…ven conmigo." (viens avec moi)
 Dejo mi propina debajo del platito: un billete arrugado que todavía huele al río, con cereza encima…
-(el tacón gira) jaque mate.
+Giro sobre mi stiletto… jaque mate.
 (hablado, aburrida, yéndose) Tipo… odio el té, la presión en mis tetas… Tschüss (adiós).
 ```
 
