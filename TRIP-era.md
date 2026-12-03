@@ -28,8 +28,8 @@
 ## 3. Calendario (propuesta)
 | Fecha | Qué sale | En la era se llama |
 |---|---|---|
-| 15 ene 2027 | **Seen** (Explicit) | Vuelo 01 · HND → LHR |
-| ~29 ene | Seen (Clean) | |
+| **Dic 2026** (decisión de Gabriel) | **Seen** (Explicit) | Vuelo 01 · HND → LHR |
+| 2 semanas después | Seen (Clean) | |
 | Feb | **TEA** (segundo single) | Vuelo 03 · BER |
 | Mar | **Chef's Kiss** (conecta con el final del video de TEA) | Vuelo 04 · CDG |
 | Abr | **TRIP** (álbum completo) + Seen (Rain ver.) y Seen (Tokyo ver.) | Aterrizaje |

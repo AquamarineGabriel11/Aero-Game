@@ -60,6 +60,7 @@ Sus amigos le dicen *"bro, ya supérala, ella tiene a otro, bloquéala"* y él j
 Personajes **adultos**.
 
 **TRIP · Track 01 · HND · LHR · R&B soft · bedroom · 88 BPM · ~3:45 · voz: Gabriel**
+**Mes: diciembre** (decisión de Gabriel) — sale en **diciembre de 2026**. Invierno en Tokio: el Fuji con nieve; ella se va antes de Año Nuevo.
 Idiomas: **inglés + español + japonés** (decisión de Gabriel: spanglish-japonés, sin agregar líneas nuevas: solo se pasaron algunas al español) · **Explicit**
 **Vibe: fogcore.** Sonido: R&B suave con mucha reverberación, como escuchado a través de la niebla. Voz masculina **suave, cerquita y respirada**: triste, pero no débil.
 
@@ -2734,8 +2735,8 @@ Brújula general: el álbum **Addison** de Addison Rae. Pop etéreo y brillante,
 #### 3. Calendario (propuesta)
 | Fecha | Qué sale | En la era se llama |
 |---|---|---|
-| 15 ene 2027 | **Seen** (Explicit) | Vuelo 01 · HND → LHR |
-| ~29 ene | Seen (Clean) | |
+| **Dic 2026** (decisión de Gabriel) | **Seen** (Explicit) | Vuelo 01 · HND → LHR |
+| 2 semanas después | Seen (Clean) | |
 | Feb | **TEA** (segundo single) | Vuelo 03 · BER |
 | Mar | **Chef's Kiss** (conecta con el final del video de TEA) | Vuelo 04 · CDG |
 | Abr | **TRIP** (álbum completo) + Seen (Rain ver.) y Seen (Tokyo ver.) | Aterrizaje |
@@ -2977,7 +2978,7 @@ Brújula general: el álbum **Addison** de Addison Rae. Pop etéreo y brillante,
 | Mes | Canción | Estación allá | Por qué funciona |
 |---|---|---|---|
 | **Enero** | 07 Deshielo | 🇦🇷 Verano en la Patagonia | Año nuevo = renacer. En enero es **verano en Argentina**: el Perito Moreno está en su época de deshielo y se le caen bloques de hielo al lago. |
-| Invierno (mes por decidir) | 01 Seen | ❄️ Invierno en Tokio | Niebla, frío, el Fuji se ve mejor en las mañanas despejadas de invierno. |
+| **Diciembre** | 01 Seen | ❄️ Invierno en Tokio | Sale en **diciembre de 2026** (decisión de Gabriel). Niebla, frío, el Fuji con nieve en las mañanas despejadas; ella se va antes de Año Nuevo. |
 | **~20 de marzo** | 03 TEA | 🌱 Fin del invierno → primavera en Berlín | El equinoccio: entra con la última nieve y sale en primavera. |
 | **Abril** | 06 Syzygy | 🍂 Otoño en Nueva Zelanda | Noches más largas y oscuras en la reserva de cielo oscuro de Tekapo; los árboles dorados de otoño alrededor del lago. |
 | **Junio** | 05 Nobody's Catching Me | ☀️ Inicio del verano en Nueva York | Noches tibias, ventanas abajo, la ciudad despierta toda la noche. |

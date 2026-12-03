@@ -189,7 +189,7 @@ Brújula general: el álbum **Addison** de Addison Rae. Pop etéreo y brillante,
 | Mes | Canción | Estación allá | Por qué funciona |
 |---|---|---|---|
 | **Enero** | 07 Deshielo | 🇦🇷 Verano en la Patagonia | Año nuevo = renacer. En enero es **verano en Argentina**: el Perito Moreno está en su época de deshielo y se le caen bloques de hielo al lago. |
-| Invierno (mes por decidir) | 01 Seen | ❄️ Invierno en Tokio | Niebla, frío, el Fuji se ve mejor en las mañanas despejadas de invierno. |
+| **Diciembre** | 01 Seen | ❄️ Invierno en Tokio | Sale en **diciembre de 2026** (decisión de Gabriel). Niebla, frío, el Fuji con nieve en las mañanas despejadas; ella se va antes de Año Nuevo. |
 | **~20 de marzo** | 03 TEA | 🌱 Fin del invierno → primavera en Berlín | El equinoccio: entra con la última nieve y sale en primavera. |
 | **Abril** | 06 Syzygy | 🍂 Otoño en Nueva Zelanda | Noches más largas y oscuras en la reserva de cielo oscuro de Tekapo; los árboles dorados de otoño alrededor del lago. |
 | **Junio** | 05 Nobody's Catching Me | ☀️ Inicio del verano en Nueva York | Noches tibias, ventanas abajo, la ciudad despierta toda la noche. |

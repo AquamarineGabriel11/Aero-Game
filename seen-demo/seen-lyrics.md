@@ -8,6 +8,7 @@ Sus amigos le dicen *"bro, ya supérala, ella tiene a otro, bloquéala"* y él j
 Personajes **adultos**.
 
 **TRIP · Track 01 · HND · LHR · R&B soft · bedroom · 88 BPM · ~3:45 · voz: Gabriel**
+**Mes: diciembre** (decisión de Gabriel) — sale en **diciembre de 2026**. Invierno en Tokio: el Fuji con nieve; ella se va antes de Año Nuevo.
 Idiomas: **inglés + español + japonés** (decisión de Gabriel: spanglish-japonés, sin agregar líneas nuevas: solo se pasaron algunas al español) · **Explicit**
 **Vibe: fogcore.** Sonido: R&B suave con mucha reverberación, como escuchado a través de la niebla. Voz masculina **suave, cerquita y respirada**: triste, pero no débil.
 
