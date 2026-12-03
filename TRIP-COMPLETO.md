@@ -35,7 +35,7 @@ Se genera solo con `python3 tools/build_master.py`. Para editar algo, cambia el 
 
 **Versiones de Seen:** Instrumental · feat. · Rain ver. · Tokyo ver.
 
-**TRIP Deluxe:** D1 Salt Water 🇬🇷 JTR · D2 Butterflies 🇩🇰 CPH
+**TRIP Deluxe:** D1 Salt Water 🇬🇷 JTR · D2 Butterflies 🇩🇰 CPH · D3 Memorias de hongos 🇲🇽 MEX
 
 ![Las vibes de TRIP](moodboards/vibes.jpg)
 
@@ -2219,6 +2219,7 @@ Sí se puede. Así lo hacen los artistas nuevos:
 |---|---|---|---|
 | D1 | Salt Water (feat. IamOutlandish) | 🇬🇷 Grecia (JTR) | ✅ letra de Gabriel · voces repartidas |
 | D2 | **Butterflies** | 🇩🇰 Dinamarca (Copenhague · CPH) | ✅ letra v1 · `butterflies-lyrics.md` |
+| D3 | **Memorias de hongos** | 🇲🇽 México (Ciudad de México · MEX) | ✅ letra de Gabriel · la única 100% en español |
 
 
 ### SALT WATER — letra de Gabriel (TRIP Deluxe)
@@ -2603,6 +2604,70 @@ Prompt de estilo: `euphoric dance pop with hyperpop touches, 124 bpm, rollercoas
 - **Ojo:** el nombre y el logo del parque de Copenhague son marca registrada; en lo oficial se usa "Copenhagen" y una montaña rusa de madera sin logos.
 
 
+### MEMORIAS DE HONGOS — letra de Gabriel (TRIP Deluxe)
+
+**TRIP Deluxe · D3 · 🇲🇽 Ciudad de México · MEX** · la única canción de TRIP completamente en español.
+**Instrumental:** soñador. **Tema:** perderse en la ciudad para encontrarse; la ciudad y el bosque conectados por debajo, como las raíces de los hongos que guardan memorias.
+**Cambio (aprobado por Gabriel):** el Pre-Chorus 2 ahora rima (*voz / olor*). Original: *"Y las torres dejaron un espacio / para que entrara el olor del musgo."*
+
+```text
+MEMORIAS DE HONGOS
+TRIP Deluxe · D3 · MEX
+
+[Verse 1]
+Salí sin mapa por la avenida,
+con polvo de tierra en el pantalón.
+Los hongos guardaban viejas postales,
+pequeños recuerdos bajo el sol.
+
+[Pre-Chorus]
+Cada esquina cambiaba de nombre,
+los edificios se alzaban como un mar.
+Y en el bolsillo, una lluvia de esporas
+me enseñaba despacio a recordar.
+
+[Chorus]
+Memorias de hongos, viajando en mí,
+raíces secretas que vuelven a abrir.
+Me pierdo en la ciudad, me dejo llevar,
+soñando despierto sin querer regresar.
+
+[Verse 2]
+Un taxi cruzó como pez entre luces,
+la gente era un río rumbo al andén.
+Pensé en aquel bosque después de la lluvia,
+en todo lo que el suelo puede entender.
+
+[Pre-Chorus]
+Bajo el ruido, escuché algo antiguo,
+una historia creciendo sin voz.
+Y las torres abrieron un hueco
+donde el musgo me habló con su olor.
+
+[Chorus]
+Memorias de hongos, viajando en mí,
+raíces secretas que vuelven a abrir.
+Me pierdo en la ciudad, me dejo llevar,
+soñando despierto sin querer regresar.
+
+[Bridge]
+Si mañana despierto en otra calle,
+seguiré la humedad hasta el jardín.
+Cada paso conserva una memoria,
+cada pérdida me trae hacia mí.
+
+[Final Chorus]
+Memorias de hongos, viajando en mí,
+raíces secretas que vuelven a abrir.
+Me pierdo en la ciudad, me dejo llevar,
+soñando despierto, aprendiendo a vagar.
+
+[Outro]
+Bajo el asfalto, algo vuelve a crecer,
+la ciudad respira; yo vuelvo a perderme.
+```
+
+
 ---
 
 ## Referencias de sonido y notas
@@ -2879,7 +2944,7 @@ Brújula general: el álbum **Addison** de Addison Rae. Pop etéreo y brillante,
 - Títulos que cambiaron en el camino: Rearview → Nobody's Catching Me · Hyacinth Macaw → Caipirinha → PRoPiNa → CeRVeDRiLo · Tekapo → Syzygy · Moonwater → (descartado) · el EP futuro: Díaz.
 
 #### Tracklist oficial (aprobado por Gabriel)
-01 Seen · 02 CeRVeDRiLo · 03 TEA · 04 Chef's Kiss · 05 Nobody's Catching Me · 06 Syzygy · 07 Deshielo (Interlude) · 08 Mångata · Versiones de Seen: Instrumental · feat. · Rain ver. · Tokyo ver. · Deluxe: Salt Water · Butterflies
+01 Seen · 02 CeRVeDRiLo · 03 TEA · 04 Chef's Kiss · 05 Nobody's Catching Me · 06 Syzygy · 07 Deshielo (Interlude) · 08 Mångata · Versiones de Seen: Instrumental · feat. · Rain ver. · Tokyo ver. · Deluxe: Salt Water · Butterflies · Memorias de hongos
 - Energía: lenta → explota → sensual → cálida → **sube otra vez** (Nobody's Catching Me) → se abre el cielo → respiro → cierre.
 - Conexiones de historia: **CeRVeDRiLo → TEA** (el billete del yate es la propina del mesero) · TEA → Chef's Kiss · Seen → Deshielo → Mångata. Las demás son mundos sueltos.
 
@@ -2916,7 +2981,7 @@ TRIP · GABRIEL
 08  Mångata                          🇸🇪🇵🇹        💙  hora azul, la luna: cerrar ciclos
 
 Versiones de Seen: Instrumental · feat. · Rain ver. · Tokyo ver.
-Deluxe: D1 Salt Water 🇬🇷 · D2 Butterflies 🇩🇰
+Deluxe: D1 Salt Water 🇬🇷 · D2 Butterflies 🇩🇰 · D3 Memorias de hongos 🇲🇽
 ```
 
 ---

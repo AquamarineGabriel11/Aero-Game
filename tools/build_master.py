@@ -52,7 +52,7 @@ Se genera solo con `python3 tools/build_master.py`. Para editar algo, cambia el 
 """
 **Versiones de Seen:** Instrumental · feat. · Rain ver. · Tokyo ver.
 
-**TRIP Deluxe:** D1 Salt Water 🇬🇷 JTR · D2 Butterflies 🇩🇰 CPH
+**TRIP Deluxe:** D1 Salt Water 🇬🇷 JTR · D2 Butterflies 🇩🇰 CPH · D3 Memorias de hongos 🇲🇽 MEX
 
 ![Las vibes de TRIP](moodboards/vibes.jpg)
 
@@ -67,7 +67,7 @@ for n, title, path, mood, *_ in TRACKS:
 
 parts.append("\n---\n\n## Versiones de Seen y TRIP Deluxe\n")
 parts.append(section("seen-demo/seen-versiones.md", 2))
-for f in ["deluxe/README.md", "deluxe/salt-water-lyrics.md", "deluxe/butterflies-lyrics.md"]:
+for f in ["deluxe/README.md", "deluxe/salt-water-lyrics.md", "deluxe/butterflies-lyrics.md", "deluxe/memorias-de-hongos-lyrics.md"]:
     parts.append("\n" + section(f, 2) + "\n")
 notes = open("TRIP-notes.md", encoding="utf-8").read()
 parts.append("\n---\n\n## Referencias de sonido y notas\n")

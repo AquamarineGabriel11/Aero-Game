@@ -13,7 +13,7 @@ TRIP · GABRIEL
 08  Mångata                          🇸🇪🇵🇹        💙  hora azul, la luna: cerrar ciclos
 
 Versiones de Seen: Instrumental · feat. · Rain ver. · Tokyo ver.
-Deluxe: D1 Salt Water 🇬🇷 · D2 Butterflies 🇩🇰
+Deluxe: D1 Salt Water 🇬🇷 · D2 Butterflies 🇩🇰 · D3 Memorias de hongos 🇲🇽
 ```
 
 ---

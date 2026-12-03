@@ -1,9 +1,12 @@
-# MEMORIAS DE HONGOS — letra de Gabriel
+# MEMORIAS DE HONGOS — letra de Gabriel (TRIP Deluxe)
 
-Guardada tal cual. **Instrumental:** soñador.
+**TRIP Deluxe · D3 · 🇲🇽 Ciudad de México · MEX** · la única canción de TRIP completamente en español.
+**Instrumental:** soñador. **Tema:** perderse en la ciudad para encontrarse; la ciudad y el bosque conectados por debajo, como las raíces de los hongos que guardan memorias.
+**Cambio (aprobado por Gabriel):** el Pre-Chorus 2 ahora rima (*voz / olor*). Original: *"Y las torres dejaron un espacio / para que entrara el olor del musgo."*
 
 ```text
 MEMORIAS DE HONGOS
+TRIP Deluxe · D3 · MEX
 
 [Verse 1]
 Salí sin mapa por la avenida,
@@ -32,8 +35,8 @@ en todo lo que el suelo puede entender.
 [Pre-Chorus]
 Bajo el ruido, escuché algo antiguo,
 una historia creciendo sin voz.
-Y las torres dejaron un espacio
-para que entrara el olor del musgo.
+Y las torres abrieron un hueco
+donde el musgo me habló con su olor.
 
 [Chorus]
 Memorias de hongos, viajando en mí,
