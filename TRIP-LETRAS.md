@@ -260,16 +260,16 @@ Kamille… Lavendel… Rosmarin…
 Heiß. Süß. Nass. Kuss.
 
 [Verse 1]
-Sunday in Berlin, the church bells ring so slow,
-I leave my stilettos and the whole world at the door,
+Sunday in Berlin, the church bells ringing slow,
+I leave my stilettos and the whole world in the snow,
 I slip into a teacup the size of a dream,
-chamomile up to my lips, flowers floating over me,
+Kamillentee up to my lips, flowers floating over me,
 cucumbers on my eyes, I can't see a thing —
 four hands, no names… and the heat they bring.
 
 [Pre-Chorus]
 Lavender on my shoulders, rosemary down my back,
-warm oil, slow circles, nobody's in a rush,
+warm oil, slow circles… and I'm never coming back,
 "Tell me where it hurts…" — "Everywhere… don't stop."
 "Tell me where you want it…"
 (silence)
@@ -300,8 +300,8 @@ now he's my color, my flavor, my name.
 [Pre-Chorus 2]
 Warmer, warmer, pour a little more,
 one more drop of lavender, I'm melting through the floor,
-my body's a cloud and your hands are the rain,
-hold me in the steam… and do it again.
+they say up north you never stir the tea,
+so don't move, baby… let it steep in me.
 
 [Chorus]
 It's just tea… it's just tea,
@@ -336,9 +336,11 @@ It's just tea.
 "Five a.m.…" "…viens avec moi."
 I leave my propina under the teacup —
 a wrinkled bill that still smells like the river, cherry on it…
-I turn on my stiletto… checkmate.
+two cucumbers on the saucer, like I was never here,
+stilettos back on… and the snow again.
 (spoken, soft, smiling)
-Like… I hate the heat — the pressure on my tits…
+Like… it was just tea…
+okay — maybe the pressure on my tits…
 Tschüss.
 (one last water drop, one last church bell)
 ```

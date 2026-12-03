@@ -1021,8 +1021,8 @@ no apaguen la radio.
 Versiones anteriores guardadas: `archivo/tea-v13-cafe.md` (el café) y `archivo/tea-v14-sauna.md` (la sauna).
 
 #### La historia
-Domingo en la mañana en Berlín; las campanas suenan lento. Ella deja sus stilettos **y el mundo entero** en la puerta de un spa y se mete en **una taza de té del tamaño de un sueño**: agua tibia de manzanilla hasta los labios, flores flotando encima. Con **pepinos en los ojos** no ve nada; solo siente el vapor y **cuatro manos sin nombre** (masaje a cuatro manos) que le esparcen **lavanda** en los hombros y **romero** por la espalda. *"Dime dónde lo quieres…" — "…donde tú quieras."*
-Uno de ellos huele a **pan recién hecho**… en domingo: es **el panadero de Chef's Kiss** en su día libre. Cuando se va el vapor, le susurra *"five a.m.… viens avec moi"*. Ella deja la propina bajo la taza, se pone los stilettos, gira… *checkmate*.
+Domingo en la mañana en Berlín; las campanas suenan lento. Ella deja sus stilettos **y el mundo entero** en la nieve, en la puerta de un spa y se mete en **una taza de té del tamaño de un sueño**: **Kamillentee** (té de manzanilla) tibio hasta los labios, flores flotando encima. Con **pepinos en los ojos** no ve nada; solo siente el vapor y **cuatro manos sin nombre** (masaje a cuatro manos) que le esparcen **lavanda** en los hombros y **romero** por la espalda. *"Dime dónde lo quieres…" — "…donde tú quieras."*
+Uno de ellos huele a **pan recién hecho**… en domingo: es **el panadero de Chef's Kiss** en su día libre. Cuando se va el vapor, le susurra *"five a.m.… viens avec moi"*. Ella deja la propina bajo la taza y **los dos pepinos en el platito, como si nunca hubiera estado ahí**; se pone los stilettos y sale otra vez a la nieve. Si alguien pregunta: *"it was just tea"*.
 Personajes **adultos**; todo es deseado por ella.
 
 ```text
@@ -1037,16 +1037,16 @@ Kamille… Lavendel… Rosmarin…
 Heiß. Süß. Nass. Kuss.
 
 [Verse 1]
-Sunday in Berlin, the church bells ring so slow,
-I leave my stilettos and the whole world at the door,
+Sunday in Berlin, the church bells ringing slow,
+I leave my stilettos and the whole world in the snow,
 I slip into a teacup the size of a dream,
-chamomile up to my lips, flowers floating over me,
+Kamillentee up to my lips, flowers floating over me,
 cucumbers on my eyes, I can't see a thing —
 four hands, no names… and the heat they bring.
 
 [Pre-Chorus]
 Lavender on my shoulders, rosemary down my back,
-warm oil, slow circles, nobody's in a rush,
+warm oil, slow circles… and I'm never coming back,
 "Tell me where it hurts…" — "Everywhere… don't stop."
 "Tell me where you want it…"
 (silence)
@@ -1077,8 +1077,8 @@ now he's my color, my flavor, my name.
 [Pre-Chorus 2]
 Warmer, warmer, pour a little more,
 one more drop of lavender, I'm melting through the floor,
-my body's a cloud and your hands are the rain,
-hold me in the steam… and do it again.
+they say up north you never stir the tea,
+so don't move, baby… let it steep in me.
 
 [Chorus]
 It's just tea… it's just tea,
@@ -1113,9 +1113,11 @@ It's just tea.
 "Five a.m.…" "…viens avec moi."
 I leave my propina under the teacup —
 a wrinkled bill that still smells like the river, cherry on it…
-I turn on my stiletto… checkmate.
+two cucumbers on the saucer, like I was never here,
+stilettos back on… and the snow again.
 (spoken, soft, smiling)
-Like… I hate the heat — the pressure on my tits…
+Like… it was just tea…
+okay — maybe the pressure on my tits…
 Tschüss.
 (one last water drop, one last church bell)
 ```
@@ -1130,15 +1132,15 @@ Caliente. Dulce. Mojado. Beso.
 
 [Verso 1]
 Domingo en Berlín, las campanas suenan lento,
-dejo mis stilettos y el mundo entero en la puerta,
+dejo mis stilettos y el mundo entero en la nieve,
 me meto en una taza de té del tamaño de un sueño,
-manzanilla hasta los labios, flores flotando sobre mí,
+té de manzanilla (Kamillentee) hasta los labios, flores flotando sobre mí,
 pepinos en los ojos, no veo nada:
 cuatro manos, sin nombres… y el calor que traen.
 
 [Pre-Coro]
 Lavanda en mis hombros, romero por mi espalda,
-aceite tibio, círculos lentos, nadie tiene prisa,
+aceite tibio, círculos lentos… y ya no pienso regresar,
 "Dime dónde te duele…" — "En todos lados… no pares."
 "Dime dónde lo quieres…"
 "…donde tú quieras."
@@ -1165,8 +1167,8 @@ ahora tiene mi color, mi sabor, mi nombre.
 [Pre-Coro 2]
 Más tibio, más tibio, échale un poco más,
 otra gota de lavanda, me estoy derritiendo,
-mi cuerpo es una nube y tus manos son la lluvia,
-abrázame en el vapor… y hazlo otra vez.
+dicen que en el norte el té nunca se revuelve,
+así que no te muevas, baby… déjalo reposar en mí.
 
 [Puente: la parte del ángel]
 Vapor como el cielo, soy un ángel de blanco,
@@ -1186,8 +1188,9 @@ cuando se fue el vapor, me susurró "ven conmigo". Solo es té.
 (la taza en silencio; una bata blanca; manzanilla para tomar)
 "A las cinco de la mañana…" "…ven conmigo." (viens avec moi)
 Dejo mi propina debajo de la taza: un billete arrugado que todavía huele al río, con cereza encima…
-Giro sobre mi stiletto… jaque mate.
-(hablado, suave, sonriendo) Tipo… odio el calor, la presión en mis tetas… Tschüss (adiós).
+dos pepinos en el platito, como si nunca hubiera estado aquí,
+me pongo los stilettos… y otra vez la nieve.
+(hablado, suave, sonriendo) Tipo… solo fue un té… bueno, tal vez la presión en mis tetas… Tschüss (adiós).
 ```
 
 #### El lugar: Bali dentro de Berlín (decisión de Gabriel)
@@ -1213,6 +1216,9 @@ El té **se oscurece mientras reposa**: de manzanilla clarita a ámbar. Así va 
 **Huevo de pascua:** en el borde de la taza gigante cuelgan **etiquetas de té diseñadas por TRIP**, una por cada país del álbum (sin marcas reales).
 
 #### Lo alemán y lo real
+- **Kamillentee:** el té de manzanilla es *el* remedio de casa en Alemania (para dormir, los nervios, el estómago): la taza gigante está llena de eso.
+- **"They say up north you never stir the tea":** en Frisia Oriental (norte de Alemania), en la ceremonia del té **nunca se revuelve**: el Kluntje (azúcar) y la nube de crema se dejan como están. Está en la lista de patrimonio cultural inmaterial de Alemania (2016).
+- **Domingo con nieve y campanas:** el Berlín gris de invierno afuera contra el paraíso tibio adentro.
 - **Wellness alemán:** Alemania es el país de las **Thermen** y los pueblos de spa (*Kurorte* como Baden-Baden). Los domingos son de descanso: las tiendas cierran por ley y suenan las campanas.
 - **Kamille, Lavendel, Rosmarin:** manzanilla para calmar, lavanda para relajar y romero para el calor y la circulación; los tres se usan en aceites de masaje y baños de hierbas.
 - **Masaje a cuatro manos:** existe de verdad: dos terapeutas al mismo tiempo. Es el *"four hands, no names"*.
@@ -1223,11 +1229,17 @@ El té **se oscurece mientras reposa**: de manzanilla clarita a ámbar. Así va 
 
 **Juegos de palabras:** *"it's just tea"* = la mentira coqueta (no fue solo un té) · *"spill the tea"* = contar el chisme · *"still wet"* = el agua en la amatista… o ella · *"anywhere you want"* = el masaje… o no.
 
+#### Arreglos finales (v15.1)
+- **Más Alemania:** *Kamillentee* en el verso 1 y la regla real del té del norte: *"they say up north you never stir the tea, / so don't move, baby… let it steep in me."*
+- **Final nuevo:** adiós al *checkmate* (venía del café y ya no tenía sentido) y al *"I hate the heat"* (chocaba con el paraíso). Ahora: *"two cucumbers on the saucer, like I was never here, / stilettos back on… and the snow again"* y *"Like… it was just tea… okay — maybe the pressure on my tits… Tschüss."*
+- **Rimas arregladas:** *slow / snow* y *back / coming back*.
+- **Abre y cierra en la nieve:** deja el mundo en la nieve al entrar y regresa a la nieve al salir.
+
 #### Qué cambió de v14 a v15
 - **Adiós al "click, click"** (sonaba genérico) y al sonido robótico/hyperpop: ahora todo es **suave, flotando, de spa**.
 - **Nueva escena:** la **taza gigante** de manzanilla, los pepinos, el masaje a cuatro manos con lavanda y romero.
 - **Coro (decisión de Gabriel, opción C):** *"It's just tea… it's just tea, / that's what I'll say when they ask about me…"* La mentira coqueta: pasó de todo, pero ella dice que *solo fue un té*. Se quitaron las repeticiones infantiles (*TEA-TEA-TEA, me-me-me*), el *(spell it!)*, las burbujas y el *Engel, Engel*: ahora es **R&B de adulto**.
-- **Se queda:** Heiß. Süß. Nass. Kuss., Engelskuss, la cereza (labial), la amatista, *Na, Süße?*, el panadero, la propina del río, *viens avec moi*, el giro del stiletto y *checkmate*, y *Tschüss*.
+- **Se queda:** Heiß. Süß. Nass. Kuss., Engelskuss, la cereza (labial), la amatista, *Na, Süße?*, el panadero, la propina del río, *viens avec moi*, los stilettos y *Tschüss*.
 
 #### Producción: slow jam adulto
 - **R&B adulto de noche:** ~82 BPM, groove lento y sensual, Rhodes tibio, bajo profundo, voz de mujer **grave, ronca y segura** (nada aguda ni tierna).
@@ -1237,7 +1249,7 @@ El té **se oscurece mientras reposa**: de manzanilla clarita a ámbar. Así va 
 
 #### Video (sin caras · solo adultos · nada explícito)
 - **La taza gigante** de porcelana craquelada en medio de un cuarto blanco lleno de vapor; flores de manzanilla flotando; **vista desde arriba** como la foto de tu moodboard.
-- **Planos clave:** los stilettos en la puerta · el pie entrando al té · los pepinos · aceite de lavanda cayendo en cámara lenta · ramitas de romero · **manos sobre hombros y espalda**, siempre entre vapor · burbujas · el labial cereza en el borde de la taza · el billete con la marca de cereza · el giro del tacón.
+- **Planos clave:** los stilettos en la puerta · el pie entrando al té · los pepinos · aceite de lavanda cayendo en cámara lenta · ramitas de romero · **manos sobre hombros y espalda**, siempre entre vapor · burbujas · el labial cereza en el borde de la taza · el billete con la marca de cereza · **los dos pepinos en el platito** · los stilettos pisando la nieve al salir.
 - **Final:** el vapor cruza la pantalla → la cocina de la panadería de **Chef's Kiss**, 5 a.m. → *miau*.
 
 #### Color de TEA: manzanilla (decisión de Gabriel)
