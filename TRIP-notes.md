@@ -8,7 +8,7 @@ Ruta: `HND·LHR → GIG·MAO → BER → CDG·ZRH → JFK → CHC → FTE → AR
 |---|---|---|---|---|
 | 01 | Seen | 🇯🇵 Japón · 🇬🇧 Londres | Tristeza, desvelo | `seen-demo/seen-lyrics.md` |
 | 02 | CeRVeDRiLo | 🇧🇷 Amazonas · 🇵🇷 Puerto Rico | Fiesta en un yate que se vuelve antro | `cervedrilo-lyrics.md` |
-| 03 | TEA | 🇩🇪 Alemania | Seducción | `tea-lyrics.md` |
+| 03 | TEA | 🇩🇪 Alemania (Berlín · Bali dentro de Berlín) | Seducción | `tea-lyrics.md` |
 | 04 | Chef's Kiss | 🇫🇷🇨🇭🇳🇴🇮🇹 | Amor, el pan | `chefs-kiss-lyrics.md` |
 | 05 | Nobody's Catching Me | 🇨🇳🇺🇸 Chinatown, NY | Adrenalina con amigos | `nobodys-catching-me-lyrics.md` |
 | 06 | Syzygy | 🇳🇿 Lago Tekapo | Los astros se alinean, desconectarte | `syzygy-notes.md` |
@@ -164,7 +164,7 @@ Brújula general: el álbum **Addison** de Addison Rae. Pop etéreo y brillante,
 ## Tracklist oficial (aprobado por Gabriel)
 01 Seen · 02 CeRVeDRiLo · 03 TEA · 04 Chef's Kiss · 05 Nobody's Catching Me · 06 Syzygy · 07 Deshielo (Interlude) · 08 Mångata · Versiones de Seen: Instrumental · feat. · Rain ver. · Tokyo ver. · Deluxe: Salt Water · Butterflies · Memorias de hongos
 - Energía: lenta → explota → sensual → cálida → **sube otra vez** (Nobody's Catching Me) → se abre el cielo → respiro → cierre.
-- Conexiones de historia: **CeRVeDRiLo → TEA** (el billete del yate es la propina del mesero) · TEA → Chef's Kiss · Seen → Deshielo → Mångata. Las demás son mundos sueltos.
+- Conexiones de historia: **CeRVeDRiLo → TEA** (el billete del yate es la propina que ella deja bajo la taza) · TEA → Chef's Kiss · Seen → Deshielo → Mångata. Las demás son mundos sueltos.
 
 ## Duraciones oficiales (decisión de Gabriel)
 | # | Canción | Duración |

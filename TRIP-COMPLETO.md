@@ -1016,7 +1016,7 @@ no apaguen la radio.
 
 ### TEA — letra (v15: el paraíso en una taza · slow jam adulto y sensual) · Explicit
 
-**TRIP · Track 03 · 🇩🇪 Germany (Berlín · BER) · R&B slow jam adulto y sensual · ~2:15 (corta)**
+**TRIP · Track 03 · 🇩🇪 Germany (Berlín · BER) · Bali dentro de Berlín · R&B slow jam adulto y sensual · ~2:15 (corta)**
 **Concepto (idea de Gabriel):** *el paraíso en una taza de té.* Ella flota desnuda en una **taza gigante de porcelana llena de té de manzanilla** y flores, con **pepinos en los ojos**, vapor por todos lados, mientras unas manos le dan **masaje con aceites de lavanda y romero**. Suave, relajante… y sensual. Un beso de ángel.
 Versiones anteriores guardadas: `archivo/tea-v13-cafe.md` (el café) y `archivo/tea-v14-sauna.md` (la sauna).
 
@@ -1190,6 +1190,28 @@ Giro sobre mi stiletto… jaque mate.
 (hablado, suave, sonriendo) Tipo… odio el calor, la presión en mis tetas… Tschüss (adiós).
 ```
 
+#### El lugar: Bali dentro de Berlín (decisión de Gabriel)
+```text
+TEA · ALEMANIA · BERLÍN (BER)
+Bali dentro de Berlín
+```
+- **Referencia real:** un spa de estilo balinés en el centro de Berlín (Vabali Spa, Seydlitzstraße 6, 10557 Berlín, a menos de 500 m de la estación central). Madera, plantas, flores flotando, toallas blancas, luz cálida y salas de masaje: igual que el moodboard. Abre los domingos.
+- **En lo oficial solo dice "Berlín":** el nombre y el logo del spa no se usan (es una marca). Adentro no se pueden tomar fotos: el video se hace en un set inspirado en el lugar.
+- **Por qué Bali dentro de Berlín:** afuera, domingo frío y gris con campanas; adentro, un paraíso tropical y tibio. Ese contraste es TEA: **escapar del mundo sin salir de la ciudad**.
+- Se descartaron Baden-Baden (Friedrichsbad: muy de mármol y museo) y el Liquidrom (muy oscuro).
+
+#### Del día a la noche (la historia visual)
+El té **se oscurece mientras reposa**: de manzanilla clarita a ámbar. Así va el video:
+| Parte | Hora | Lugar | Colores |
+|---|---|---|---|
+| Intro + Verso 1 | Mañana (domingo, campanas) | Afuera gris → la puerta → la **tina-taza de piedra con flores** en el jardín con sol | Blanco nube, manzanilla, verde agua |
+| Pre-coros y coros | Mediodía | La taza gigante, los pepinos, el masaje con lavanda y romero | Dorado miel, lavanda |
+| Verso 2 | Tarde | El ritual: cuenco de cobre con pétalos, toallas malva, limones | Cobre, malva, cempasúchil |
+| Puente | Atardecer | Todo se apaga: vapor y una sola luz | Ámbar, amatista |
+| Coro final + Outro | Noche | **El cuarto para dos**: luz baja, vela, espejo redondo como luna, mural de selva | Mostaza, dorado, **la cereza del labial** |
+
+**Huevo de pascua:** en el borde de la taza gigante cuelgan **etiquetas de té diseñadas por TRIP**, una por cada país del álbum (sin marcas reales).
+
 #### Lo alemán y lo real
 - **Wellness alemán:** Alemania es el país de las **Thermen** y los pueblos de spa (*Kurorte* como Baden-Baden). Los domingos son de descanso: las tiendas cierran por ley y suenan las campanas.
 - **Kamille, Lavendel, Rosmarin:** manzanilla para calmar, lavanda para relajar y romero para el calor y la circulación; los tres se usan en aceites de masaje y baños de hierbas.
@@ -1233,6 +1255,7 @@ Giro sobre mi stiletto… jaque mate.
 | **Amatista humo** (`#B9A3C9`) | la tetera de vidrio, los brillos de los coros |
 | **Porcelana craquelada** (`#E6D9C3`) | las tazas antiguas del café |
 - **Romero** (`#6B8F71`): verde suave, solo en las ramitas del masaje.
+- **Los colores de la noche (Bali):** cobre `#B0643C` · mostaza `#C9A23F` · malva `#9C6B73` · cempasúchil `#E8891C` · verde agua `#BFD3C1`.
 - **En la taza:** porcelana craquelada, té dorado, flores blancas y amarillas, vapor blanco nube, lavanda en el aceite y **la cereza del labial** como único color oscuro.
 
 #### Versión
@@ -2676,7 +2699,7 @@ Brújula general: el álbum **Addison** de Addison Rae. Pop etéreo y brillante,
 |---|---|---|---|
 | 01 | Seen | HND · LHR | gris azulado |
 | 02 | CeRVeDRiLo | GIG · MAO · SJU | verde lima, morado neón y amarillo Brasil |
-| 03 | TEA | BER | blanco Cloud Dancer + amarillo manzanilla |
+| 03 | TEA | BER | blanco Cloud Dancer + amarillo manzanilla → dorado y cobre de noche (Bali dentro de Berlín) |
 | 04 | Chef's Kiss | CDG · ZRH | caramelo y crema |
 | 05 | Nobody's Catching Me | JFK | rojo farol y naranja rana |
 | 06 | Syzygy | CHC | azul noche y dorado Saturno |
@@ -2702,7 +2725,7 @@ Las fechas dependen de grabar las voces. La distribuidora necesita la música en
 - **Antes de cada single:** "Now boarding": un pase de abordar con la fecha y el código de aeropuerto, sin decir el título.
 - **Trends por canción:**
   - Seen: captura de un mensaje en "visto" con la canción de fondo.
-  - TEA: un sorbo a la cámara en cada "sip" y el deletreo "T-E-A" con los dedos.
+  - TEA: escribir *TEA* con el dedo en un vidrio empañado y, en *"it's just tea"*, encogerse de hombros con una taza en la mano.
   - Chef's Kiss: el beso de chef con los dedos en cada "mwah".
   - Nobody's Catching Me: ventanas abajo en el carro en "Windows down. (ribbit.)".
   - CeRVeDRiLo: el corillo tirando billetes (de juguete) en "make it rain… que llueva la propina".
@@ -2752,7 +2775,7 @@ Ruta: `HND·LHR → GIG·MAO → BER → CDG·ZRH → JFK → CHC → FTE → AR
 |---|---|---|---|---|
 | 01 | Seen | 🇯🇵 Japón · 🇬🇧 Londres | Tristeza, desvelo | `seen-demo/seen-lyrics.md` |
 | 02 | CeRVeDRiLo | 🇧🇷 Amazonas · 🇵🇷 Puerto Rico | Fiesta en un yate que se vuelve antro | `cervedrilo-lyrics.md` |
-| 03 | TEA | 🇩🇪 Alemania | Seducción | `tea-lyrics.md` |
+| 03 | TEA | 🇩🇪 Alemania (Berlín · Bali dentro de Berlín) | Seducción | `tea-lyrics.md` |
 | 04 | Chef's Kiss | 🇫🇷🇨🇭🇳🇴🇮🇹 | Amor, el pan | `chefs-kiss-lyrics.md` |
 | 05 | Nobody's Catching Me | 🇨🇳🇺🇸 Chinatown, NY | Adrenalina con amigos | `nobodys-catching-me-lyrics.md` |
 | 06 | Syzygy | 🇳🇿 Lago Tekapo | Los astros se alinean, desconectarte | `syzygy-notes.md` |
@@ -2908,7 +2931,7 @@ Brújula general: el álbum **Addison** de Addison Rae. Pop etéreo y brillante,
 #### Tracklist oficial (aprobado por Gabriel)
 01 Seen · 02 CeRVeDRiLo · 03 TEA · 04 Chef's Kiss · 05 Nobody's Catching Me · 06 Syzygy · 07 Deshielo (Interlude) · 08 Mångata · Versiones de Seen: Instrumental · feat. · Rain ver. · Tokyo ver. · Deluxe: Salt Water · Butterflies · Memorias de hongos
 - Energía: lenta → explota → sensual → cálida → **sube otra vez** (Nobody's Catching Me) → se abre el cielo → respiro → cierre.
-- Conexiones de historia: **CeRVeDRiLo → TEA** (el billete del yate es la propina del mesero) · TEA → Chef's Kiss · Seen → Deshielo → Mångata. Las demás son mundos sueltos.
+- Conexiones de historia: **CeRVeDRiLo → TEA** (el billete del yate es la propina que ella deja bajo la taza) · TEA → Chef's Kiss · Seen → Deshielo → Mångata. Las demás son mundos sueltos.
 
 #### Duraciones oficiales (decisión de Gabriel)
 | # | Canción | Duración |

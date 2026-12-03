@@ -14,7 +14,7 @@
 |---|---|---|---|
 | 01 | Seen | HND · LHR | gris azulado |
 | 02 | CeRVeDRiLo | GIG · MAO · SJU | verde lima, morado neón y amarillo Brasil |
-| 03 | TEA | BER | blanco Cloud Dancer + amarillo manzanilla |
+| 03 | TEA | BER | blanco Cloud Dancer + amarillo manzanilla → dorado y cobre de noche (Bali dentro de Berlín) |
 | 04 | Chef's Kiss | CDG · ZRH | caramelo y crema |
 | 05 | Nobody's Catching Me | JFK | rojo farol y naranja rana |
 | 06 | Syzygy | CHC | azul noche y dorado Saturno |
@@ -40,7 +40,7 @@ Las fechas dependen de grabar las voces. La distribuidora necesita la música en
 - **Antes de cada single:** "Now boarding": un pase de abordar con la fecha y el código de aeropuerto, sin decir el título.
 - **Trends por canción:**
   - Seen: captura de un mensaje en "visto" con la canción de fondo.
-  - TEA: un sorbo a la cámara en cada "sip" y el deletreo "T-E-A" con los dedos.
+  - TEA: escribir *TEA* con el dedo en un vidrio empañado y, en *"it's just tea"*, encogerse de hombros con una taza en la mano.
   - Chef's Kiss: el beso de chef con los dedos en cada "mwah".
   - Nobody's Catching Me: ventanas abajo en el carro en "Windows down. (ribbit.)".
   - CeRVeDRiLo: el corillo tirando billetes (de juguete) en "make it rain… que llueva la propina".

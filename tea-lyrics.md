@@ -1,6 +1,6 @@
 # TEA — letra (v15: el paraíso en una taza · slow jam adulto y sensual) · Explicit
 
-**TRIP · Track 03 · 🇩🇪 Germany (Berlín · BER) · R&B slow jam adulto y sensual · ~2:15 (corta)**
+**TRIP · Track 03 · 🇩🇪 Germany (Berlín · BER) · Bali dentro de Berlín · R&B slow jam adulto y sensual · ~2:15 (corta)**
 **Concepto (idea de Gabriel):** *el paraíso en una taza de té.* Ella flota desnuda en una **taza gigante de porcelana llena de té de manzanilla** y flores, con **pepinos en los ojos**, vapor por todos lados, mientras unas manos le dan **masaje con aceites de lavanda y romero**. Suave, relajante… y sensual. Un beso de ángel.
 Versiones anteriores guardadas: `archivo/tea-v13-cafe.md` (el café) y `archivo/tea-v14-sauna.md` (la sauna).
 
@@ -174,6 +174,28 @@ Giro sobre mi stiletto… jaque mate.
 (hablado, suave, sonriendo) Tipo… odio el calor, la presión en mis tetas… Tschüss (adiós).
 ```
 
+## El lugar: Bali dentro de Berlín (decisión de Gabriel)
+```text
+TEA · ALEMANIA · BERLÍN (BER)
+Bali dentro de Berlín
+```
+- **Referencia real:** un spa de estilo balinés en el centro de Berlín (Vabali Spa, Seydlitzstraße 6, 10557 Berlín, a menos de 500 m de la estación central). Madera, plantas, flores flotando, toallas blancas, luz cálida y salas de masaje: igual que el moodboard. Abre los domingos.
+- **En lo oficial solo dice "Berlín":** el nombre y el logo del spa no se usan (es una marca). Adentro no se pueden tomar fotos: el video se hace en un set inspirado en el lugar.
+- **Por qué Bali dentro de Berlín:** afuera, domingo frío y gris con campanas; adentro, un paraíso tropical y tibio. Ese contraste es TEA: **escapar del mundo sin salir de la ciudad**.
+- Se descartaron Baden-Baden (Friedrichsbad: muy de mármol y museo) y el Liquidrom (muy oscuro).
+
+## Del día a la noche (la historia visual)
+El té **se oscurece mientras reposa**: de manzanilla clarita a ámbar. Así va el video:
+| Parte | Hora | Lugar | Colores |
+|---|---|---|---|
+| Intro + Verso 1 | Mañana (domingo, campanas) | Afuera gris → la puerta → la **tina-taza de piedra con flores** en el jardín con sol | Blanco nube, manzanilla, verde agua |
+| Pre-coros y coros | Mediodía | La taza gigante, los pepinos, el masaje con lavanda y romero | Dorado miel, lavanda |
+| Verso 2 | Tarde | El ritual: cuenco de cobre con pétalos, toallas malva, limones | Cobre, malva, cempasúchil |
+| Puente | Atardecer | Todo se apaga: vapor y una sola luz | Ámbar, amatista |
+| Coro final + Outro | Noche | **El cuarto para dos**: luz baja, vela, espejo redondo como luna, mural de selva | Mostaza, dorado, **la cereza del labial** |
+
+**Huevo de pascua:** en el borde de la taza gigante cuelgan **etiquetas de té diseñadas por TRIP**, una por cada país del álbum (sin marcas reales).
+
 ## Lo alemán y lo real
 - **Wellness alemán:** Alemania es el país de las **Thermen** y los pueblos de spa (*Kurorte* como Baden-Baden). Los domingos son de descanso: las tiendas cierran por ley y suenan las campanas.
 - **Kamille, Lavendel, Rosmarin:** manzanilla para calmar, lavanda para relajar y romero para el calor y la circulación; los tres se usan en aceites de masaje y baños de hierbas.
@@ -217,6 +239,7 @@ Giro sobre mi stiletto… jaque mate.
 | **Amatista humo** (`#B9A3C9`) | la tetera de vidrio, los brillos de los coros |
 | **Porcelana craquelada** (`#E6D9C3`) | las tazas antiguas del café |
 - **Romero** (`#6B8F71`): verde suave, solo en las ramitas del masaje.
+- **Los colores de la noche (Bali):** cobre `#B0643C` · mostaza `#C9A23F` · malva `#9C6B73` · cempasúchil `#E8891C` · verde agua `#BFD3C1`.
 - **En la taza:** porcelana craquelada, té dorado, flores blancas y amarillas, vapor blanco nube, lavanda en el aceite y **la cereza del labial** como único color oscuro.
 
 ## Versión
