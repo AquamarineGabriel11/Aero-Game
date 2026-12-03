@@ -1,6 +1,6 @@
 # CHEF'S KISS — letra (v7: icónica y pegajosa)
 
-**TRIP · Track 04 · Burgundy → París · Zúrich · el norte**
+**TRIP · Track 04 · Burgundy → París · Zúrich · el norte · otoño (septiembre–noviembre)**
 **Pop romántico retro** (inspiración de vibra: *Moonlit Floor* de LISA y las canciones de amor de finales de los 90) · ~100 BPM
 Idiomas: ~70% inglés · ~30% francés e italiano (las tradiciones de Suiza y Noruega se cuentan en inglés)
 
@@ -78,12 +78,12 @@ la-la-la, piano piano,
 two kilos of flour — and I'm in love, oh no.
 
 [Bridge]
-(everything slows: accordion, snow against the glass, a fork on a plate)
-Zürich in December, one pot, two forks,
+(everything slows: accordion, autumn rain against the glass, a fork on a plate)
+Zürich in November, one pot, two forks,
 drop your bread in the cheese and you owe a kiss —
 so I drop it, drop it, drop it.
 Lindors on the marble — hard outside, soft inside, just like you.
-Up north, the windows white with frost,
+Up north, the first frost on the glass,
 waffles shaped like hearts,
 we raise our glasses like they do up there —
 eyes locked, and you never look away… (purr)
@@ -170,7 +170,7 @@ Referencias visuales: pan rústico, harina y trigo, suéteres de punto color cre
 
 ## El chef (personaje)
 - Chico francés joven, bigote y barba finos, brazos fuertes con venas marcadas (referencia: foto de antebrazo sobre piedra).
-- Trabaja **entre semana** en el café-panadería; los fines de semana juega **boliche, golf y básquetbol** (por eso su físico). Sin fútbol, para no repetir Hyacinth Macaw.
+- Trabaja **entre semana** en la panadería; los fines de semana juega **boliche, golf y básquetbol** (por eso su físico). Sin fútbol, para no repetir Hyacinth Macaw.
 - En el video, sin decirlo en la letra: un **balón de básquetbol** junto a la puerta de la cocina, una **bola de boliche** recargada en los costales de harina y un **guante de golf** lleno de harina sobre la mesa.
 
 ## Producción (dirección final): película romántica de los 90
@@ -183,3 +183,7 @@ Todo el instrumental suena como **la banda sonora de una comedia romántica de c
 - Textura: cálida, con un poco de cinta y grano, como un CD de soundtrack de 1999. Sin sintes modernos fríos.
 
 Prompt de estilo: `late-90s romantic comedy movie soundtrack pop, bright 12-string acoustic guitars, warm bass, soft drums with tambourine, sweeping warm strings, Wurlitzer electric piano, glockenspiel sparkle, ooh backing vocals, French accordion and gypsy jazz guitar accents, key change final chorus, sweet breathy female vocal, nostalgic, cinematic, tender, playful, 100 BPM`
+
+## Estación: otoño (decisión de Gabriel)
+Chef's Kiss pasa **todo en otoño**: la cosecha de trigo en Borgoña (octubre), la panadería de París y Zúrich en noviembre, con la primera escarcha en el norte. **Nada de nieve ni de diciembre**, para no repetir el invierno de Seen y TEA.
+**Línea del tiempo:** TEA (fin del invierno, ~20 de marzo) → **seis meses después** → Chef's Kiss (otoño). En TEA hay deseo y una invitación; en Chef's Kiss, para la cosecha, ya están enamorados.

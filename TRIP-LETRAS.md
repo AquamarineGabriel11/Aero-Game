@@ -337,7 +337,7 @@ It's just tea.
 I leave my propina under the teacup —
 a wrinkled bill that still smells like the river, cherry on it…
 two cucumbers on the saucer, like I was never here,
-stilettos back on… and the snow again.
+stilettos back on… the snow is gone — it's spring.
 (spoken, soft, smiling)
 Like… it was just tea…
 okay — maybe the pressure on my tits…
@@ -423,12 +423,12 @@ la-la-la, piano piano,
 two kilos of flour — and I'm in love, oh no.
 
 [Bridge]
-(everything slows: accordion, snow against the glass, a fork on a plate)
-Zürich in December, one pot, two forks,
+(everything slows: accordion, autumn rain against the glass, a fork on a plate)
+Zürich in November, one pot, two forks,
 drop your bread in the cheese and you owe a kiss —
 so I drop it, drop it, drop it.
 Lindors on the marble — hard outside, soft inside, just like you.
-Up north, the windows white with frost,
+Up north, the first frost on the glass,
 waffles shaped like hearts,
 we raise our glasses like they do up there —
 eyes locked, and you never look away… (purr)

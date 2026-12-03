@@ -1016,13 +1016,13 @@ no apaguen la radio.
 
 ### TEA — letra (v15: el paraíso en una taza · slow jam adulto y sensual) · Explicit
 
-**TRIP · Track 03 · 🇩🇪 Germany (Berlín · BER) · Bali dentro de Berlín · R&B slow jam adulto y sensual · ~2:15 (corta)**
+**TRIP · Track 03 · 🇩🇪 Germany (Berlín · BER) · fin del invierno, ~20 de marzo · Bali dentro de Berlín · R&B slow jam adulto y sensual · ~2:15 (corta)**
 **Concepto (idea de Gabriel):** *el paraíso en una taza de té.* Ella flota desnuda en una **taza gigante de porcelana llena de té de manzanilla** y flores, con **pepinos en los ojos**, vapor por todos lados, mientras unas manos le dan **masaje con aceites de lavanda y romero**. Suave, relajante… y sensual. Un beso de ángel.
 Versiones anteriores guardadas: `archivo/tea-v13-cafe.md` (el café) y `archivo/tea-v14-sauna.md` (la sauna).
 
 #### La historia
 Domingo en la mañana en Berlín; las campanas suenan lento. Ella deja sus stilettos **y el mundo entero** en la nieve, en la puerta de un spa y se mete en **una taza de té del tamaño de un sueño**: **Kamillentee** (té de manzanilla) tibio hasta los labios, flores flotando encima. Con **pepinos en los ojos** no ve nada; solo siente el vapor y **cuatro manos sin nombre** (masaje a cuatro manos) que le esparcen **lavanda** en los hombros y **romero** por la espalda. *"Dime dónde lo quieres…" — "…donde tú quieras."*
-Uno de ellos huele a **pan recién hecho**… en domingo: es **el panadero de Chef's Kiss** en su día libre. Cuando se va el vapor, le susurra *"five a.m.… viens avec moi"*. Ella deja la propina bajo la taza y **los dos pepinos en el platito, como si nunca hubiera estado ahí**; se pone los stilettos y sale otra vez a la nieve. Si alguien pregunta: *"it was just tea"*.
+Uno de ellos huele a **pan recién hecho**… en domingo: es **el panadero de Chef's Kiss** en su día libre. Cuando se va el vapor, le susurra *"five a.m.… viens avec moi"*. Ella deja la propina bajo la taza y **los dos pepinos en el platito, como si nunca hubiera estado ahí**; se pone los stilettos y sale… **y ya no hay nieve: es primavera.** Si alguien pregunta: *"it was just tea"*.
 Personajes **adultos**; todo es deseado por ella.
 
 ```text
@@ -1114,7 +1114,7 @@ It's just tea.
 I leave my propina under the teacup —
 a wrinkled bill that still smells like the river, cherry on it…
 two cucumbers on the saucer, like I was never here,
-stilettos back on… and the snow again.
+stilettos back on… the snow is gone — it's spring.
 (spoken, soft, smiling)
 Like… it was just tea…
 okay — maybe the pressure on my tits…
@@ -1189,7 +1189,7 @@ cuando se fue el vapor, me susurró "ven conmigo". Solo es té.
 "A las cinco de la mañana…" "…ven conmigo." (viens avec moi)
 Dejo mi propina debajo de la taza: un billete arrugado que todavía huele al río, con cereza encima…
 dos pepinos en el platito, como si nunca hubiera estado aquí,
-me pongo los stilettos… y otra vez la nieve.
+me pongo los stilettos… ya no hay nieve: es primavera.
 (hablado, suave, sonriendo) Tipo… solo fue un té… bueno, tal vez la presión en mis tetas… Tschüss (adiós).
 ```
 
@@ -1233,7 +1233,7 @@ El té **se oscurece mientras reposa**: de manzanilla clarita a ámbar. Así va 
 - **Más Alemania:** *Kamillentee* en el verso 1 y la regla real del té del norte: *"they say up north you never stir the tea, / so don't move, baby… let it steep in me."*
 - **Final nuevo:** adiós al *checkmate* (venía del café y ya no tenía sentido) y al *"I hate the heat"* (chocaba con el paraíso). Ahora: *"two cucumbers on the saucer, like I was never here, / stilettos back on… and the snow again"* y *"Like… it was just tea… okay — maybe the pressure on my tits… Tschüss."*
 - **Rimas arregladas:** *slow / snow* y *back / coming back*.
-- **Abre y cierra en la nieve:** deja el mundo en la nieve al entrar y regresa a la nieve al salir.
+- **Del invierno a la primavera (decisión de Gabriel):** TEA pasa **el último domingo de invierno, alrededor del 20 de marzo** (el equinoccio, cuando empieza la primavera). Entra con la última nieve y sale cuando ya es primavera: *"stilettos back on… the snow is gone — it's spring."*
 
 #### Qué cambió de v14 a v15
 - **Adiós al "click, click"** (sonaba genérico) y al sonido robótico/hyperpop: ahora todo es **suave, flotando, de spa**.
@@ -1249,7 +1249,7 @@ El té **se oscurece mientras reposa**: de manzanilla clarita a ámbar. Así va 
 
 #### Video (sin caras · solo adultos · nada explícito)
 - **La taza gigante** de porcelana craquelada en medio de un cuarto blanco lleno de vapor; flores de manzanilla flotando; **vista desde arriba** como la foto de tu moodboard.
-- **Planos clave:** los stilettos en la puerta · el pie entrando al té · los pepinos · aceite de lavanda cayendo en cámara lenta · ramitas de romero · **manos sobre hombros y espalda**, siempre entre vapor · burbujas · el labial cereza en el borde de la taza · el billete con la marca de cereza · **los dos pepinos en el platito** · los stilettos pisando la nieve al salir.
+- **Planos clave:** los stilettos en la puerta · el pie entrando al té · los pepinos · aceite de lavanda cayendo en cámara lenta · ramitas de romero · **manos sobre hombros y espalda**, siempre entre vapor · burbujas · el labial cereza en el borde de la taza · el billete con la marca de cereza · **los dos pepinos en el platito** · los stilettos saliendo a la calle: la nieve ya se derritió y hay sol de primavera.
 - **Final:** el vapor cruza la pantalla → la cocina de la panadería de **Chef's Kiss**, 5 a.m. → *miau*.
 
 #### Color de TEA: manzanilla (decisión de Gabriel)
@@ -1279,7 +1279,7 @@ El té **se oscurece mientras reposa**: de manzanilla clarita a ámbar. Así va 
 
 ### CHEF'S KISS — letra (v7: icónica y pegajosa)
 
-**TRIP · Track 04 · Burgundy → París · Zúrich · el norte**
+**TRIP · Track 04 · Burgundy → París · Zúrich · el norte · otoño (septiembre–noviembre)**
 **Pop romántico retro** (inspiración de vibra: *Moonlit Floor* de LISA y las canciones de amor de finales de los 90) · ~100 BPM
 Idiomas: ~70% inglés · ~30% francés e italiano (las tradiciones de Suiza y Noruega se cuentan en inglés)
 
@@ -1357,12 +1357,12 @@ la-la-la, piano piano,
 two kilos of flour — and I'm in love, oh no.
 
 [Bridge]
-(everything slows: accordion, snow against the glass, a fork on a plate)
-Zürich in December, one pot, two forks,
+(everything slows: accordion, autumn rain against the glass, a fork on a plate)
+Zürich in November, one pot, two forks,
 drop your bread in the cheese and you owe a kiss —
 so I drop it, drop it, drop it.
 Lindors on the marble — hard outside, soft inside, just like you.
-Up north, the windows white with frost,
+Up north, the first frost on the glass,
 waffles shaped like hearts,
 we raise our glasses like they do up there —
 eyes locked, and you never look away… (purr)
@@ -1449,7 +1449,7 @@ Referencias visuales: pan rústico, harina y trigo, suéteres de punto color cre
 
 #### El chef (personaje)
 - Chico francés joven, bigote y barba finos, brazos fuertes con venas marcadas (referencia: foto de antebrazo sobre piedra).
-- Trabaja **entre semana** en el café-panadería; los fines de semana juega **boliche, golf y básquetbol** (por eso su físico). Sin fútbol, para no repetir Hyacinth Macaw.
+- Trabaja **entre semana** en la panadería; los fines de semana juega **boliche, golf y básquetbol** (por eso su físico). Sin fútbol, para no repetir Hyacinth Macaw.
 - En el video, sin decirlo en la letra: un **balón de básquetbol** junto a la puerta de la cocina, una **bola de boliche** recargada en los costales de harina y un **guante de golf** lleno de harina sobre la mesa.
 
 #### Producción (dirección final): película romántica de los 90
@@ -1462,6 +1462,10 @@ Todo el instrumental suena como **la banda sonora de una comedia romántica de c
 - Textura: cálida, con un poco de cinta y grano, como un CD de soundtrack de 1999. Sin sintes modernos fríos.
 
 Prompt de estilo: `late-90s romantic comedy movie soundtrack pop, bright 12-string acoustic guitars, warm bass, soft drums with tambourine, sweeping warm strings, Wurlitzer electric piano, glockenspiel sparkle, ooh backing vocals, French accordion and gypsy jazz guitar accents, key change final chorus, sweet breathy female vocal, nostalgic, cinematic, tender, playful, 100 BPM`
+
+#### Estación: otoño (decisión de Gabriel)
+Chef's Kiss pasa **todo en otoño**: la cosecha de trigo en Borgoña (octubre), la panadería de París y Zúrich en noviembre, con la primera escarcha en el norte. **Nada de nieve ni de diciembre**, para no repetir el invierno de Seen y TEA.
+**Línea del tiempo:** TEA (fin del invierno, ~20 de marzo) → **seis meses después** → Chef's Kiss (otoño). En TEA hay deseo y una invitación; en Chef's Kiss, para la cosecha, ya están enamorados.
 
 ---
 
@@ -2963,6 +2967,14 @@ Brújula general: el álbum **Addison** de Addison Rae. Pop etéreo y brillante,
 - **Seen:** hombre (Gabriel). La versión de ella es para el feat (`seen-demo/seen-ella-lyrics.md`).
 - **CeRVeDRiLo:** hombre **y** mujer (canción de club, para que bailen todos). Empieza un hombre (el locutor).
   - Locutor y Verse 1: hombre · Hook 1: el corillo · Verse 2: hombre · Pre-Chorus: mujer · Coros y post-coros: los dos + corillo · La Cubeta: corillo · Verse 3: hombre · Rap: mujer (*"look, my thong"*) · Glitch Break y Drop Final: los dos · Outro: mujer (*"obrigada"* es como lo dice una mujer; un hombre diría *"obrigado"*) · Outro final: locutor.
+
+#### Línea del tiempo de las estaciones (decisión de Gabriel)
+| Canción | Estación | Cuándo |
+|---|---|---|
+| 01 Seen | Invierno | Tokio en invierno, niebla |
+| 03 TEA | Fin del invierno → primavera | Último domingo de invierno, ~20 de marzo (equinoccio) |
+| 04 Chef's Kiss | Otoño | Cosecha de octubre en Borgoña → París → Zúrich en noviembre |
+TEA → Chef's Kiss: pasan **seis meses**. El video de Chef's Kiss puede abrir con el texto *"6 meses después"*.
 ### TRIP — todas las letras · GABRIEL
 
 ```

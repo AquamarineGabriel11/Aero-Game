@@ -184,3 +184,11 @@ Brújula general: el álbum **Addison** de Addison Rae. Pop etéreo y brillante,
 - **Seen:** hombre (Gabriel). La versión de ella es para el feat (`seen-demo/seen-ella-lyrics.md`).
 - **CeRVeDRiLo:** hombre **y** mujer (canción de club, para que bailen todos). Empieza un hombre (el locutor).
   - Locutor y Verse 1: hombre · Hook 1: el corillo · Verse 2: hombre · Pre-Chorus: mujer · Coros y post-coros: los dos + corillo · La Cubeta: corillo · Verse 3: hombre · Rap: mujer (*"look, my thong"*) · Glitch Break y Drop Final: los dos · Outro: mujer (*"obrigada"* es como lo dice una mujer; un hombre diría *"obrigado"*) · Outro final: locutor.
+
+## Línea del tiempo de las estaciones (decisión de Gabriel)
+| Canción | Estación | Cuándo |
+|---|---|---|
+| 01 Seen | Invierno | Tokio en invierno, niebla |
+| 03 TEA | Fin del invierno → primavera | Último domingo de invierno, ~20 de marzo (equinoccio) |
+| 04 Chef's Kiss | Otoño | Cosecha de octubre en Borgoña → París → Zúrich en noviembre |
+TEA → Chef's Kiss: pasan **seis meses**. El video de Chef's Kiss puede abrir con el texto *"6 meses después"*.

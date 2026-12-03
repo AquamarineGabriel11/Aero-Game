@@ -1,12 +1,12 @@
 # TEA — letra (v15: el paraíso en una taza · slow jam adulto y sensual) · Explicit
 
-**TRIP · Track 03 · 🇩🇪 Germany (Berlín · BER) · Bali dentro de Berlín · R&B slow jam adulto y sensual · ~2:15 (corta)**
+**TRIP · Track 03 · 🇩🇪 Germany (Berlín · BER) · fin del invierno, ~20 de marzo · Bali dentro de Berlín · R&B slow jam adulto y sensual · ~2:15 (corta)**
 **Concepto (idea de Gabriel):** *el paraíso en una taza de té.* Ella flota desnuda en una **taza gigante de porcelana llena de té de manzanilla** y flores, con **pepinos en los ojos**, vapor por todos lados, mientras unas manos le dan **masaje con aceites de lavanda y romero**. Suave, relajante… y sensual. Un beso de ángel.
 Versiones anteriores guardadas: `archivo/tea-v13-cafe.md` (el café) y `archivo/tea-v14-sauna.md` (la sauna).
 
 ## La historia
 Domingo en la mañana en Berlín; las campanas suenan lento. Ella deja sus stilettos **y el mundo entero** en la nieve, en la puerta de un spa y se mete en **una taza de té del tamaño de un sueño**: **Kamillentee** (té de manzanilla) tibio hasta los labios, flores flotando encima. Con **pepinos en los ojos** no ve nada; solo siente el vapor y **cuatro manos sin nombre** (masaje a cuatro manos) que le esparcen **lavanda** en los hombros y **romero** por la espalda. *"Dime dónde lo quieres…" — "…donde tú quieras."*
-Uno de ellos huele a **pan recién hecho**… en domingo: es **el panadero de Chef's Kiss** en su día libre. Cuando se va el vapor, le susurra *"five a.m.… viens avec moi"*. Ella deja la propina bajo la taza y **los dos pepinos en el platito, como si nunca hubiera estado ahí**; se pone los stilettos y sale otra vez a la nieve. Si alguien pregunta: *"it was just tea"*.
+Uno de ellos huele a **pan recién hecho**… en domingo: es **el panadero de Chef's Kiss** en su día libre. Cuando se va el vapor, le susurra *"five a.m.… viens avec moi"*. Ella deja la propina bajo la taza y **los dos pepinos en el platito, como si nunca hubiera estado ahí**; se pone los stilettos y sale… **y ya no hay nieve: es primavera.** Si alguien pregunta: *"it was just tea"*.
 Personajes **adultos**; todo es deseado por ella.
 
 ```text
@@ -98,7 +98,7 @@ It's just tea.
 I leave my propina under the teacup —
 a wrinkled bill that still smells like the river, cherry on it…
 two cucumbers on the saucer, like I was never here,
-stilettos back on… and the snow again.
+stilettos back on… the snow is gone — it's spring.
 (spoken, soft, smiling)
 Like… it was just tea…
 okay — maybe the pressure on my tits…
@@ -173,7 +173,7 @@ cuando se fue el vapor, me susurró "ven conmigo". Solo es té.
 "A las cinco de la mañana…" "…ven conmigo." (viens avec moi)
 Dejo mi propina debajo de la taza: un billete arrugado que todavía huele al río, con cereza encima…
 dos pepinos en el platito, como si nunca hubiera estado aquí,
-me pongo los stilettos… y otra vez la nieve.
+me pongo los stilettos… ya no hay nieve: es primavera.
 (hablado, suave, sonriendo) Tipo… solo fue un té… bueno, tal vez la presión en mis tetas… Tschüss (adiós).
 ```
 
@@ -217,7 +217,7 @@ El té **se oscurece mientras reposa**: de manzanilla clarita a ámbar. Así va 
 - **Más Alemania:** *Kamillentee* en el verso 1 y la regla real del té del norte: *"they say up north you never stir the tea, / so don't move, baby… let it steep in me."*
 - **Final nuevo:** adiós al *checkmate* (venía del café y ya no tenía sentido) y al *"I hate the heat"* (chocaba con el paraíso). Ahora: *"two cucumbers on the saucer, like I was never here, / stilettos back on… and the snow again"* y *"Like… it was just tea… okay — maybe the pressure on my tits… Tschüss."*
 - **Rimas arregladas:** *slow / snow* y *back / coming back*.
-- **Abre y cierra en la nieve:** deja el mundo en la nieve al entrar y regresa a la nieve al salir.
+- **Del invierno a la primavera (decisión de Gabriel):** TEA pasa **el último domingo de invierno, alrededor del 20 de marzo** (el equinoccio, cuando empieza la primavera). Entra con la última nieve y sale cuando ya es primavera: *"stilettos back on… the snow is gone — it's spring."*
 
 ## Qué cambió de v14 a v15
 - **Adiós al "click, click"** (sonaba genérico) y al sonido robótico/hyperpop: ahora todo es **suave, flotando, de spa**.
@@ -233,7 +233,7 @@ El té **se oscurece mientras reposa**: de manzanilla clarita a ámbar. Así va 
 
 ## Video (sin caras · solo adultos · nada explícito)
 - **La taza gigante** de porcelana craquelada en medio de un cuarto blanco lleno de vapor; flores de manzanilla flotando; **vista desde arriba** como la foto de tu moodboard.
-- **Planos clave:** los stilettos en la puerta · el pie entrando al té · los pepinos · aceite de lavanda cayendo en cámara lenta · ramitas de romero · **manos sobre hombros y espalda**, siempre entre vapor · burbujas · el labial cereza en el borde de la taza · el billete con la marca de cereza · **los dos pepinos en el platito** · los stilettos pisando la nieve al salir.
+- **Planos clave:** los stilettos en la puerta · el pie entrando al té · los pepinos · aceite de lavanda cayendo en cámara lenta · ramitas de romero · **manos sobre hombros y espalda**, siempre entre vapor · burbujas · el labial cereza en el borde de la taza · el billete con la marca de cereza · **los dos pepinos en el platito** · los stilettos saliendo a la calle: la nieve ya se derritió y hay sol de primavera.
 - **Final:** el vapor cruza la pantalla → la cocina de la panadería de **Chef's Kiss**, 5 a.m. → *miau*.
 
 ## Color de TEA: manzanilla (decisión de Gabriel)
