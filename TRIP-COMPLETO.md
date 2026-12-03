@@ -1030,10 +1030,10 @@ TEA (Explicit)
 TRIP · Track 03 · BER
 
 [Intro]
-(water drops into a giant porcelain cup. soft steam. a harp.)
+(water drops into a giant porcelain cup, soft steam, warm Rhodes.)
 (low, husky, almost whispered)
 Kamille… Lavendel… Rosmarin…
-(soft, slowed, dreamy)
+(low, slow, sultry)
 Heiß. Süß. Nass. Kuss.
 
 [Verse 1]
@@ -1087,7 +1087,7 @@ lavender, rosemary, hands I'll never see,
 it's just tea… baby, it's just tea.
 
 [Bridge: the angel part]
-(everything floats: harp, choir, water)
+(the beat drops out: only Rhodes, bass and water)
 Steam like heaven, I'm an angel in white,
 a chamomile halo, a devil's appetite,
 keep me like the water inside amethyst —
@@ -1100,7 +1100,7 @@ I just need to feel…
 …everything.
 
 [Final Chorus]
-(everything blooms back, choir on top)
+(the full groove returns, low harmonies)
 It's just tea… it's just tea,
 that's what I'll say when they ask about me,
 okay, okay… I'll spill the tea:
