@@ -1014,21 +1014,20 @@ no apaguen la radio.
 
 ## 03 · TEA
 
-### TEA — letra (v12: manzanilla, lavanda y Alemania · hot + angelical) · Explicit
+### TEA — letra (v13: corta · hot + angelical · manzanilla, lavanda, cereza y amatista) · Explicit
 
-**TRIP · Track 03 · 🇩🇪 Germany (Berlín · BER) · pop-R&B sensual + hyperpop suave + coro angelical · ~2:50**
-Caliente por dentro, angelical por fuera: **blanco nube, manzanilla, lavanda y luz dorada**. Sigue siendo sensual y rara, pero ahora con un toque de ángel.
+**TRIP · Track 03 · 🇩🇪 Germany (Berlín · BER) · pop-R&B sensual + hyperpop suave + coro angelical · ~2:30 (corta, como se usan ahora)**
+Caliente por dentro, angelical por fuera: **blanco nube, manzanilla, lavanda, luz dorada… y un solo color oscuro: la cereza del labial.**
 
 ```text
 TEA (Explicit)
 TRIP · Track 03 · BER
 
 [Intro]
-(stiletto heels on a light wooden floor. a glass teapot hums. steam rising soft, like a choir.)
+(stiletto heels on a wooden floor. a glass teapot. steam rising soft, like a choir.)
 (airy, angelic, almost whispered)
-Kamille… Lavendel…
+Kamille… Lavendel… Kirsch…
 (pitched, robotic)
-Hot. Wet. Sweet. Steep.
 Hot. Wet. Sweet. Steep.
 
 [Chorus]
@@ -1068,7 +1067,7 @@ three cups or nothing, that's the law for me-me-me,
 I love making this TEA-TEA-TEA.
 
 [Post-Chorus]
-(glossy, bubbly, plastic — the part that won't leave your head)
+(glossy, bubbly, plastic)
 In, out, in, out (tea, tea, tea),
 dip it, dip it, drip it all on me, me, me,
 in, out, let it steep (tea, tea, tea),
@@ -1076,57 +1075,33 @@ three minutes in, and he's all me.
 (a soft choir, far away) Engel… Engel…
 
 [Verse 2]
-He never asks me what I want, he pours me what I need,
-lavender in a glass pot, blooming slow like a dream,
-a warm Brötchen in his palm — "squeeze it, it's on me" —
-lipstick on the rim, lipstick on his collar, let the whole café see.
-"Milk first or after?" — "After. Always after. Then again."
+Lavender smoke in an amethyst glass,
+cherry on the rim, cherry on his collar — let the whole café ask,
+a warm Brötchen in his palm — "squeeze it, it's on me,"
 "Na, Süße?" — sweet is the sugar, baby… I'm the heat,
-Thursday I brought my friends — "Who's the chef? Who made this?"
-I just lick the spoon… and I let them guess.
-(the camera holds on his cup, the hot water turning gold)
-He walked in clear like water —
-now he's my color, my flavor, my name.
+my friends ask "who's the chef?" — I just lick the spoon and let them guess,
+he walked in clear like water… now he's my color, my flavor, my name.
 
 [Pre-Chorus 2]
 Come and taste this tea,
-put your lips where my lipstick used to be,
+put your lips where my cherry used to be,
 burn your tongue a little — that's the fee,
 don't pull it out too soon… let it steep in me.
 
-[Chorus]
-I love making this TEA-TEA-TEA,
-Kluntje cracking, only just for me-me-me,
-cream like a Wolke — don't stir it, please-please-please,
-chamomile, lavender, down to my knees-knees-knees,
-three cups or nothing, that's the law for me-me-me,
-(spell it!) T-E-A, (again!) T-E-A,
-I love making this TEA-TEA-TEA.
-
-[Post-Chorus]
-In, out, in, out (tea, tea, tea),
-dip it, dip it, drip it all on me, me, me,
-in, out, let it steep (tea, tea, tea),
-three minutes in, and he's all me.
-(a soft choir, closer) Engel… Engel…
-
 [Bridge: the angel part]
-(everything floats: harp, airy choir, golden light through white curtains)
+(harp, airy angelic choir, sunlight through white curtains)
 Sunlight through the curtain lace,
-gold on my shoulders, gold on your face,
 an angel in white… with a devil's taste,
-Kamille for the nerves, Lavendel for sleep,
-but nobody's sleeping… and nobody's sweet.
-(the spoon on the cup sped up into a machine)
-"You know what the spoon means?" — "Tell me. I'm all ears."
-"If you leave it in, you're done." — "Then, chef… leave it right here."
-Kluntje on my tongue — hear it crack, watch it go,
-I suck the honey off the spoon — he drops the tray, porcelain everywhere.
-Sugar on my ass — suck it off, every grain.
+keep me like the water inside amethyst —
+a million years… and still wet.
+(the spoon on the cup, sped up into a machine)
+"You know what the spoon means?" — "If you leave it in, you're done."
+"Then, chef… leave it right here."
+Kirsch on my tongue — I suck the honey off the spoon, he drops the tray,
+sugar on my ass — suck it off, every grain.
 (pitched up, almost a machine)
 Hot. Wet. Sweet. Steep.
 Crack me like a Kluntje.
-Hot. Wet. Sweet. Steep.
 Pour. Pour. Pour.
 I never, never leave it in…
 (silence)
@@ -1144,38 +1119,25 @@ okay, okay, I'll spill the tea:
 the last receipt just says "come with me."
 T-E-A.
 
-[Post-Chorus]
-In, out, in, out (tea, tea, tea),
-dip it, dip it, drip it all on me, me, me,
-hot, hot, hot (tea, tea, tea),
-don't blow on it — come to me.
-
 [Outro]
 (his voice, soft, almost whispered)
-"Flip it over…"
-"…viens avec moi."
-(you smile, slide your sunglasses back on)
-sip…
+"Flip it over…" "…viens avec moi."
 I leave my propina under the saucer —
-a wrinkled bill that still smells like the river,
-my lipstick on it…
-(the cup squeaks one last time)
+a wrinkled bill that still smells like the river, cherry on it…
 (a stiletto heel turns on the floor)
 checkmate.
 (spoken, bored, stilettos clicking away)
-Like… I hate the tea —
-the pressure on my tits…
+Like… I hate the tea — the pressure on my tits…
 Tschüss.
-(stiletto heels fade out. one last church bell.)
+(heels fade out, one last church bell)
 ```
 
 #### Traducción al español (para entender, no para cantar)
 
 ```text
 [Intro]
-(tacones en un piso de madera clara; una tetera de vidrio; vapor suave como un coro)
-Manzanilla… Lavanda…
-Caliente. Mojado. Dulce. Reposando. (x2)
+Manzanilla… Lavanda… Cereza…
+Caliente. Mojado. Dulce. Reposando.
 
 [Coro]
 Me encanta preparar este TÉ-TÉ-TÉ,
@@ -1207,52 +1169,44 @@ Adentro, afuera, adentro, afuera (té, té, té),
 mójalo, mójalo, escúrrelo todo sobre mí,
 adentro, afuera, déjalo reposar (té, té, té),
 tres minutos dentro, y ya es todo mío.
-(un coro suave, a lo lejos) Ángel… ángel…
+(coro suave) Ángel… ángel…
 
 [Verso 2]
-Nunca me pregunta qué quiero, me sirve lo que necesito,
-lavanda en una tetera de vidrio, abriéndose lento como un sueño,
+Humo de lavanda en un vaso de amatista,
+cereza en el borde, cereza en su cuello: que todo el café pregunte,
 un Brötchen calientito en su mano: "apriétalo, yo invito",
-labial en el borde, labial en su cuello de camisa, que lo vea todo el café.
-"¿La leche antes o después?" — "Después. Siempre después. Y otra vez."
 "¿Qué tal, dulzura?" — dulce es el azúcar, baby… yo soy el calor,
-el jueves traje a mis amigas: "¿Quién es el chef? ¿Quién hizo esto?"
-Yo solo lamo la cuchara… y dejo que adivinen.
-Él entró transparente como el agua;
-ahora tiene mi color, mi sabor, mi nombre.
+mis amigas preguntan "¿quién es el chef?"; yo lamo la cuchara y dejo que adivinen,
+él entró transparente como el agua… ahora tiene mi color, mi sabor, mi nombre.
 
 [Pre-Coro 2]
 Ven y prueba este té,
-pon tus labios donde estuvo mi labial,
+pon tus labios donde estuvo mi cereza,
 quémate un poco la lengua, ese es el precio,
 no la saques tan pronto… déjala reposar en mí.
 
 [Puente: la parte del ángel]
 La luz del sol entre el encaje de la cortina,
-oro en mis hombros, oro en tu cara,
 un ángel de blanco… con gusto de diablo,
-manzanilla para los nervios, lavanda para dormir,
-pero nadie está durmiendo… y nadie es dulce.
-"¿Sabes qué significa la cuchara?" — "Dime. Soy todo oídos."
-"Si la dejas dentro, ya terminaste." — "Entonces, chef… déjala aquí."
-Un Kluntje en mi lengua: oye cómo truena, mira cómo se va,
-chupo la miel de la cuchara y a él se le cae la charola: porcelana por todos lados.
-Azúcar en mi trasero: chúpala toda, hasta el último grano.
+guárdame como el agua dentro de la amatista:
+un millón de años… y sigo mojada.
+"¿Sabes qué significa la cuchara?" — "Si la dejas dentro, ya terminaste."
+"Entonces, chef… déjala aquí."
+Cereza en mi lengua; chupo la miel de la cuchara y a él se le cae la charola,
+azúcar en mi trasero: chúpala toda, hasta el último grano.
 Caliente. Mojado. Dulce. Reposando.
 Rómpeme como un Kluntje.
-Caliente. Mojado. Dulce. Reposando.
 Sirve. Sirve. Sirve.
 Nunca, nunca la dejo dentro…
 …a menos que me lo pidas bonito.
 
 [Coro Final]
 (igual) … está bien, está bien, voy a soltar el chisme:
-el último recibo solo dice "ven conmigo".
-T-E-A.
+el último recibo solo dice "ven conmigo". T-E-A.
 
 [Outro]
-"Voltéalo…" / "…ven conmigo." (viens avec moi) / sorbo…
-Dejo mi propina debajo del platito: un billete arrugado que todavía huele al río, con mi labial…
+"Voltéalo…" "…ven conmigo." (viens avec moi)
+Dejo mi propina debajo del platito: un billete arrugado que todavía huele al río, con cereza encima…
 (el tacón gira) jaque mate.
 (hablado, aburrida, yéndose) Tipo… odio el té, la presión en mis tetas… Tschüss (adiós).
 ```
@@ -1263,9 +1217,18 @@ Dejo mi propina debajo del platito: un billete arrugado que todavía huele al r�
 - **Domingo en Berlín:** las tiendas cierran los domingos por ley; abren los cafés y las panaderías. Las **campanas de la iglesia** suenan en la mañana.
 - **Brötchen:** el pan de desayuno alemán. **Na, Süße?** = "¿qué tal, dulzura?" (coqueto, de Berlín). **Tschüss** = "adiós".
 
-**Pronunciación:** Kamille → ka-MI-le · Lavendel → la-VEN-del · Kluntje → KLUNT-ye · Wolke → VOL-ke (nube) · Engel → EN-guel (ángel) · Na, Süße? → na, SÜ-se · Tschüss → chüs
+- **Kirsch (cereza):** la cereza es de las frutas más alemanas: está en la **Schwarzwälder Kirschtorte** (el pastel Selva Negra). En TEA es **el labial**: *"cherry on the rim, cherry on his collar"*.
+- **La amatista ahumada** (la piedra del moodboard): cuarzo con amatista y humo, como los de Brandberg, que a veces guardan **burbujas de agua de millones de años** adentro. De ahí sale *"keep me like the water inside amethyst — / a million years… and still wet"*: bonito y hot a la vez.
+
+**Pronunciación:** Kirsch → kirsh · Kamille → ka-MI-le · Lavendel → la-VEN-del · Kluntje → KLUNT-ye · Wolke → VOL-ke (nube) · Engel → EN-guel (ángel) · Na, Süße? → na, SÜ-se · Tschüss → chüs
 
 **Juegos de palabras:** "spill the tea" = contar el chisme · "check" = la cuenta y "jaque" · "steep" = dejar reposar (suena a *deep*) · "in, out" = meter y sacar la bolsita de té… o no · **la cuchara dentro = ya terminaste** (regla real de Frisia Oriental).
+
+#### Qué cambió en v13 (corta)
+- **Más corta:** se quitaron un coro completo con su post-coro y el post-coro final; el verso 2 bajó de 10 a 6 líneas y el puente quedó más directo. Es más o menos **20% más corta** que la versión que dio 2:28.
+- **Cereza:** *"Kirsch…"* en el intro, *"cherry on the rim, cherry on his collar"*, *"put your lips where my cherry used to be"*, *"Kirsch on my tongue"* y la propina *"cherry on it"*.
+- **Amatista:** *"lavender smoke in an amethyst glass"* y *"keep me like the water inside amethyst — a million years… and still wet."*
+- Se queda todo lo caliente: *"Hot. Wet. Sweet. Steep."*, *"on their knees"*, *"put your mouth on it"*, la cuchara, el azúcar, *checkmate* y *the pressure on my tits*.
 
 #### Qué cambió de v11 a v12
 | Antes (v11) | Ahora (v12) |

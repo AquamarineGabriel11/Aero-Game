@@ -253,11 +253,10 @@ TEA (Explicit)
 TRIP · Track 03 · BER
 
 [Intro]
-(stiletto heels on a light wooden floor. a glass teapot hums. steam rising soft, like a choir.)
+(stiletto heels on a wooden floor. a glass teapot. steam rising soft, like a choir.)
 (airy, angelic, almost whispered)
-Kamille… Lavendel…
+Kamille… Lavendel… Kirsch…
 (pitched, robotic)
-Hot. Wet. Sweet. Steep.
 Hot. Wet. Sweet. Steep.
 
 [Chorus]
@@ -297,7 +296,7 @@ three cups or nothing, that's the law for me-me-me,
 I love making this TEA-TEA-TEA.
 
 [Post-Chorus]
-(glossy, bubbly, plastic — the part that won't leave your head)
+(glossy, bubbly, plastic)
 In, out, in, out (tea, tea, tea),
 dip it, dip it, drip it all on me, me, me,
 in, out, let it steep (tea, tea, tea),
@@ -305,57 +304,33 @@ three minutes in, and he's all me.
 (a soft choir, far away) Engel… Engel…
 
 [Verse 2]
-He never asks me what I want, he pours me what I need,
-lavender in a glass pot, blooming slow like a dream,
-a warm Brötchen in his palm — "squeeze it, it's on me" —
-lipstick on the rim, lipstick on his collar, let the whole café see.
-"Milk first or after?" — "After. Always after. Then again."
+Lavender smoke in an amethyst glass,
+cherry on the rim, cherry on his collar — let the whole café ask,
+a warm Brötchen in his palm — "squeeze it, it's on me,"
 "Na, Süße?" — sweet is the sugar, baby… I'm the heat,
-Thursday I brought my friends — "Who's the chef? Who made this?"
-I just lick the spoon… and I let them guess.
-(the camera holds on his cup, the hot water turning gold)
-He walked in clear like water —
-now he's my color, my flavor, my name.
+my friends ask "who's the chef?" — I just lick the spoon and let them guess,
+he walked in clear like water… now he's my color, my flavor, my name.
 
 [Pre-Chorus 2]
 Come and taste this tea,
-put your lips where my lipstick used to be,
+put your lips where my cherry used to be,
 burn your tongue a little — that's the fee,
 don't pull it out too soon… let it steep in me.
 
-[Chorus]
-I love making this TEA-TEA-TEA,
-Kluntje cracking, only just for me-me-me,
-cream like a Wolke — don't stir it, please-please-please,
-chamomile, lavender, down to my knees-knees-knees,
-three cups or nothing, that's the law for me-me-me,
-(spell it!) T-E-A, (again!) T-E-A,
-I love making this TEA-TEA-TEA.
-
-[Post-Chorus]
-In, out, in, out (tea, tea, tea),
-dip it, dip it, drip it all on me, me, me,
-in, out, let it steep (tea, tea, tea),
-three minutes in, and he's all me.
-(a soft choir, closer) Engel… Engel…
-
 [Bridge: the angel part]
-(everything floats: harp, airy choir, golden light through white curtains)
+(harp, airy angelic choir, sunlight through white curtains)
 Sunlight through the curtain lace,
-gold on my shoulders, gold on your face,
 an angel in white… with a devil's taste,
-Kamille for the nerves, Lavendel for sleep,
-but nobody's sleeping… and nobody's sweet.
-(the spoon on the cup sped up into a machine)
-"You know what the spoon means?" — "Tell me. I'm all ears."
-"If you leave it in, you're done." — "Then, chef… leave it right here."
-Kluntje on my tongue — hear it crack, watch it go,
-I suck the honey off the spoon — he drops the tray, porcelain everywhere.
-Sugar on my ass — suck it off, every grain.
+keep me like the water inside amethyst —
+a million years… and still wet.
+(the spoon on the cup, sped up into a machine)
+"You know what the spoon means?" — "If you leave it in, you're done."
+"Then, chef… leave it right here."
+Kirsch on my tongue — I suck the honey off the spoon, he drops the tray,
+sugar on my ass — suck it off, every grain.
 (pitched up, almost a machine)
 Hot. Wet. Sweet. Steep.
 Crack me like a Kluntje.
-Hot. Wet. Sweet. Steep.
 Pour. Pour. Pour.
 I never, never leave it in…
 (silence)
@@ -373,29 +348,17 @@ okay, okay, I'll spill the tea:
 the last receipt just says "come with me."
 T-E-A.
 
-[Post-Chorus]
-In, out, in, out (tea, tea, tea),
-dip it, dip it, drip it all on me, me, me,
-hot, hot, hot (tea, tea, tea),
-don't blow on it — come to me.
-
 [Outro]
 (his voice, soft, almost whispered)
-"Flip it over…"
-"…viens avec moi."
-(you smile, slide your sunglasses back on)
-sip…
+"Flip it over…" "…viens avec moi."
 I leave my propina under the saucer —
-a wrinkled bill that still smells like the river,
-my lipstick on it…
-(the cup squeaks one last time)
+a wrinkled bill that still smells like the river, cherry on it…
 (a stiletto heel turns on the floor)
 checkmate.
 (spoken, bored, stilettos clicking away)
-Like… I hate the tea —
-the pressure on my tits…
+Like… I hate the tea — the pressure on my tits…
 Tschüss.
-(stiletto heels fade out. one last church bell.)
+(heels fade out, one last church bell)
 ```
 
 ---
