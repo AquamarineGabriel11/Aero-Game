@@ -27,3 +27,12 @@ Regla: **nada de negro.**
 Son fotos de otras personas: se toma la vibra, no la foto. La tarjeta de Pantone (05) es solo referencia de color; el logo de Pantone no va en nada oficial.
 
 ![Moodboard completo](00-moodboard-completo.jpg)
+
+## El spa (17–29) — la vibra de TEA v15
+- **Las toallas (17, 19, 28, 29):** toalla gris al hombro, cabello mojado envuelto en blanco, toallas enrolladas y apiladas. El blanco nube de TEA hecho tela.
+- **Los masajistas (18, 21, 23):** el hombre en toalla blanca, el masaje en la frente con vapor y el masaje de espalda con luz baja. Son las *"four hands, no names"*: **en lo oficial, sin caras y solo adultos**.
+- **El ritual (20, 22, 25, 26):** mascarilla verde, flores y aceites al sol, agua con limón y **pepino**, flores flotando en un cuenco dorado.
+- **SPA DAY (24):** letras escritas en el vidrio empañado: idea para el **título del lyric video** (escribir *TEA* con el dedo en el vapor).
+- **La chica en la taza (27):** **la imagen exacta de TEA**: alguien dormida dentro de una taza de té gigante con vapor. Es obra de otro artista (está firmada): sirve de referencia, no se copia.
+
+**Ojo:** 17, 18 y 21 son fotos de personas reales: solo referencia de vibra. En el video oficial se recrea con modelos adultos y sin mostrar caras.
