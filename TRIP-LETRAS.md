@@ -253,110 +253,104 @@ TEA (Explicit)
 TRIP · Track 03 · BER
 
 [Intro]
-(stiletto heels on a wooden floor. a glass teapot. steam rising soft, like a choir.)
+(stiletto heels on wet tile… then kicked off. a wooden door closes. hot stones hiss.)
 (airy, angelic, almost whispered)
 Kamille… Lavendel… Kirsch…
 (pitched, robotic)
-Hot. Wet. Sweet. Steep.
-
-[Chorus]
-(Kluntje cracks in the cup, on the beat)
-I love making this TEA-TEA-TEA,
-Kluntje cracking, only just for me-me-me,
-cream like a Wolke — don't stir it, please-please-please,
-chamomile, lavender, down to my knees-knees-knees,
-three cups or nothing, that's the law for me-me-me,
-(spell it!) T-E-A, (again!) T-E-A,
-I love making this TEA-TEA-TEA.
+Heiß. Süß. Nass. Kuss.
 
 [Verse 1]
-(heel clicks keep the rhythm)
-Cloud-white dress, golden skin, nothing underneath,
-porcelain legs on a honey floor, chamomile between my teeth,
-Sunday in Berlin, everything's closed but this café,
-church bells are ringing — I didn't come here to pray,
-I cross 'em, uncross 'em, my stiletto swings — he spills the milk, he blames the cup,
-"How do you take it?" — "Hot. Wet. Filled right up."
-"You're not gonna stir it?" — "No. You stir me."
-"You always listen to strangers?" — "Only when they're on their knees."
+(heel clicks keep the rhythm, then only the stones)
+Sunday in Berlin, church bells, the whole city sleeps,
+I leave my stilettos at the door — click, click — and the heat runs deep,
+cloud-white towel, golden skin, nothing underneath,
+everybody's naked here, so nobody looks… but he.
+Sand in the hourglass, fifteen minutes on the wall,
+"First time?" — "No. First time with you, that's all."
+He pours the lavender on the stones — tsssss —
+and the whole room sighs… like a kiss.
 
 [Pre-Chorus]
-He brings the check face down, flour on his hand,
-check. Your move. Lick it off — understand?
-Hot, hot, hot — don't blow on it,
-hot, hot, hot — put your mouth on it.
+Rule number one: nobody leaves in the middle,
+rule number two: not a drop on the wood,
+rule number three: when he swings that towel…
+(silence)
+…I forget every rule.
 
 [Chorus]
-I love making this TEA-TEA-TEA,
-Kluntje cracking, only just for me-me-me,
-cream like a Wolke — don't stir it, please-please-please,
-chamomile, lavender, down to my knees-knees-knees,
-three cups or nothing, that's the law for me-me-me,
+(the towel swings, a wave of heat on the beat)
+Aufguss, Aufguss, pour it on me-me-me,
+lavender rising, chamomile in the steam-steam-steam,
+he swings that towel and the heat comes down on me-me-me,
+honey on my skin — Engelskuss — please-please-please,
 (spell it!) T-E-A, (again!) T-E-A,
-I love making this TEA-TEA-TEA.
+after the fire… the sweetest TEA-TEA-TEA.
 
 [Post-Chorus]
-(glossy, bubbly, plastic)
-In, out, in, out (tea, tea, tea),
-dip it, dip it, drip it all on me, me, me,
-in, out, let it steep (tea, tea, tea),
-three minutes in, and he's all me.
-(a soft choir, far away) Engel… Engel…
+(glossy, bubbly, plastic, an angel choir on top)
+Heiß, süß, nass… Kuss (Engel, Engel),
+heiß, süß, nass… Kuss (Engel, Engel),
+three rounds of fire, and I still want more…
+Engelskuss.
 
 [Verse 2]
-Lavender smoke in an amethyst glass,
-cherry on the rim, cherry on his collar — let the whole café ask,
-a warm Brötchen in his palm — "squeeze it, it's on me,"
-"Na, Süße?" — sweet is the sugar, baby… I'm the heat,
-my friends ask "who's the chef?" — I just lick the spoon and let them guess,
-he walked in clear like water… now he's my color, my flavor, my name.
+Round two — he brings the honey: "rub it in, it's how it's done,"
+my cherry on his neck, the hourglass melting like the sun,
+he smells like fresh bread… on a Sunday? Who is he?
+"Na, Süße?" — sweet is the honey, baby… I'm the heat.
+He walked in cold like the ice outside —
+now he's my color, my flavor, my name.
 
 [Pre-Chorus 2]
-Come and taste this tea,
-put your lips where my cherry used to be,
-burn your tongue a little — that's the fee,
-don't pull it out too soon… let it steep in me.
+Then the ice bucket, cold down my back,
+cold like a halo, hot like a slap,
+the whole room claps for the man with the towel —
+but I'm the one who made him sweat.
+
+[Chorus]
+Aufguss, Aufguss, pour it on me-me-me,
+lavender rising, chamomile in the steam-steam-steam,
+he swings that towel and the heat comes down on me-me-me,
+honey on my skin — Engelskuss — please-please-please,
+(spell it!) T-E-A, (again!) T-E-A,
+after the fire… the sweetest TEA-TEA-TEA.
 
 [Bridge: the angel part]
-(harp, airy angelic choir, sunlight through white curtains)
-Sunlight through the curtain lace,
-an angel in white, in stilettos… with a devil's taste,
+(harp, airy angelic choir, white steam, light through frosted glass)
+Steam like a cloud, I'm an angel in white,
+a halo of lavender, a devil's appetite,
 keep me like the water inside amethyst —
 a million years… and still wet.
-(the spoon on the cup, sped up into a machine)
-"You know what the spoon means?" — "If you leave it in, you're done."
-"Then, chef… leave it right here."
-Kirsch on my tongue — I suck the honey off the spoon, he drops the tray,
-sugar on my ass — suck it off, every grain.
+(the stones hiss, sped up into a machine)
+"If you leave in the middle, you lose." — "Then I'm staying… till the last drop."
+Kirsch on my tongue, honey down my spine —
 (pitched up, almost a machine)
-Hot. Wet. Sweet. Steep.
-Crack me like a Kluntje.
+Heiß. Süß. Nass. Kuss.
 Pour. Pour. Pour.
-I never, never leave it in…
+I never, never stay till the end…
 (silence)
-…unless you ask me nice.
+…unless you pour it nice.
 
 [Final Chorus]
 (everything slams back in, choir on top)
-I love making this TEA-TEA-TEA,
-Kluntje cracking, only just for me-me-me,
-cream like a Wolke — don't stir it, please-please-please,
-chamomile, lavender, down to my knees-knees-knees,
-three cups or nothing, that's the law for me-me-me,
-(spell it!) T-E-A, (again!) T-E-A,
+Aufguss, Aufguss, pour it on me-me-me,
+lavender rising, chamomile in the steam-steam-steam,
+he swings that towel and the heat comes down on me-me-me,
+honey on my skin — Engelskuss — please-please-please,
 okay, okay, I'll spill the tea:
-the last receipt just says "come with me."
+in the quiet room he whispers "come with me."
 T-E-A.
 
 [Outro]
+(the quiet room: a cup of chamomile, white robes, birds outside)
 (his voice, soft, almost whispered)
-"Flip it over…" "…viens avec moi."
-I leave my propina under the saucer —
+"Five a.m.…" "…viens avec moi."
+I leave my propina under the teacup —
 a wrinkled bill that still smells like the river, cherry on it…
-(a stiletto heel turns on the floor)
+(heels back on, one click)
 I turn on my stiletto… checkmate.
 (spoken, bored, stilettos clicking away)
-Like… I hate the tea — the pressure on my tits…
+Like… I hate the heat — the pressure on my tits…
 Tschüss.
 (heels fade out, one last church bell)
 ```
