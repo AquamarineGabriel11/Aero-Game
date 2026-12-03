@@ -185,10 +185,16 @@ Brújula general: el álbum **Addison** de Addison Rae. Pop etéreo y brillante,
 - **CeRVeDRiLo:** hombre **y** mujer (canción de club, para que bailen todos). Empieza un hombre (el locutor).
   - Locutor y Verse 1: hombre · Hook 1: el corillo · Verse 2: hombre · Pre-Chorus: mujer · Coros y post-coros: los dos + corillo · La Cubeta: corillo · Verse 3: hombre · Rap: mujer (*"look, my thong"*) · Glitch Break y Drop Final: los dos · Outro: mujer (*"obrigada"* es como lo dice una mujer; un hombre diría *"obrigado"*) · Outro final: locutor.
 
-## Línea del tiempo de las estaciones (decisión de Gabriel)
-| Canción | Estación | Cuándo |
-|---|---|---|
-| 01 Seen | Invierno | Tokio en invierno, niebla |
-| 03 TEA | Fin del invierno → primavera | Último domingo de invierno, ~20 de marzo (equinoccio) |
-| 04 Chef's Kiss | Otoño | Cosecha de octubre en Borgoña → París → Zúrich en noviembre |
-TEA → Chef's Kiss: pasan **seis meses**. El video de Chef's Kiss puede abrir con el texto *"6 meses después"*.
+## Calendario del álbum: un año de viaje (decisión de Gabriel)
+| Mes | Canción | Estación allá | Por qué funciona |
+|---|---|---|---|
+| **Enero** | 07 Deshielo | 🇦🇷 Verano en la Patagonia | Año nuevo = renacer. En enero es **verano en Argentina**: el Perito Moreno está en su época de deshielo y se le caen bloques de hielo al lago. |
+| Invierno (mes por decidir) | 01 Seen | ❄️ Invierno en Tokio | Niebla, frío, el Fuji se ve mejor en las mañanas despejadas de invierno. |
+| **~20 de marzo** | 03 TEA | 🌱 Fin del invierno → primavera en Berlín | El equinoccio: entra con la última nieve y sale en primavera. |
+| **Abril** | 06 Syzygy | 🍂 Otoño en Nueva Zelanda | Noches más largas y oscuras en la reserva de cielo oscuro de Tekapo; los árboles dorados de otoño alrededor del lago. |
+| **Junio** | 05 Nobody's Catching Me | ☀️ Inicio del verano en Nueva York | Noches tibias, ventanas abajo, la ciudad despierta toda la noche. |
+| **Agosto** | 02 CeRVeDRiLo | 🔥 Temporada seca en el Amazonas | Agosto es de los meses **más calurosos y secos** en Manaus (el "verano amazónico"); en Puerto Rico, pleno verano. |
+| **Septiembre** | 08 Mångata | 🌕 Inicio del otoño en Estocolmo | La luna llena cerca del equinoccio de otoño; noches que ya se alargan: perfecta para el camino de luna sobre el agua. |
+| **Octubre–noviembre** | 04 Chef's Kiss | 🍁 Otoño en Borgoña, París y Zúrich | La cosecha de trigo, la primera escarcha. Seis meses después de TEA. |
+
+**Detalle bonito:** TEA pasa en el **equinoccio de primavera** y Mångata cerca del **equinoccio de otoño**: dos cambios de estación que abren y cierran el año del viaje.

@@ -1,6 +1,7 @@
 # NOBODY'S CATCHING ME — letra (v10: recortada)
 
 **TRIP · Track 05 · 🇨🇳🇺🇸 (Chinatown, Nueva York) · hyperpop brillante y rara · ~2:40**
+**Mes: junio** (decisión de Gabriel) — inicio del verano en Nueva York: noches tibias y ventanas abajo.
 Adrenalina y actitud. Una noche en carro con tus amigos. Sin romance.
 
 ```text

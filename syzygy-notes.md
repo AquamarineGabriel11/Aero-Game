@@ -1,6 +1,7 @@
 # SYZYGY — letra v3: desconectarte del mundo
 
 **TRIP · Track 06 · 🇳🇿 Lago Tekapo, Aotearoa · ~3:15**
+**Mes: abril** (decisión de Gabriel) — otoño en Nueva Zelanda: noches largas y oscuras, árboles dorados alrededor del lago.
 **Syzygy** (se dice **SÍ-zi-yi**; en español "sicigia"): palabra de astronomía para cuando tres o más astros **se alinean en línea recta**. Las estrellas se alinean para ella.
 Tema: **desconectarte del mundo y sentirte diminuta.** Por primera vez nadie la puede encontrar. Frente a los planetas, sus problemas se vuelven polvo. Emoción: **asombro y ligereza**. (Volver a nacer es de Deshielo; cerrar ciclos es de Mångata.)
 Idiomas: inglés + un poco de **te reo Māori**.

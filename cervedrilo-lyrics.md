@@ -1,6 +1,7 @@
 # CeRVeDRiLo — letra v7 (desde cero, estilo Bad Bunny) (Explicit · Brasil x Puerto Rico · el yate por el Amazonas)
 
 **TRIP · Track 02 · 🇧🇷🇵🇷 · GIG · MAO · SJU · funk carioca x dembow · verano 2024 con el corillo · sin romance · Explicit**
+**Mes: agosto** (decisión de Gabriel) — el calor más fuerte: temporada seca en el Amazonas ("verano amazónico") y pleno verano en Puerto Rico.
 Estilo de **Bad Bunny** (solo inspiración: no se copia ninguna letra ni melodía).
 **Voces: hombre y mujer** (decisión de Gabriel): es de club, para que bailen todos. Empieza el locutor (hombre). Reparto en `TRIP-notes.md`.
 **Idiomas (decisión de Gabriel):** ~70% español de Puerto Rico · ~20% inglés · ~10% portugués de Brasil.

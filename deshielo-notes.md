@@ -1,6 +1,7 @@
 # DESHIELO (Interlude) — v5: refrescar tu mente
 
 **TRIP · Track 07 (penúltima) · 🇦🇷 Perito Moreno · 🇨🇦 Columbia Icefield · 🇳🇵 Everest → Mångata · ~2:10**
+**Mes: enero** (decisión de Gabriel) — año nuevo, renacer. En la Patagonia es **verano**: época de deshielo del Perito Moreno.
 Tema: **refrescar tu mente.** Como agua de glaciar en la cara: frío, limpio, claro. Estás dentro del hielo, en la luz azul de una cueva de glaciar, con mil pensamientos congelados; el hielo se rompe y tu cabeza queda nueva. Es el **área de enfriamiento** del álbum.
 **Casi todo instrumental.** Muy poquitas palabras, como si **tu mente te hablara**: no susurradas, sino tan bajito que se oyen **como desde dentro del hielo**. (Inspiración de vibra: el efecto íntimo de *Lost & Found* de Addison Rae y lo etéreo de *Get Up* de NewJeans; sin copiar letra ni melodía.)
 

@@ -1,6 +1,7 @@
 # MÅNGATA — letra v3: cerrar ciclos
 
 **TRIP · Track 08 (última) · 🇸🇪 Estocolmo · 🇵🇹 Cabo da Roca · ~3:40**
+**Mes: septiembre** (decisión de Gabriel) — inicio del otoño en Estocolmo; la luna llena cerca del equinoccio.
 *Mångata* (sueco, se dice **MONG-a-ta**): el camino de luz que deja la luna sobre el agua.
 Tema: **cerrar ciclos.** La hora azul y la luna. No es regresar a casa: es despedirte de cada etapa, darle las gracias y soltarla. Emoción: **saudade y gratitud** (no tristeza).
 Sonido: pop nórdico de "bailar llorando" (como Robyn o Lykke Li) + **guitarra portuguesa de fado**. Solo inspiración.
